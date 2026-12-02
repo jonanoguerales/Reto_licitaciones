@@ -1,0 +1,182 @@
+{
+  "expediente": "914787/26",
+  "organo_contratacion": "Àrea Metropolitana de Barcelona",
+  "titulo": "contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48000000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/organ/nom"
+    },
+    "titulo": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de suscripciones de licencias de dos programas: BIMcollab Zoom Pro (2 licencias concurrentes o flotantes) y BIMcollab Nexus Premium Plan (50 usuarios). Son una renovación de las suscripciones de las que dispone el AMB, que utiliza la metodología BIM en sus actuaciones de índole arquitectónica. Zoom maneja ficheros BCF, un estándar para comunicar incidencias de modelos BIM; la versión Pro permite detectar colisiones y conectarse a Nexus. El contratista debe hacer las operaciones necesarias de instalación y puesta en funcionamiento, con el coste incluido en el precio.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 15
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 32793.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 39679.53,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "duracion": {
+      "valor": "La durada del contracte serà de tres anys, de conformitat amb el que estableix l’art 29 de la LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "El contracte no preveu cap pròrroga.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "23.1. El pagament del preu del contracte s’efectua mitjançant la presentació de la factura o factures, prèviament conformades pel responsable del treball i per la direcció de serveis corresponent, en les quals el contractista ha d’incloure les dades o els requisits que conté l’article 6 del Reial decret 1619/2012, del 30 de novembre, pel qual s’aprova el Reglament pel qual es regulen les obligacions de facturació i es modifica el Reglament de l’impost sobre el valor afegit. El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les tres anualitats contractades. La presentació d’aquestes factures queda supeditada a l’autorització per part del responsable del contracte designat per l’AMB. Aquesta autorització es produirà un cop s’hagi verificat que s’ha realitzat el subministrament de les llicències objecte d’aquesta licitació. 23.2. El contractista ha de presentar la factura al registre de l’AMB en un termini màxim de dos dies naturals des del lliurament del subministrament. A la factura s’ha d’indicar el servei de l’AMB responsable del contracte, el número de l’expedient i el número de document comptable. Les factures s’han d’emetre obligatòriament de manera electrònica. Es poden emetre les 24 hores del dia, qualsevol dia de l’any, entrant a l’apartat Tràmits de la web de l’AMB http://www.amb.cat/factura-electronica, o bé entrant directament a la bústia electrònica de l’AMB a través de l’enllaç https://efact.eacat.cat/bustia/?emisorld=173. 23.3. El contractista ha de presentar-la juntament amb el document «Certificacions tributàries de contractistes i subcontractistes» (model 01C de l’Agència Tributària), que exigeix l’article 43.1.f) de la Llei 58/2003, del 17 de desembre, general tributària. En cas que no es presenti aquest document, l’ordenació de pagament queda en suspens fins a la seva aportació efectiva, de conformitat amb el que disposa l’article 22.1.a) de la Llei 9/2015, de l’1 d’octubre, del procediment administratiu comú de les administracions públiques. 23.4. L’AMB ha d’abonar l’import de la factura en els terminis, en les condicions i amb els efectes que preveu l’article 216 de la LCSP en relació amb la disposició transitòria sisena d’aquesta llei. 23.5. La presentació de la factura o del certificat que preveu l’apartat 23.2 anterior fora dels terminis que preveu la present clàusula interromp el còmput del termini màxim de pagament que preveu l’article 216.4 de la LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab especificats al 2n punt d’aquest document",
+        "puntos": 100,
+        "como_se_calcula": "Fins a 100 punts. Per determinar les valoracions econòmiques (Pot) de la proposta d’aquest concepte, s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i condicionats: Pot = ((Pr − Of) / (Pr|− Oe)) * 100. Pr = preu de referència de l’expedient. Oe = preu de l’oferta més econòmica. Of = preu de l’oferta analitzada. Oferta amb l’import total mínim: 100 punts. Oferta amb l’import total coincident amb l’import de referència de l’expedient: 0 punts. Oferta que excedeixi l’import de referència de l’expedient: exclosa. L’import total no podrà superar en cap cas el pressupost base de licitació",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 7
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 8
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Pot = ((Pr − Of) / (Pr|− Oe)) * 100. Pr = preu de referència de l’expedient. Oe = preu de l’oferta més econòmica. Of = preu de l’oferta analitzada.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "D’acord amb el que estableix l’article 149 de la LCSP, es considerarà i es calcularà les possibles ofertes anormalment baixes d’acord amb els paràmetres establerts a l’art. 85 del RGLCAP.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T14:00",
+      "cita": {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "11.3. Les propostes s’han de presentar en la forma, el termini i el lloc indicats a l’anunci de la licitació. 11.6. Els licitadors han de presentar-se electrònicament a través de l’eina integrada en la Plataforma de Serveis de Contractació Pública (https://contractaciopublica.cat/ca/perfils-contractant/detall/28027859?categoria=0), la qual incorpora, entre les funcionalitats disponibles, la presentació telemàtica d’ofertes i, un cop dins l’anunci de licitació, es pot accedir a una guia explicativa. Les propostes s’han de presentar en la forma, el termini i al lloc indicats a l’anunci de licitació mitjançant un únic arxiu digital.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    }
+  }
+}

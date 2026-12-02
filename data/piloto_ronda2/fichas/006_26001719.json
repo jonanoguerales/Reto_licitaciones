@@ -1,0 +1,477 @@
+{
+  "expediente": "006_26001719",
+  "organo_contratacion": "Gerència de l’Institut de Cultura de Barcelona",
+  "titulo": "Contracte de servei d’oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania, i suport a la definició de solucions tecnològiques en l’àmbit digital, amb mesures de contractació pública sostenible",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72220000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Servicio de oficina técnica especializada para planificar, coordinar y seguir los proyectos web del ICUB y dar apoyo en el análisis y la definición de soluciones tecnológicas, sin realizar directamente desarrollos. Incluye coordinar la web del Festival Grec y otros proyectos (orientativamente tres al año, sin mínimo ni máximo), apoyar el control del contrato de mantenimiento web, y elaborar informes al menos mensuales y cuadros de mando, con herramientas de Microsoft 365. Exige un equipo mínimo de un perfil sénior y otro júnior, con disponibilidad común al menos de 9:00 a 14:00, y la transferencia de conocimiento.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 7
+      },
+      {
+        "doc": "PPT",
+        "pagina": 8
+      },
+      {
+        "doc": "PPT",
+        "pagina": 10
+      },
+      {
+        "doc": "PPT",
+        "pagina": 11
+      },
+      {
+        "doc": "PPT",
+        "pagina": 12
+      },
+      {
+        "doc": "PPT",
+        "pagina": 15
+      },
+      {
+        "doc": "PPT",
+        "pagina": 16
+      },
+      {
+        "doc": "PPT",
+        "pagina": 17
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 57953.8,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 70124.1,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "La durada del contracte serà d’1 any comptador a partir del dia 1 de gener de 2027 o del dia indicat a l’acta d’inici, si és posterior.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "prorrogas": {
+      "valor": "Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals. La durada del contracte es podrà prorrogar per acord de l’òrgan de contractació. La o les pròrrogues podran ser de fins a 3 anys. Atenent la previsió de l’article 29.2 LCSP, la pròrroga serà obligatòria per a l’empresa si l’avís de pròrroga es comunica com a mínim amb dos mesos d’anticipació a la data de finalització del contracte o de la pròrroga corresponent. Pot prorrogar-se el contracte fins a 9 mesos quan al venciment no s’hagi formalitzat el nou contracte que garanteixi la continuïtat de la prestació que ha d’efectuar la contractista per incidències resultants d’esdeveniments imprevisibles per a l’òrgan de contractació i produïdes en el procediment d’adjudicació i hi hagi raons d’interès públic per no interrompre la prestació, sempre que l’anunci de licitació del nou contracte s’hagi publicat amb una antelació mínima de tres mesos respecte de la data de finalització del contracte originari",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "forma_pago": {
+      "valor": "Precios unitarios por hora aplicados a los servicios efectivamente realizados, sin obligación de agotar el presupuesto (máximos: ingeniero sénior/coordinador 66,44 €; ingeniero júnior 27,18 €). Factura electrónica de las prestaciones ejecutadas en el período de un mes, en euros y con el IVA como partida independiente. Cada factura se revisa y conforma en un máximo de 10 días naturales; si hay disconformidad, se devuelve y la contratista tiene un máximo de 10 días naturales, desde el día siguiente a la recepción, para presentar observaciones o una nueva factura rectificada. Las facturas, también las de la subcontratista en su caso, deben incluir los datos de la cabecera del PCAP: código de contrato 006_26001719, objeto, CPV, importes del presupuesto base con y sin IVA, tipo de contrato, órgano de contratación (Gerència de l’ICUB), departamento económico y órgano destinatario (ambos: Projectes estratègics - Sistemes). Si la garantía definitiva se constituye mediante retención del precio, se retiene del primer o único abono y, si no basta, de los siguientes.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 27
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Criteri B1. Proposta metodològica i d’organització del servei",
+        "puntos": 15,
+        "como_se_calcula": "Juicio de valor sobre el Pla de treball (máximo 15 páginas en PDF). Escala por subcriterio: Excel·lent 100%, Molt bona 80%, Bona 60%, Acceptable 40%, Insuficient 0%. Subcriterios: definición de la metodología de trabajo (hasta 6); organización del servicio y distribución de tareas (hasta 5); adaptación al contexto ICUB y al entorno operativo (hasta 4).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 18
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 19
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri B2. Proposta de coordinació i governança del servei",
+        "puntos": 15,
+        "como_se_calcula": "Juicio de valor sobre el Pla de treball (máximo 15 páginas en PDF). Escala por subcriterio: Excel·lent 100%, Molt bona 80%, Bona 60%, Acceptable 40%, Insuficient 0%. Subcriterios: modelo de gobernanza y toma de decisiones (hasta 5); coordinación entre agentes y gestión de las relaciones de trabajo (hasta 5); gestión de dependencias y coordinación de los proyectos (hasta 5).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 18
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 19
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 20
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri B3. Proposta tècnica en definició de solucions digitals",
+        "puntos": 15,
+        "como_se_calcula": "Juicio de valor sobre el Pla de treball (máximo 15 páginas en PDF). Escala por subcriterio: Excel·lent 100%, Molt bona 80%, Bona 60%, Acceptable 40%, Insuficient 0%. Subcriterios: capacidad de análisis de necesidades y definición de requisitos (hasta 5); criterios técnicos y calidad de las soluciones propuestas (hasta 6); integración en el ecosistema tecnológico y coordinación con proyectos (hasta 4).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 18
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 20
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri C1. Oferta econòmica",
+        "puntos": 25,
+        "como_se_calcula": "Automático. La fórmula se aplica a cada precio unitario: precio/hora de ingeniero sénior/coordinador, hasta 15 puntos (máximo 66,44 €/h); precio/hora de ingeniero júnior, hasta 10 puntos (máximo 27,18 €/h). Obtiene la puntuación máxima de cada precio la oferta admisible más baja (que no sea anormalmente baja ni supere el máximo).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 21
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 49
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri C2. Millora en els mecanismes de seguiment dels projectes",
+        "puntos": 10,
+        "como_se_calcula": "Automático, por compromisos: sistema de indicadores avanzado para el seguimiento (KPI, cuadros de mando o equivalentes), 5 puntos; mecanismos automatizados de monitorización y actualización del estado de los proyectos, 5 puntos. Se acredita con declaración responsable (Anexo V).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 21
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 22
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 49
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 50
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri C3. Millora en la periodicitat i detall del reporting",
+        "puntos": 10,
+        "como_se_calcula": "Automático, por compromisos. Frecuencia de los informes (hasta 5; una sola opción): informe quincenal adicional, 3 puntos, o informe semanal adicional, 5 puntos. Informes ejecutivos estructurados para dirección (hasta 5): con análisis de riesgos, desviaciones y medidas correctoras, 5 puntos. Se acredita con declaración responsable (Anexo V).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 22
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 50
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri C4. Millora en la gestió de riscos i incidències",
+        "puntos": 10,
+        "como_se_calcula": "Automático, por compromisos: sistema estructurado de clasificación y priorización de incidencias, 3 puntos; procedimientos documentados de respuesta y escalado, 3 puntos; sistema de registro y trazabilidad de incidencias integrado en herramientas corporativas de gestión, 4 puntos. Se acredita con declaración responsable (Anexo V).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 17
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 22
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 50
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 51
+          }
+        ]
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 23
+      }
+    },
+    "formula_precio": {
+      "valor": "((Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert)) x Punts màx = Puntuació resultant",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 21
+      }
+    },
+    "anormalidad": {
+      "valor": "Es defineixen els límits per a la consideració d’ofertes presumptament anormals o desproporcionades aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d’un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitació. D’acord amb la previsió de l’article 149.4 LCSP, es rebutjarà l’oferta si es comprova que és anormalment baixa perquè no compleix les obligacions aplicables en matèria de subcontractació, ambiental, social o laboral establertes en el Dret de la Unió, en el Dret Nacional o per les disposicions de Dret internacional enumerades en l’Annex V LCSP. A l’efecte de verificar l’adequació de l’oferta als costos salarials, es pot requerir un informe tècnic complementari de l’òrgan de representació de les persones treballadores o d’una organització representativa del sector. L’oferta serà exclosa si en el tràmit d’audiència de la licitadora que ha presentat una oferta qualificada d’anormalment baixa s’evidencia que els preus unitaris dels salaris de les persones que executaran el contracte considerats en l’oferta són inferiors al preu de mercat.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 23
+      }
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 17
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 18
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 19
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 20
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 21
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 22
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 23
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 49
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 50
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 51
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-28T12:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Exclusivamente a través del Portal de contratación electrónica del Ayuntamiento de Barcelona: https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 14
+      }
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "enlace",
+      "motivo": "Ningún documento contiene la URL completa: procede de data/listado.json. Sus dos identificadores coinciden con ANUNCIO_JSON /idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId, pero eso no respalda la URL entera."
+    },
+    {
+      "campo": "fecha_publicacion",
+      "motivo": "Solo la respalda el registro: /dataPublicacioReal = 2026-11-24T09:02:10.453Z (10:02 peninsular). Para el DOUE, /publicacio/publicacionsOficials/0/dataPublicacio = 2026-11-23T23:00:00.000Z (24/11 a las 00:00 peninsular). No hay anuncio en PDF."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "El día solo lo respalda el registro: 2026-12-28T11:00:00.000Z, convertido una vez a las 12:00 peninsulares. PCAP p. 14 (9.7) confirma las 12:00, pero remite la fecha al anuncio del perfil. Si hay discrepancia, prevalece la fecha y hora del DOUE (PCAP p. 7, cláusula 6, y p. 14, 9.3), y ese anuncio no está en la carpeta: no se ha podido comparar."
+    },
+    {
+      "campo": "cierre.lugar_presentacion",
+      "motivo": "PCAP p. 14 (9.8) indica https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica. ANUNCIO_JSON /publicacio/dadesBasiquesPublicacio/descripcioAltres/ca indica el mismo portal con otra URL: https://licitacions.bcn.cat/. PCAP p. 15 reserva https://licitacions.bcn.cat/login para trámites distintos de la presentación de ofertas. Se conserva la del PCAP."
+    },
+    {
+      "campo": "que_piden",
+      "motivo": "Contradicciones sobre los requisitos del servicio. (1) ENS: PPT p. 14 exige nivel bajo; PCAP p. 58 también indica BAIX, pero p. 59 exige además las regulaciones y la acreditación de nivel MIG. El Anexo VI del PCAP (pp. 58-59) incluye un apartado para sistemas propios del proveedor que no está en el Anexo 1 del PPT (pp. 18-23). (2) Experiencia: PCAP pp. 9-10 pide 5 y 2 años en informática; PPT pp. 8-9 pide 5 años en coordinación de proyectos tecnológicos (sénior) y 2 en apoyo a su gestión (júnior). (3) Drupal: el PCAP pide al menos 40 horas de formación a ambos perfiles; el PPT pide conocimiento acreditable al sénior y formación al júnior, sin horas. (4) PCAP p. 32 (20.1.7) da acceso a una «Plataforma digital de catàleg i adquisició d’entrades» que no aparece en el objeto ni en el PPT. El resumen no incluye estos datos."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "PCAP p. 7 (3.1): 1 año desde el 01/01/2027 o desde el día del acta de inicio, si es posterior. PCAP p. 28 (16.1): la ejecución empieza en la fecha del acta de inicio, sin mencionar el 01/01/2027. El plazo de 1 año coincide."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "No constan el plazo de pago ni la plataforma o canal para presentar la factura electrónica. Además, PCAP p. 4 (2.1.2) fija el precio por precios unitarios y p. 28 (17.3), por la suma del coste de las prestaciones."
+    },
+    {
+      "campo": "baremo.criterios[4]",
+      "motivo": "C2 puntúa compromisos adicionales a los mínimos de PPT 5.3 (PCAP p. 21), pero PPT p. 12 ya exige indicadores y cuadros de mando siempre actualizados. No queda claro qué es mejora."
+    },
+    {
+      "campo": "baremo.criterios[5]",
+      "motivo": "C3 da 5 puntos por informes ejecutivos con riesgos, desviaciones y medidas correctoras, como añadido a PPT 5.3 (PCAP p. 22). PPT p. 12 ya exige un resumen ejecutivo, identificar riesgos y desviaciones y seguir las acciones correctoras; p. 15 (6.2) también incluye riesgos, desviaciones y acciones correctoras en los informes mensuales. No queda claro qué es mejora."
+    },
+    {
+      "campo": "baremo.criterios[6]",
+      "motivo": "C4 puntúa compromisos adicionales a PPT 5.5 (PCAP p. 22), pero PPT pp. 13-14 ya exige clasificar y priorizar riesgos e incidencias y llevar un registro trazable integrado con las herramientas de seguimiento. No queda claro qué es mejora."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "Texto ambiguo: PCAP p. 23 (10.6) no aclara si la media y el 10 % se aplican a cada precio unitario o a un importe total. Con un único licitador, compara la bajada con el presupuesto neto, pero solo se ofertan precios unitarios (PCAP p. 49). PCAP p. 21 se refiere a precios unitarios anormalmente bajos."
+    }
+  ],
+  "notas": [
+    "Fórmula del precio: es una imagen en PCAP p. 21 y no sale en el texto extraído. Se ha transcrito de la imagen ampliada, legible entera; se conserva la errata «unitati» del denominador.",
+    "Órgano: la Gerència actúa por delegación de la Presidència de l’ICUB de 13 de diciembre de 2024 (PCAP p. 7, 4.1). ANUNCIO_JSON /organ/nom y el listado dan el nombre de la entidad: Institut de Cultura de Barcelona.",
+    "Título: es la denominación oficial de ANUNCIO_JSON y coincide con la portada del PCAP (salvo mayúsculas). El del listado es la descripción del objeto, no la denominación. El objeto del PPT (p. 1) no incluye «amb mesures de contractació pública sostenible».",
+    "Valor estimado: 278.178,24 € sin IVA, con 3 prórrogas anuales y modificaciones del 20 % (PCAP p. 6); coincide con ANUNCIO_JSON. No es el presupuesto base. La adjudicación está condicionada a que haya crédito (PCAP p. 6, 2.1.6).",
+    "Los importes coinciden en PCAP pp. 1, 4 y 5 y en ANUNCIO_JSON. En el desglose del precio/hora júnior (PCAP p. 5, comprobado en la imagen) figura «576 €» de Seguridad Social, una cifra incompatible con un precio de 27,18 €/h. Aun interpretándola como 5,76 €, los componentes suman 27,14 € y no 27,18 €. No se ha corregido nada; los totales no cambian.",
+    "La tabla «Retribució salarial» (PCAP p. 6) da 36.209,80 € y 21.744,00 €, que suman el presupuesto neto completo (57.953,80 €), no los costes salariales de p. 5 (38.380,00 € más 12.281,60 € de Seguridad Social). En p. 6, el año de la fuente está incompleto: «Guía del Mercado Laboral 202.».",
+    "Garantía definitiva: PCAP p. 27 y ANUNCIO_JSON indican 2.899,20 €, pero el 5 % de 57.953,80 € es 2.897,69 €.",
+    "Baremo: PCAP p. 23 (10.4.5) llama «avaluables mitjançant judici de valor» a los criterios automáticos del sobre C; parece una errata, porque el título del apartado y la p. 17 los tratan como automáticos. Los puntos coinciden con ANUNCIO_JSON. C1 se llama «Mesura social. L’oferta econòmica» en la p. 21.",
+    "PCAP p. 13 (8.4.3) pide desglosar la oferta económica en costes directos, indirectos, beneficio e IVA, pero el modelo del Anexo V (p. 49) solo tiene los dos precios por hora.",
+    "Remisiones sin documento en la carpeta, no necesarias para la ficha: DEUC (PCAP p. 11 lo da como anexo; está publicado aparte), informe de necesidad (PCAP pp. 3 y 17), resolución de aprobación, e instrucción y decretos sobre la fórmula (p. 21; la fórmula está en el propio PCAP). Tampoco están el anuncio en PDF ni el del DOUE, enlazado en ANUNCIO_JSON /publicacio/publicacionsOficials/0/url; sus efectos están en las dudas. No hay cuadro de características separado: los datos de cabecera están en PCAP p. 1 y los anexos I-VI, en PCAP pp. 43-59.",
+    "El PCAP tiene 65 páginas, aunque la numeración impresa llega a 59. Las pp. 60-65 son protocolos de comunicación inclusiva y conciliación. La comunicación inclusiva figura en p. 3 y pp. 60-61, pero no entre las condiciones especiales de la cláusula 20.1 (pp. 30-32). PCAP p. 8 remite a la cláusula 30 para las reglas de conducta, pero el pliego termina en la 29.",
+    "Quedan restos de plantilla en PCAP p. 15 («si garantia provisional afegir...») y p. 16 («seleccioneu la Mesa de contractació»).",
+    "El PPT usa el código de petición 006_P2601048; el PCAP, el código de contrato 006_26001719. El objeto coincide. ANUNCIO_JSON remite a la cláusula 7.10.2 para el personal técnico, pero está en la 7.10.3 (PCAP pp. 9-10).",
+    "Idiomas de las ofertas: PCAP p. 14 (9.4) admite las lenguas cooficiales en Cataluña; ANUNCIO_JSON /publicacio/dadesPublicacio/seleccioLlenguesRedactarOfertes también marca el inglés."
+  ]
+}

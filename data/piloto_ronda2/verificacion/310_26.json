@@ -1,0 +1,196 @@
+{
+  "expediente": "310/26",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El Cuadro identifica el expediente como 310/26. El Atom (ContractFolderID) coincide.",
+      "cita": {"doc": "CUADRO", "pagina": 1}
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "El Cuadro señala al Concejal de Economía, Contratación, Compras y Fondos Europeos, «por Delegación de la Junta de Gobierno Local de fecha 20 de junio de 2023». El Atom señala a la «Junta de Gobierno del Ayuntamiento de Santander». La delegación puede explicar la diferencia, pero las fuentes nombran órganos distintos. La ficha recoge solo el del Cuadro y omite la delegación. El PCAP remite al Cuadro.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 3},
+        {"doc": "PCAP", "pagina": 2},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:LocatedContractingParty/cac:Party/cac:PartyName/cbc:Name"}
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con la denominación del Cuadro, salvo las mayúsculas y el punto final, y literalmente con el Atom.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 1},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cbc:Name"}
+      ]
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "Coincide exactamente con el enlace del Atom a esta licitación, pero ningún PDF lo respalda. He revisado los textos y los hipervínculos. El Cuadro p. 5 solo enlaza al perfil del contratante, y el PCAP p. 8, al portal general.",
+      "cita": {"doc": "ANUNCIO_ATOM", "campo": "/entry/link/@href"}
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "Coincide con el IssueDate del anuncio DOC_CN en el Atom (2026-11-24), pero ningún PDF lo respalda. Las fechas de los PDF (14/10/2026 y 12/11/2026) son de firma.",
+      "cita": {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo[2]/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"}
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El Cuadro indica 48218000-9. La ficha recoge el mismo código sin el dígito de control, igual que el Atom.",
+      "cita": {"doc": "CUADRO", "pagina": 2}
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "Las páginas citadas respaldan el suministro, el entorno on-premise, las integraciones, las 50 horas y los requisitos del adjudicatario. La duda es el alcance de la bolsa. La ficha recoge «actualización, adaptación o migración técnica», como el Cuadro p. 1 y las cláusulas 1 y 15 del PPT, que la limitan a esos fines con «exclusivamente». La cláusula 16 del PPT añade «mejora» (p. 5) e incluye soporte técnico puntual relacionado con integraciones (p. 6). El PPT no es coherente en este punto y la ficha solo recoge una versión.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 1},
+        {"doc": "CUADRO", "pagina": 2},
+        {"doc": "PPT", "pagina": 1},
+        {"doc": "PPT", "pagina": 3},
+        {"doc": "PPT", "pagina": 4},
+        {"doc": "PPT", "pagina": 5},
+        {"doc": "PPT", "pagina": 6}
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "El Cuadro y el PPT indican 23.170,00 € sin IVA. La suma del desglose y el Atom coinciden.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 4},
+        {"doc": "PPT", "pagina": 5}
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "El Cuadro y el PPT indican 28.035,70 € con IVA. El PPT detalla un IVA del 21 % (4.865,70 €). El Atom coincide.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 4},
+        {"doc": "PPT", "pagina": 5}
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "Todas las fuentes que fijan la duración indican 36 meses, pero no coinciden en el inicio. La ficha recoge el del Cuadro pp. 5 y 13: la aceptación de la adjudicación. El PPT p. 1 fija la ejecución del 1 de enero de 2027 al 31 de diciembre de 2029. El PCAP p. 20 sitúa el comienzo al día siguiente del Acta de inicio o, en su defecto, de la formalización. El Cuadro p. 17 también menciona un Acta de Inicio.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 5},
+        {"doc": "CUADRO", "pagina": 13},
+        {"doc": "CUADRO", "pagina": 17},
+        {"doc": "PPT", "pagina": 1},
+        {"doc": "PCAP", "pagina": 20}
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "Las frases citadas son literales, pero no aclaran si hay prórrogas. El Cuadro solo dice «Ampliación de plazo: no procede», que no equivale a excluirlas. El PCAP permite la prórroga ordinaria si el Cuadro la prevé, y el Cuadro no usa ese término. Aparte, el PCAP regula la prórroga excepcional de hasta nueve meses del artículo 29.4 LCSP.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 5},
+        {"doc": "PCAP", "pagina": 4}
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Las páginas citadas contienen los datos de la ficha, pero hay contradicciones. 1) Canal: la ficha recoge el Cuadro p. 14, que exige FACe o la Sede Electrónica. El PCAP p. 21 solo obliga a usar FACe si la factura supera 5.000 € y, si no, permite el Registro General. 2) Condiciones especiales: la ficha recoge el PCAP p. 32, que pide adjuntar la prueba a la factura. El Cuadro p. 17 pide una declaración jurada cuando se requiera. Además, el PCAP p. 22 limita el cobro a cada anualidad, pero el apartado 6 del Cuadro (p. 4) no fija las anualidades y solo indica tramitación anticipada.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 4},
+        {"doc": "CUADRO", "pagina": 14},
+        {"doc": "CUADRO", "pagina": 17},
+        {"doc": "PCAP", "pagina": 21},
+        {"doc": "PCAP", "pagina": 22},
+        {"doc": "PCAP", "pagina": 32},
+        {"doc": "PPT", "pagina": 6}
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre, los 75 puntos, la fórmula y las definiciones coinciden con el Cuadro. He comprobado las imágenes de las páginas 8 y 9: los subíndices son «ov» y «ob», y la definición de Pob está en la página 9.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 8},
+        {"doc": "CUADRO", "pagina": 9}
+      ]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "dudoso",
+      "motivo": "El nombre, los 25 puntos y los tramos coinciden con el Cuadro, y los máximos suman 25 (10 + 10 + 5). Sin embargo, el pliego pasa de «3 o 4» entornos a «6 o 7» y no asigna puntos a 5. También lo he comprobado en la imagen de la página 9. El rótulo «Años de partner» no figura en las páginas citadas. El Anexo II usa «Años de partner acreditada».",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 9},
+        {"doc": "CUADRO", "pagina": 10},
+        {"doc": "ANEXOS", "pagina": 2}
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null. No he encontrado un total declarado en los documentos. Los máximos suman 100 (75 + 25), pero esa suma no confirma un total declarado.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 8},
+        {"doc": "CUADRO", "pagina": 9}
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "En la imagen de la página 8 se lee completa: P = 75 * (PL-Pov) / (PL-Pob), con «ov» y «ob» como subíndices. La ficha los representa como P_ov y P_ob.",
+      "cita": {"doc": "CUADRO", "pagina": 8}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el apartado 18 del Cuadro. El PCAP p. 13 remite al Cuadro para las circunstancias y también aplica el artículo 149 LCSP.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 11},
+        {"doc": "PCAP", "pagina": 13}
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "He abierto todas las páginas citadas. El Cuadro pp. 8-10 contiene los criterios y la fórmula. El Cuadro p. 11 y el PCAP p. 13 contienen la regla de anormalidad y su remisión. El total es null y no requiere cita. La falta de puntos para 5 entornos se valora en el criterio.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 8},
+        {"doc": "CUADRO", "pagina": 9},
+        {"doc": "CUADRO", "pagina": 10},
+        {"doc": "CUADRO", "pagina": 11},
+        {"doc": "PCAP", "pagina": 13}
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El Atom indica 2026-12-10 y 23:59:00, sin zona horaria. El Cuadro p. 6 respalda las 23:59, pero para la fecha solo da un plazo de 10 días hábiles desde la publicación. No he calculado la fecha a partir de ese plazo y ningún PDF indica el 10 de diciembre de 2026.",
+      "cita": [
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"},
+        {"doc": "CUADRO", "pagina": 6}
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "El Cuadro exige la presentación electrónica en la Plataforma de Contratación del Sector Público. El PCAP p. 8 da la URL exacta de la ficha, y su hipervínculo lleva al mismo portal.",
+      "cita": [
+        {"doc": "CUADRO", "pagina": 7},
+        {"doc": "PCAP", "pagina": 8}
+      ]
+    }
+  },
+  "contradicciones": [
+    "Órgano de contratación: el CUADRO p. 3 señala al Concejal, por delegación de la Junta de Gobierno Local; el ANUNCIO_ATOM (LocatedContractingParty/Party/PartyName/Name) señala a la Junta de Gobierno. La delegación puede explicar la diferencia.",
+    "Inicio del contrato: aceptación de la adjudicación (CUADRO pp. 5 y 13); del 1 de enero de 2027 al 31 de diciembre de 2029 (PPT p. 1); día siguiente al Acta de inicio o, en su defecto, a la formalización (PCAP p. 20). El CUADRO p. 17 también menciona un Acta de Inicio.",
+    "Alcance de la bolsa de horas: el PPT p. 1 (cláusula 1) y p. 5 (cláusula 15) la limitan exclusivamente a actualización, adaptación o migración, y el CUADRO p. 1 recoge esos mismos fines. La cláusula 16 del PPT añade «mejora» (p. 5) y soporte técnico puntual relacionado con integraciones (p. 6).",
+    "Canal de facturación: FACe o Sede Electrónica, con carácter obligatorio y sin umbral (CUADRO p. 14); FACe obligatorio solo por encima de 5.000 € y, si no se supera, posibilidad de usar el Registro General (PCAP p. 21).",
+    "Posible diferencia en la acreditación de las condiciones especiales de ejecución: declaración jurada cuando se requiera (CUADRO p. 17); prueba documental adjunta a la factura (PCAP p. 32).",
+    "Posible incoherencia en el baremo: el CUADRO p. 9 asigna puntos a 3 o 4 entornos y a 6 o 7, pero no a 5.",
+    "Plazo para aportar la documentación previa a la adjudicación: 5 días hábiles desde el envío del requerimiento (CUADRO p. 12); 10 días hábiles desde el día siguiente a su recepción (PCAP p. 14).",
+    "Posible diferencia en la garantía definitiva: no procede (CUADRO p. 12); el PCAP p. 17 incluye una del 5 %, aunque el PCAP p. 15 indica que la documentación depende de las circunstancias del licitador.",
+    "Regulación armonizada: el CUADRO p. 2 dice que no está sujeto y el CUADRO p. 6 excluye la publicación en el DOUE; el PCAP p. 19 dice «Al tratarse de un contrato sujeto a regulación armonizada» y exige publicar allí la formalización.",
+    "Posible diferencia en la solvencia técnica: el CUADRO p. 3 la basa en suministros similares y no exige acreditarla; el ANUNCIO_ATOM (TendererQualificationRequest/TechnicalEvaluationCriteria/Description) indica «Características técnicas del producto».",
+    "Posible incoherencia en los requisitos: el CUADRO p. 3 no exige acreditar la solvencia, pero el PPT p. 4 (cláusula 13) exige certificaciones, ser partner y experiencia demostrable. El CUADRO p. 8 pide documentación sobre los bienes ofertados con especial referencia al punto 13 del PPT, aunque ese punto regula los requisitos del adjudicatario.",
+    "Posible incoherencia en la presentación: la licitación es electrónica (CUADRO p. 7 y PCAP p. 8), pero el PCAP p. 11 da prioridad a la oferta «en formato papel». El mismo texto la describe como Anexo II con firma digital adjunto en la plataforma.",
+    "Remisión interna sin completar: el PCAP p. 32 remite a la «cláusula XX» para las penalidades, que se regulan en el PCAP pp. 20-21 y en el CUADRO p. 15.",
+    "Pruebas de recepción: el PCAP p. 32 dice que se especifican en el PPT, pero el PPT (pp. 1-6) no incluye un apartado de pruebas de recepción. Solo menciona verificaciones tras la actualización o migración (p. 6)."
+  ],
+  "documentos_que_faltan": [
+    "Modelo de compromiso de constitución de UTE, citado como anexo en el PCAP p. 9; ANEXOS solo contiene los Anexos I y II.",
+    "Modelo de declaración sobre la normativa de discapacidad, citado como anexo en el PCAP p. 15.",
+    "Modelos de declaración de solvencia, citados como anexos en el PCAP p. 16.",
+    "Anexo con los medios para constituir la garantía definitiva, citado en el PCAP p. 17; según el CUADRO p. 12, la garantía no procede.",
+    "Acuerdo de delegación de la Junta de Gobierno Local de 20 de junio de 2023, citado en el CUADRO p. 3.",
+    "Presupuesto de referencia aportado, citado en el PPT p. 5. El propio PPT reproduce el desglose, por lo que no es necesario para verificar los importes.",
+    "Políticas internas del Ayuntamiento, citadas en el PPT p. 4."
+  ],
+  "global": "dudoso"
+}

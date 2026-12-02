@@ -1,0 +1,130 @@
+{
+  "expediente": "300/2026/00590",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [],
+    "otros_o_sin_clasificar": []
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El anuncio y el Atom nombran como órgano de contratación al Área de Gobierno de Cultura, Turismo y Deporte, pero el Anexo I, apartado 2, del PCAP designa como órgano de contratación al Director General de Bibliotecas, Archivos y Museos (DIR3 LA0000826). Los documentos nombran órganos distintos, así que el campo es ambiguo.",
+      "extractor: Los documentos nombran órganos distintos. ANUNCIO p.1 (y ANUNCIO_ATOM, y listado.json) dan como entidad adjudicadora y órgano de contratación el «Área de Gobierno de Cultura, Turismo y Deporte» (DIR3 LA0007396 en el Atom). El PCAP p.36 (Anexo I, apartado 2) declara como órgano de contratación al «Director General de Bibliotecas, Archivos y Museos» (DIR3 LA0000826), que pertenece a esa Área (PCAP p.35). No consta delegación expresa. Se conserva el valor del anuncio por ser el registro oficial de publicación; el titular del PCAP queda registrado aquí."
+    ],
+    "que_piden": [
+      "verificador (dudoso): El objeto, el número de clubes, las licencias, las copias de seguridad, los tiempos de respuesta y la duración coinciden con el PPT y el PCAP. Pero la ficha afirma que incluye «mantenimiento», mientras que el Anexo I del PCAP indica «Incluye mantenimiento: NO» (referido al presupuesto), y el PPT y la cláusula 9 sí imponen mantenimiento; el alcance queda ambiguo. Además, la formación es de 12 h/año según el PPT, pero el anuncio exige 3 h en los 3 primeros meses, lo que la ficha no recoge."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "verificador (dudoso): La prórroga de hasta 24 meses, con máximo de 4 años, y su régimen (acuerdo del órgano, obligatoriedad con preaviso de 2 meses, sin tácita) coinciden con el PCAP. Pero la ficha omite excepciones del PCAP: contratos de duración inferior a dos meses exentos de preaviso, no obligatoriedad para el contratista si la Administración se demora más de seis meses en el pago (art. 198.6 LCSP), y la prórroga técnica de hasta nueve meses del art. 29.4 LCSP sin preaviso."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Coinciden la factura trimestral por 1/8 del importe adjudicado, la factura electrónica vía FACe por encima de 5.000 €, la ausencia de abonos a cuenta, el plazo de 30 días, los intereses de la Ley 3/2004, el plazo de 30 días para presentar la factura y el pago electrónico. Pero la ficha omite la condición del PCAP (cláusula 25, DA 32ª LCSP) de que cada factura identifique al órgano de contabilidad pública, al órgano de contratación y al destinatario según el Anexo I, apartado 2."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El campo está a null y ningún documento declara un total. Los criterios suman 100 (35 económico + 65 cualitativo, PCAP Anexo I, apartado 14), pero el total no consta de forma explícita.",
+      "extractor: Ningún documento declara un total de puntos. Los apartados del PCAP suman 35 + 65 (criterios cualitativos «hasta 65 puntos») y los criterios suman 100, pero el total no figura de forma expresa. Por eso valor null."
+    ],
+    "titulo": [
+      "extractor: El PCAP p.1 (portada) dice «GESTIÓN DE CLUBES DE LECTURA VIRTUAL» y «CLUBES» en mayúsculas; el anuncio p.1 dice «clubs de lectura virtuales». Se usa el título del anuncio, que es el oficial."
+    ],
+    "baremo.anormalidad": [
+      "extractor: El plazo de 5 días hábiles se describe con distinto desencadenante: PCAP p.13 (cláusula 21) lo cuenta desde «la fecha del envío de la correspondiente comunicación»; PCAP p.44 (Anexo I, apartado 15) desde «el envío del requerimiento de justificación de la viabilidad de la oferta». Se transcriben ambos."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: Hora de cierre confirmada por el anuncio en PDF (p.2) y por el Atom sin zona horaria. Se toma como hora peninsular, sin conversión (el Atom no declara zona). Sin conflicto, se registra por cautela."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Órgano de contratación: el anuncio y el Atom nombran al Área de Gobierno de Cultura, Turismo y Deporte (DIR3 del Atom LA0007396), mientras que el PCAP, Anexo I apartado 2, designa al Director General de Bibliotecas, Archivos y Museos (DIR3 LA0000826). El PCAP, Anexo I apartado 5, también indica como oficina contable un DIR3 distinto (LA0008533).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/LocatedContractingParty/Party/PartyIdentification (DIR3)"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 36
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        }
+      ]
+    },
+    {
+      "descripcion": "Formación: el PPT establece una bolsa de 12 horas al año para el personal bibliotecario, mientras que el anuncio impone una acción formativa mínima de 3 horas en los 3 primeros meses al personal que preste la asistencia técnica al personal bibliotecario.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Mantenimiento: el PCAP indica «Incluye mantenimiento: NO» en el presupuesto (Anexo I, apartado 5), pero el PPT y la cláusula 9 del PCAP imponen al contratista y al arrendador el mantenimiento de la plataforma durante la vigencia del contrato.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 38
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    {
+      "descripcion": "Procedimiento: el anuncio lo denomina «Abierto simplificado abreviado», y el PCAP y su portada, «abierto simplificado sumario».",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Denominación del área: el anuncio indica «Área de Gobierno de Cultura, Turismo y Deporte», mientras que el PCAP (Anexo I, apartado 1.3) indica «Área de Gobierno de Cultura y Deportes».",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 35
+        }
+      ]
+    },
+    {
+      "descripcion": "Inicio del plazo: el anuncio fija «Del 01/12/2026 durante 24 meses», mientras que el PCAP (Anexo I, apartado 8, y cláusula 9) computa los 24 meses desde la notificación de la adjudicación, con inicio «previsto» el 1 de diciembre de 2026.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        }
+      ]
+    }
+  ]
+}

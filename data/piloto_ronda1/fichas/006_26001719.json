@@ -1,0 +1,145 @@
+{
+  "expediente": "006_26001719",
+  "organo_contratacion": "Institut de Cultura de Barcelona",
+  "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72220000"
+  ],
+  "que_piden": {
+    "valor": "Oficina técnica especializada que apoye la planificación, la coordinación y el seguimiento de los proyectos web del ICUB, incluida la coordinación específica de los más complejos. También aporta análisis y apoyo técnico para definir y validar soluciones tecnológicas, e implanta mecanismos de seguimiento y control. Trabaja en coordinación con los equipos internos y los servicios municipales. El pliego excluye expresamente la realización directa de desarrollos tecnológicos.",
+    "cita": {
+      "doc": "PCAP",
+      "pagina": 3
+    }
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 57953.8,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "importe_con_iva": {
+      "valor": 70124.1,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "duracion": {
+      "valor": "La durada del contracte serà d’1 any comptador a partir del dia 1 de gener de 2027 o del dia indicat a l’acta d’inici, si és posterior.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "prorrogas": {
+      "valor": "Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals. La durada del contracte es podrà prorrogar per acord de l’òrgan de contractació. La o les pròrrogues podran ser de fins a 3 anys. Atenent la previsió de l’article 29.2 LCSP, la pròrroga serà obligatòria per a l’empresa si l’avís de pròrroga es comunica com a mínim amb dos mesos d’anticipació a la data de finalització del contracte o de la pròrroga corresponent. Pot prorrogar-se el contracte fins a 9 mesos quan al venciment no s’hagi formalitzat el nou contracte que garanteixi la continuïtat de la prestació que ha d’efectuar la contractista per incidències resultants d’esdeveniments imprevisibles per a l’òrgan de contractació i produïdes en el procediment d’adjudicació i hi hagi raons d’interès públic per no interrompre la prestació, sempre que l’anunci de licitació del nou contracte s’hagi publicat amb una antelació mínima de tres mesos respecte de la data de finalització del contracte originari",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "forma_pago": {
+      "valor": "17.2. El preu s’abonarà en euros. 17.3. El sistema de determinació del preu del contracte es fixa a partir de la suma del cost de les prestacions que composen l’objecte del contracte. 17.4. La contractista ha de presentar la factura electrònica corresponent a les prestacions executades en el període d’un mes. Cada factura serà revisada i conformada en el termini màxim de 10 dies naturals. En cas de disconformitat, la factura serà retornada a la contractista, atorgant-li un termini màxim de 10 dies naturals a comptar des de l'endemà al de la recepció per efectuar observacions o presentar nova factura amb les rectificacions escaients.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 28
+      }
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Criteri B1. Proposta metodològica i d’organització del servei",
+        "puntos": 15,
+        "como_se_calcula": "Subcriteris: 1. Definició de la metodologia de treball (fins a 6 punts) Claredat, concreció i adequació de la metodologia proposada per a la planificació, coordinació i seguiment dels projectes. 2. Organització del servei i distribució de tasques (fins a 5 punts) Coherència en la definició de rols, responsabilitats, dedicacions i mecanismes de coordinació interna. 3. Adaptació al context ICUB i entorn operatiu (fins a 4 punts) Capacitat d’adaptació al model de prestació del servei i al funcionament de l’ICUB, incloent la coordinació amb proveïdors externs i altres àrees municipals. L’escala general de valoració, aplicable a tots els criteris de judici de valor i els respectius sub-criteris és la següent: Valoració Puntuació Excel·lent 100% Molt bona 80% Bona 60% Acceptable 40% Insuficient 0%"
+      },
+      {
+        "criterio": "Criteri B2. Proposta de coordinació i governança del servei",
+        "puntos": 15,
+        "como_se_calcula": "Subcriteris: 1. Model de governança i presa de decisions (fins a 5 punts) Claredat, coherència i adequació del model proposat per a la definició de rols, responsabilitats, circuits de validació i presa de decisions. 2. Coordinació entre agents i gestió de les relacions de treball (fins a 5 punts) Adequació dels mecanismes previstos per coordinar la participació dels diferents equips interns, proveïdors externs i resta d'agents implicats en l'execució dels projectes. 3. Gestió de dependències i coordinació dels projectes (fins a 5 punts) Adequació dels procediments previstos per garantir l'alineació entre els diferents projectes, la correcta assignació de responsabilitats i la coordinació de les actuacions dels diferents agents participants. L’escala general de valoració, aplicable a tots els criteris de judici de valor i els respectius sub-criteris és la següent: Valoració Puntuació Excel·lent 100% Molt bona 80% Bona 60% Acceptable 40% Insuficient 0%"
+      },
+      {
+        "criterio": "Criteri B3. Proposta tècnica en definició de solucions digitals",
+        "puntos": 15,
+        "como_se_calcula": "Subcriteris: 1. Capacitat d’anàlisi de necessitats i definició de requeriments (fins a 5 punts) Claredat i adequació de la metodologia proposada per a la identificació de necessitats, recollida de requeriments i traducció a solucions digitals. 2. Criteris tècnics i qualitat de les solucions proposades (fins a 6 punts) Adequació dels criteris tècnics aplicats en la definició de solucions, incloent aspectes d’escalabilitat, mantenibilitat, interoperabilitat i sostenibilitat. 3. Integració en l’ecosistema tecnològic i coordinació amb projectes (fins a 4 punts) Capacitat de la proposta per garantir la coherència i integració de les solucions dins l’entorn tecnològic de l’ICUB, així com la seva coordinació amb múltiples projectes simultanis. L’escala general de valoració, aplicable a tots els criteris de judici de valor i els respectius sub-criteris és la següent: Valoració Puntuació Excel·lent 100% Molt bona 80% Bona 60% Acceptable 40% Insuficient 0%"
+      },
+      {
+        "criterio": "Criteri C1. Oferta econòmica",
+        "puntos": 25,
+        "como_se_calcula": "S’atorgarà la màxima puntuació per cada preu unitari a l’empresa licitadora que formuli el preu unitari més baix que sigui admissible, és a dir, que no sigui anormalment baix i que no superi el preu unitari màxim i a la resta d’empreses licitadores la distribució de la puntuació es farà aplicant la següent fórmula establerta per Instrucció de la Gerència Municipal i aprovada per Decret d’Alcaldia de 22 de juny de 2017, publicat en la Gaseta Municipal del dia 29 de juny, i modificada per Decret d’Alcaldia, de 22 de febrer de 2018, publicat en la Gaseta Municipal el dia 5 de març: [fórmula en imagen: no transcrita, ver notas] Els punts es repartiran, entre els diferents tipus de serveis que formen part del contracte, segons la taula de puntuació següent: Punts màxims Preu unitari màxim Preu/hora enginyer sènior/ coordinador 15 punts 66,44 €/h Preu / hora enginyer junior 10 punts 27,18 €/h S’estableix que els preus unitaris oferts per les empreses licitadores seran d’aplicació durant tota la vigència del contracte, incloses les eventuals pròrrogues, sense que es puguin establir preus diferenciats per al període inicial ni per a les possibles pròrrogues."
+      },
+      {
+        "criterio": "Criteri C2. Millora en els mecanismes de seguiment dels projectes",
+        "puntos": 10,
+        "como_se_calcula": "Es valorarà l'assumpció de compromisos addicionals en matèria de mecanismes de seguiment dels projectes, complementaris als requisits mínims establerts a la clàusula 5.3 del PPT. S'atorgarà la puntuació següent: • Compromís d’implantar un sistema d’indicadors avançat per al seguiment dels projectes (KPI’s, quadres de comandament o equivalents): 5 punts. • Compromís d’incorporar mecanismes automatitzats de monitorització i actualització de l’estat dels projectes (dashboards, integració amb eines corporatives, etc.): 5 punts. Aquestes millores hauran de ser aplicables durant tota l’execució del contracte. Forma d’acreditació: El licitador haurà d’indicar expressament en la seva oferta el compromís d’implantar cadascuna de les millores previstes en aquest criteri durant l’execució del contracte, mitjançant declaració responsable."
+      },
+      {
+        "criterio": "Criteri C3. Millora en la periodicitat i detall del reporting",
+        "puntos": 10,
+        "como_se_calcula": "Es valorarà l'assumpció de compromisos addicionals en matèria de periodicitat i detall del reporting, complementaris als requisits mínims establerts a la clàusula 5.3 del PPT. S'atorgarà la puntuació següent: • Compromís d’increment de la freqüència d’informes de seguiment (fins a 5 punts): o Compromís de realitzar un informe quinzenal addicional: 3 punts. o Compromís de realitzar un informe setmanal addicional: 5 punts. • Compromís d’incorporar informes executius estructurats per a direcció (fins a 5 punts): o Compromís de realitzar informes amb anàlisi de riscos, desviacions i mesures correctores: 5 punts. Aquestes millores hauran de ser aplicables durant tota l’execució del contracte. Forma d’acreditació: El licitador haurà d’indicar en la seva oferta el compromís de millora de la periodicitat dels informes i, si escau, la tipologia d’informe executiu ofert, mitjançant declaració responsable."
+      },
+      {
+        "criterio": "Criteri C4. Millora en la gestió de riscos i incidències",
+        "puntos": 10,
+        "como_se_calcula": "Es valorarà l'assumpció de compromisos addicionals en matèria de gestió de riscos i incidències, complementaris als requisits mínims establerts a la clàusula 5.5 del PPT. S'atorgarà la puntuació següent: • Compromís de disposar d'un sistema estructurat de classificació i priorització d'incidències durant tota l'execució del contracte: 3 punts. • Compromís de disposar de procediments documentats de resposta i escalat d'incidències durant tota l'execució del contracte: 3 punts. • Compromís de disposar d'un sistema de registre i traçabilitat d'incidències integrat en eines corporatives de gestió durant tota l'execució del contracte: 4 punts. Aquestes millores hauran de ser aplicables durant tota l’execució del contracte. Forma d’acreditació: El licitador haurà d’indicar expressament en la seva oferta el compromís d’implantació de cadascun dels elements definits, mitjançant declaració responsable."
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 23
+      }
+    },
+    "formula_precio": {
+      "valor": null,
+      "cita": null
+    },
+    "anormalidad": {
+      "valor": "Es defineixen els límits per a la consideració d’ofertes presumptament anormals o desproporcionades aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d’un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitació.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 23
+      }
+    },
+    "cita": {
+      "doc": "PCAP",
+      "pagina": 17
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": null,
+      "cita": null
+    },
+    "lugar_presentacion": {
+      "valor": "La presentació de l’oferta es farà exclusivament a través del Portal de contractació electrònica de l’Ajuntament de Barcelona: https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 14
+      }
+    }
+  },
+  "notas": [
+    "cuanto_pagan (caso límite): el presupuesto base de licitación es de 57.953,80 € sin IVA, más 12.170,30 € de IVA (21%), en total 70.124,10 € con IVA (PCAP p. 4, cláusula 2.1.1; también p. 1 y p. 5). El valor estimado (VEC) es de 278.178,24 € sin IVA (PCAP p. 6, cláusula 2.2). Los tres importes (57.953,80, 70.124,10 y 278.178,24) coinciden con data/listado.json.",
+    "Diferencia entre presupuesto base y VEC según el pliego (PCAP p. 6, cláusula 2.2 y tabla): el VEC incluye «l’import total que pot ser retribuït a la contractista, incloent-hi possibles pròrrogues». Desglose de la tabla: prestación 2027, 57.953,80 €; prórrogas 2028-2030, 173.861,40 €; modificaciones previstas (20%) de los cuatro años, 46.363,04 €; total, 278.178,24 €. Cada año suma 69.544,56 €. El presupuesto base cubre solo el año inicial, 2027 (tabla presupuestaria, PCAP p. 5). Prórrogas: PCAP p. 7; modificaciones: PCAP p. 34.",
+    "cuanto_pagan: el contrato va por precios unitarios máximos de 66,44 €/h (ingeniero sénior/coordinador) y 27,18 €/h (ingeniero júnior) (PCAP p. 4), con 545 y 800 horas anuales (PCAP p. 5). El presupuesto base es «estimativa» y tiene carácter de «pressupost màxim i limitatiu»; el Ayuntamiento no está obligado a agotarlo (PCAP p. 5, cláusula 2.1.3).",
+    "cierre.fecha_hora: null. El PCAP no da la fecha: remite al anuncio del perfil de contratante y fija como límite las 12:00 del último día (p. 14, cláusula 9.7). El plazo mínimo es de 30 días naturales desde el envío del anuncio a la Oficina de Publicaciones de la UE (p. 14, cláusula 9.6). Si DOUE y perfil difieren, prevalece el DOUE (p. 7 y p. 14). data/listado.json da 2026-12-28 12:00:00 en sus dos fuentes (feed 1044 y api_catalunya), ambas con «zona no declarada en la fuente», por lo que no se ha convertido a hora peninsular. La hora coincide con las 12:00 del PCAP. Es un dato estructurado, no una cita de página; no se ha contrastado con el anuncio del DOUE.",
+    "baremo.formula_precio: null. La fórmula del criterio C1 (PCAP p. 21, cláusula 10.4.1) es una imagen y no sale en el texto extraído. La página renderizada muestra una imagen legible, pero no se ha transcrito; queda para revisión manual. El texto que la acompaña y el reparto de 15 + 10 puntos entre los dos precios/hora están en el criterio C1.",
+    "baremo: el resumen de criterios y puntos está en PCAP p. 17. El detalle está en p. 18 (escala de los juicios de valor), p. 19 (B1 y parte de B2), p. 20 (subcriterios de B2 y B3), p. 21 (C1 y C2), p. 22 (acreditación de C2, C3 y C4) y p. 23 (total). Los subcriterios no se suman aparte. El plan de trabajo tiene un máximo de 15 páginas (p. 18).",
+    "baremo.anormalidad: dudoso. La cláusula 10.6 (PCAP p. 23) fija un 10% por debajo de la media de las ofertas o, con un único licitador, una baja superior al 20% del presupuesto neto, pero no aclara si se aplica a cada precio unitario o al conjunto. La cláusula 10.4.1 (p. 21) habla de precio unitario no anormalmente bajo. Se ha copiado literalmente la cláusula 10.6. La 10.7 (p. 23) añade el rechazo por incumplir obligaciones de subcontratación, ambientales, sociales o laborales, y la exclusión si en la audiencia se evidencian salarios inferiores al precio de mercado.",
+    "Alcance: solo planificación, coordinación, seguimiento y apoyo técnico; no incluye desarrollo. PCAP p. 3: «sense incloure en cap cas la realització directa de desenvolupaments tecnològics». PPT p. 5 (apartado 3.3): «El servei definit en aquest contracte no inclou la realització directa de desenvolupaments». El PPT pide además coordinar la web del Festival Grec (p. 1 y pp. 5-6) y otros proyectos, orientativamente tres al año (p. 7).",
+    "Diferencia PCAP/PPT en los perfiles. Sénior: el PCAP p. 9 pide 5 años de experiencia laboral en informática y al menos 40 horas de formación en Drupal 10 o superior; el PPT pp. 8-9 pide 5 años en coordinación de proyectos tecnológicos y conocimiento acreditable de Drupal, sin mínimo de horas. Júnior: el PCAP p. 10 pide 2 años en informática y al menos 40 horas de formación en Drupal; el PPT p. 9 pide 2 años en apoyo a la gestión de proyectos tecnológicos o digitales y formación acreditable en Drupal, sin horas. No afecta a ningún campo de la ficha.",
+    "Posible solape PCAP/PPT en C4: el PCAP p. 22 puntúa como mejoras sobre la cláusula 5.5 del PPT la clasificación y priorización de incidencias y un registro trazable integrado en herramientas corporativas. El PPT ya exige clasificar y priorizar riesgos e incidencias (p. 13) y mantener un registro trazable integrado con las herramientas de seguimiento (p. 14).",
+    "Diferencia PCAP/PPT en seguridad: el anexo VI del PCAP incluye un apartado 2 para servicios prestados con sistemas propios del proveedor, que exige acreditar la conformidad con el ENS de nivel bajo (PCAP pp. 58-59). El anexo 1 del PPT no contiene ese apartado (pp. 18-23), aunque el PPT p. 14 exige cumplir el ENS de nivel bajo. El PCAP p. 32 menciona además el acceso a la «Plataforma digital de catàleg i adquisició d’entrades», que el PPT no cita.",
+    "Identificadores: el PCAP usa el código de contrato 006_26001719 (p. 1) y el PPT el «codi de petició» 006_P2601048 (p. 1); el objeto que figura en las dos portadas coincide. Ese objeto menciona también aplicaciones y otros servicios digitales; el título de la ficha es el de data/listado.json, que reproduce el objeto de la cláusula 1.1.1 (PCAP p. 3). El PCAP escribe el CPV como 72220000-3 (p. 1) y el listado como 72220000.",
+    "Posibles erratas del PCAP, sin corregir: en el desglose del precio/hora júnior aparece «576 €» de Seguridad Social, y los demás componentes no permiten cuadrar 27,18 € ni leyéndolo como 5,76 € (saldría 27,14 €) (p. 5); la garantía definitiva del 5% figura como 2.899,20 €, pero el 5% de 57.953,80 € es 2.897,69 € (p. 27); la cláusula 10.4.5 llama «mitjançant judici de valor» a los criterios automáticos del sobre C (p. 23).",
+    "cuanto_pagan.forma_pago: se copian las cláusulas 17.2 a 17.4 (PCAP p. 28). La cláusula 17.4 fija factura electrónica mensual y 10 días naturales para revisarla y conformarla; no indica el plazo de pago.",
+    "Paginación: las citas usan la posición en el PDF. El PCAP tiene 65 páginas en el fichero, aunque las impresas dicen «de 59»; las páginas 60-65 son anexos sobre medidas sociales."
+  ]
+}

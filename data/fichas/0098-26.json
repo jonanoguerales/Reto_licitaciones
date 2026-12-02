@@ -1,0 +1,158 @@
+{
+  "expediente": "0098-26",
+  "organo_contratacion": "CIUDAD DE LAS ARTES Y DE LAS CIENCIAS, S.A.U. (CACSA)",
+  "titulo": "Contratación de las licencias de software de servidor para el backup y explotación de la plataforma de virtualización de CACSA en 2027",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["30200000", "48000000"],
+  "que_piden": {
+    "valor": "Renovación, para 2027, del mantenimiento y la suscripción anual de Veeam Data Platform Foundation (10 sockets de Enterprise con Basic Support para licencias perpetuas y 1 suscripción de Production Support) para el backup de la plataforma de virtualización de CACSA, y adquisición de la suscripción anual de 5 licencias de Microsoft Virtual Desktop Access (VDA). Es el Lote 4 (paquetes de software y sistemas de información, pequeño suministro) del SDA TIC2/21-CC. Se contrata el producto ya existente y se entrega digitalmente la documentación de cada suscripción.",
+    "cita": [
+      {"doc": "PCAP", "pagina": 1},
+      {"doc": "PCAP", "pagina": 2},
+      {"doc": "PCAP", "pagina": 6},
+      {"doc": "PCAP", "pagina": 7},
+      {"doc": "PCAP", "pagina": 8}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 8420.5,
+      "cita": [
+        {"doc": "PCAP", "pagina": 2},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 10188.81,
+      "cita": [
+        {"doc": "PCAP", "pagina": 2},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "duracion": {
+      "valor": "1 año. Las suscripciones se renuevan por un año: Veeam Enterprise (periodo 1/1/2027 a 31/12/2027), Veeam Production Support (22/1/2027 a 21/1/2028) y Microsoft VDA (1/4/2027 a 31/3/2028).",
+      "cita": [
+        {"doc": "PCAP", "pagina": 3},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "prorrogas": {
+      "valor": "No están previstas prórrogas ni modificaciones.",
+      "cita": {"doc": "PCAP", "pagina": 2}
+    },
+    "forma_pago": {
+      "valor": "Facturación mensual parcial tras la recepción conforme de los suministros entregados, según la disponibilidad del adjudicatario (entrega parcial permitida). Pago por transferencia bancaria a la cuenta indicada en el alta de proveedor de CACSA, tramitada en la Sede Electrónica (https://sede.cac.es). Facturación exclusivamente electrónica a través de la Sede Electrónica de CACSA, trámite «Entrada y Registro de Facturas». Documentación a entregar con el material: documentación acreditativa de la suscripción o el mantenimiento (claves, números de serie, identificativo del contrato y datos que acrediten la propiedad de la licencia por CACSA), en formato digital, al responsable del departamento de sistemas. Plazo de pago: no consta en la invitación.",
+      "cita": [
+        {"doc": "PCAP", "pagina": 4},
+        {"doc": "PCAP", "pagina": 9}
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "01. Oferta económica (Subtipo: Precio; ponderación 100)",
+        "puntos": 100,
+        "como_se_calcula": "Única puntuación. Se otorga la mejor puntuación a la oferta de menor precio y, proporcionalmente, al resto en forma decreciente según la fórmula de precio. El precio unitario de cada elemento es un precio máximo que no puede ser superado.",
+        "cita": [
+          {"doc": "PCAP", "pagina": 4},
+          {"doc": "ANUNCIO", "pagina": 3}
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "P = X · ( PL – OVE / PL – OME ). Donde: P: puntuación. X: máximo de puntos a otorgar a la oferta más baja que se reciba. X=100. OME: oferta más económica. OVE: oferta que se evalúa. PL: precio de licitación. Aunque se valore la oferta global de la empresa licitadora, el precio unitario de cada uno de los elementos a adquirir supone un precio máximo que no puede ser superado. (En este caso, se entiende como precio unitario de cada elemento el de cada licencia unitaria de producto, para el periodo de suscripción indicado en la licitación).",
+      "cita": {"doc": "PCAP", "pagina": 4}
+    },
+    "anormalidad": {
+      "valor": null,
+      "cita": {}
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    },
+    "cita": [
+      {"doc": "PCAP", "pagina": 4},
+      {"doc": "ANUNCIO", "pagina": 3}
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T14:00",
+      "cita": {"doc": "ANUNCIO", "pagina": 2}
+    },
+    "lugar_presentacion": {
+      "valor": "Presentación electrónica a través de PLACSP. Recepción de ofertas: Dirección General de la Ciudad de las Artes y de las Ciencias S.A., Avda. del Profesor López Piñero, 7 (46013) Valencia.",
+      "cita": [
+        {"doc": "ANUNCIO", "pagina": 1},
+        {"doc": "ANUNCIO", "pagina": 2}
+      ]
+    }
+  },
+  "citas_basicas": {
+    "organo_contratacion": {"doc": "PCAP", "pagina": 1},
+    "titulo": [
+      {"doc": "ANUNCIO", "pagina": 1},
+      {"doc": "PCAP", "pagina": 1}
+    ],
+    "enlace": {"doc": "ANUNCIO", "pagina": 1},
+    "fecha_publicacion": {"doc": "ANUNCIO", "pagina": 1}
+  },
+  "documentacion": {
+    "completa": false,
+    "faltan": [
+      "Pliego de cláusulas administrativas del SDA, citado por cláusulas en la invitación (no es el fichero PCAP.pdf). Hace falta para la forma de pago (plazo de pago, cláusula 32), las penalidades (cláusula 33) y la anormalidad de ofertas (cláusula 17.5).",
+      "Cuadro de características, apartado F (citado en la invitación, punto 12, para los criterios de adjudicación). Hace falta para comprobar el baremo y el total de puntos.",
+      "Documentación del SDA TIC2/21-CC / SDA de la GV (citada en la invitación, puntos 12 y 16, y en el ANUNCIO, página 1). Hace falta para el procedimiento de la oferta (características del procedimiento, documentación de subcontratación) y para confirmar la anormalidad."
+    ]
+  },
+  "dudas_extractor": [
+    {
+      "campo": "citas_basicas.organo_contratacion",
+      "motivo": "La invitación (PCAP p. 1) y la firma (PCAP p. 5) señalan a CACSA como órgano de contratación. El ANUNCIO (p. 1-2) indica como «Entidad Adjudicadora» la Conselleria de Economía, Hacienda y Administración Pública - Central de Compras de la Generalitat Valenciana, con «Tipo de Entidad Adjudicadora: Órgano de Contratación». No consta una delegación expresa. Se toma el valor de la invitación."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "Se toma 1 año (PCAP p. 3 y ANUNCIO p. 1). Pero el PCAP p. 8 indica para la licencia Microsoft VDA un «Duración del contrato de tres años» con nuevo Open Value y facturación anual. No queda claro si el objeto es de 1 año o de 3."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "Plazo de pago no consta en la invitación. La cláusula 32 del PCAP del SDA no está en la carpeta (documentacion.faltan)."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "La fórmula se transcribe del texto del PCAP p. 4 y se compara con la imagen de la página: en la imagen aparecen guiones entre PL y OVE/OME (PL – OVE / PL – OME). No queda claro el agrupamiento de la fracción (si es (PL – OVE)/(PL – OME) o PL – (OVE/PL) – OME). Se transcribe literal. No aparecen umbrales por número de ofertas, exclusiones de medias ni plazos de justificación de ofertas anormales en la invitación; tampoco constan en el ANUNCIO. Puede que estén en la cláusula 17.5 del PCAP del SDA, que no está en la carpeta."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "La invitación no contiene régimen de ofertas anormalmente bajas. Remite a la cláusula 17.5 del PCAP del SDA, que no está en la carpeta."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "El documento no declara un total de puntos. Solo fija X=100 como máximo de puntos para la oferta más baja (PCAP p. 4) y la ponderación 100 del criterio (ANUNCIO p. 3). Se deja en null."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "La hora 14:00 aparece en el ANUNCIO p. 2 («Hasta el 09/12/2026 a las 14:00») y en el registro ATOM (EndDate 2026-12-09, EndTime 14:00:00), sin zona horaria declarada. La invitación (punto 5) solo dice «El indicado en la invitación», sin fecha. Se toma la hora peninsular del ANUNCIO sin convertir."
+    }
+  ],
+  "notas": [
+    "ANUNCIO.pdf es el «Documento de Pliegos» (DOC_CD) de la PLACSP, publicado el 24-11-2026 a las 13:39 (p. 1), no un anuncio de licitación. Se usa como documento de pliegos y no como anuncio de licitación.",
+    "PCAP.pdf es el «Anexo 5. Invitación a la contratación específica» (11 págs.). Hace de PCAP y de PPT: el Anexo I (PPT, págs. 6-9) y el Anexo II (modelo de oferta, págs. 10-11) están incluidos en el mismo fichero. No hay PPT.pdf.",
+    "Tipo de procedimiento: Procedimiento Restringido, tramitación ordinaria, presentación electrónica a través de PLACSP (ANUNCIO p. 1). Sistema de contratación: «Contrato basado en un Sistema Dinámico de Adquisición» (ANUNCIO p. 1, cita textual). Características del procedimiento «de acuerdo con lo previsto en el SDA de la GV». La invitación lo confirma: «SDA TIC2/21-CC_Lote 4» (PCAP p. 1) y «Lote Nº 4» (PCAP p. 2). Por tanto sí se basa en un sistema dinámico de adquisición.",
+    "Contrato no sujeto a regulación armonizada (ANUNCIO p. 1). Financiación: no hay fondos de la UE ni del Plan de Recuperación (PCAP p. 1, ANUNCIO p. 3).",
+    "Valor estimado 8420.5 EUR, sin IVA (PCAP p. 2, punto 7.2; ANUNCIO p. 1). No se incluye en la ficha porque la estructura no tiene ese campo.",
+    "Garantía del contrato: no aplica (PCAP p. 4, punto 13). No hay requisitos de solvencia técnica complementaria (PCAP p. 2, punto 4). No hay muestras (PCAP p. 2, punto 6).",
+    "No hay enlace de publicación en el ANUNCIO distinto del detalle de PLACSP. La URL de la ficha es la del detalle de licitación (ANUNCIO p. 1).",
+    "Subcontratación permitida, sin limitación (PCAP p. 4, punto 16; ANUNCIO p. 3).",
+    "El registro ANUNCIO_ATOM indica ProcedureCode 2 y ContractingSystemCode 4. No se interpreta el código: el dato textual del ANUNCIO (Procedimiento Restringido, SDA) es la fuente del campo.",
+    "El listado (data/listado.json) avisa de que no hay anuncio DOC_CN, solo DOC_CD del 2026-11-24. Esta ficha no contradice el aviso.",
+    "El ANUNCIO_ATOM enlaza dos documentos generales sin fichero en la carpeta: «Acuerdo de iniciación del expediente» y «Memoria justificativa». No se usan en la ficha.",
+    "Fórmula de precio: transcrita de la imagen de la página 4 del PCAP, ya que el texto de la capa de texto omite los guiones. Está en la imagen y en el texto, con la sola duda del agrupamiento.",
+    "El desglose por partidas del punto 7.1 (PCAP p. 2) no se transcribe: los importes unitarios no salen bien como texto y no hay campo para ellos en la ficha. El importe total sin IVA y con IVA sí consta (8.420,50 y 10.188,81). Coincide con el ANUNCIO p. 1 y con el ATOM.",
+    "Sobre el texto por páginas: no se ha guardado en data/texto/0098-26/. Los PDF se han leído con leer_pdf.py texto (solo salida por pantalla). Las imágenes de las páginas PCAP 4 y ANUNCIO 1 se guardaron como PNG solo en la carpeta temporal asignada.",
+    "Órgano: el PCAP y la firma de la invitación (p. 5) identifican a CACSA como órgano de contratación (Directora General, «Órgano de Contratación»). Ver duda citas_basicas.organo_contratacion."
+  ]
+}

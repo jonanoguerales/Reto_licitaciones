@@ -1,0 +1,452 @@
+{
+  "expediente": "CONTR/2026/0000000550",
+  "organo_contratacion": "Ferrocarrils de la Generalitat de Catalunya",
+  "titulo": "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/8a694412-474c-415a-8f12-49c302358fb4/300948025",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "79342000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      },
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/organ/nom"
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "RECTIFICACION",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/dataPublicacioReal"
+      },
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/tipusEsmena/ca"
+      },
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/motiuEsmena/ca"
+      }
+    ]
+  },
+  "que_piden": {
+    "valor": "Servicio de medición y analítica del rendimiento de los sitios web, aplicaciones móviles y tiendas en línea de FGC Turisme. Incluye mantener y desarrollar mejoras del plan de medición y etiquetado (Google Analytics 4 y Tag Manager), y crear informes y cuadros de mando en Looker Studio, que la corrección pasa a llamar Google Data Studio, y Power BI. También se implantará un sistema de gestión del consentimiento de cookies y se prestará consultoría especializada. La fase 1 es una auditoría de 2 meses como máximo; la fase 2 dura hasta el final del contrato.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "RECTIFICACION",
+        "pagina": 1
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 30000.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 36300.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "S’estableix un termini de vigència del contracte comptador des de la seva data de formalització i fins al 31 de desembre de 2028.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Arribada la data de finalització aquest contracte no es podrà prorrogar.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "L’abonament de les prestacions es realitzarà d’acord amb els següents terminis parcials prèvia conformitat d’FGC/Vallter/AMSA: - 5% a la formalització del contracte - 10% a la finalització de la fase 1 segons punt 4.5 del plec tècnic d’aquesta licitació - 85% corresponent a la fase 2 segon punt 4.5 del plec tècnic d’aquesta licitació mensualment fins a la finalització del contracte. El pagament es realitzarà mitjançant transferència bancària, en els terminis establerts a la normativa vigent. El termini de pagament començarà a computar des de la data de recepció dels documents que acreditin total o parcialment l’execució del contracte. No s’admetran girs ni endossos. El contractista estarà obligat en tot allò que determini la legislació vigent de facturació electrònica amb la Llei 25/2013, ordre ECO 306/2015 de 23 de setembre del 2015, així com altra normativa que esdevingui, facilitant factura proforma o albarà valorant les prestacions un cop obtingut el codi de recepció facturarà electrònicament. FGC podrà exigir, juntament amb la factura, l’acreditació del compliment de les obligacions en matèria de seguretat social de l’empresa. (PPT, p. 9): 10% a la recepció i certificació de conformitat dels treballs d’auditoria previstos a l’inici dels sistemes actualment en producció amb proformes valorades i memòria de les actuacions realitzades. (PPT, p. 10): Liquidació mensual de l’import corresponent als serveis realitzats amb proformes valorades i memòria de les actuacions realitzades durant el mes. Per a la liquidació dels serveis és imprescindible haver presentat les factures proforma de treballs i serveis prestats amb la descripció i memòria de les actuacions documentada als responsables d’FGC i que aquests en validin el contingut.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        },
+        {
+          "doc": "PPT",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta en concepte de preu",
+        "puntos": 49,
+        "como_se_calcula": "Els licitadors hauran de presentar una oferta respecte el pressupost de licitació per al Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d’FGC. El licitador no podrà superar en la seva oferta el pressupost de licitació establert com a màxim això és 30.000,00 €, abans d’IVA,. L’oferta més baixa, la més econòmica, obtindrà la màxima puntuació, això és 49 punts. A la resta de propostes, se les puntuarà d’acord amb la puntuació obtinguda de l’aplicació de la següent fórmula: Pv=[1-((Ov-Om)/IL)×(1/Vp)]×49 On: Pv = Puntuació de l’oferta a Valorar Om = Oferta Millor Ov = Oferta a Valorar IL = pressupost de licitació Vp=valor de ponderació=1. El licitador que superi en la seva oferta el pressupost de la licitació establert com a màxim, serà exclòs. El sistema de valoració emprat per valorar les proposicions econòmiques és l’establert a la Directriu 1/2020 d’aplicació de fórmules de valoració i puntuació de les proposicions econòmica i tècnica de la Direcció General de Contractació Pública.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 52
+          }
+        ]
+      },
+      {
+        "criterio": "Projectes addicionals del Responsable del servei i/o l’analista digital",
+        "puntos": 20,
+        "como_se_calcula": "Es valoraran el número de projectes addicionals als sol·licitaTs com a solvència tècnica (un projecte de cada tipus per cada professional) dins del període 2024-2026, d’acord amb el següent criteri: 1 punt per professional i projecte addicional acreditat fins a un màxim de 5 punts per a cada tipus de projecte: a) Projecte de desenvolupament d’un sistema de mesura de rendiment de llocs web de comerç electrònic amb Google Analytics 4 incloent la definició d’un pla de mesura i una guia d’etiquetatge: 1 punt per professional i projecte addicional acreditat. b) Projecte de desenvolupament d’un sistema de mesura de rendiment de llocs web de comerç electrònic amb Google Analytics 4 per a empreses que facturin almenys 500.000€/anuals a través d'aquest canal de comercialització: 1 punt per professional i projecte addicional acreditat c) Projecte de creació d’informes i quadres de comandament per a la monitorització del rendiment de llocs web de comerç electrònic amb l’eina Looker Studio de Google: 1 punt per professional i projecte addicional acreditat d) Projecte d’implementació de sistemes de gestió de consentiment de instal·lació de galetes d’internet en llocs web de comerç electrònic d’acord amb la normativa legal vigent: 1 punt per professional i projecte addicional acreditat. L’acreditació es realitzarà mitjançant els certificats corresponents expedits pels clients del licitador, i/o currículums de l’equip amb detall de l’experiència professional. FGC podrà requerir altra documentació addicional que acrediti el compliment de l’experiència requerida. (RECTIFICACION, p. 1): Es modifiquen a tots els documents de l’expedient de referència totes les cites on s’indica “Looker Studios” per les de “Google Data Studio”.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 53
+          },
+          {
+            "doc": "RECTIFICACION",
+            "pagina": 1
+          }
+        ]
+      },
+      {
+        "criterio": "Reducció termini primera fase",
+        "puntos": 7,
+        "como_se_calcula": "Es valorarà que el licitador ofereixi un menor termini per a l’execució de la primera fase del servei segons punt 3.2 del plec tècnic d’aquesta licitació de 2 mesos (l’oferta ha de ser per sota de 2 mesos -8 setmanes- i amb un mínim de 1 mes – 4 setmanes-). El licitador que ofereixi el menor termini d’execució de la fase 1 (en setmanes) obtindrà la màxima puntuació, això és 7 punts. A la resta de propostes, se’ls assignarà la puntuació que resulti de l’aplicació de la següent fórmula: Punts atorgats = (Menor termini ofert (setmanes) / Termini de la oferta que puntua (setmanes)) x 7. El licitador que ofereixi un termini igual a 8 setmanes obtindrà 0 punts. En el cas que el licitador ofereixi un termini inferior a 4 setmanes es considerarà, a efectes de valoració, que oferta un termini igual 4 setmanes i es valorarà amb una puntuació de 7 punts.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 53
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 54
+          }
+        ]
+      },
+      {
+        "criterio": "Augment de les certificacions de les eines Google Analytics, Google TagManager i Looker Studio entre els membres de l’equip professional mínim",
+        "puntos": 8,
+        "como_se_calcula": "Es valorarà que el licitador ofereixi membres de l’equip professional amb certificacions addicionals a les mínimes sol·licitades com a solvència tècnica (1 certificació de cada una de les eines). S’atorgarà 2 punts per cada certificació addicional acreditada fins a un màxim de 8 punts: Certificació eina Google Tag Manager = 2 punts; Certificació eina Looker Studio = 2 punts; Certificació eina Google Analytics = 2 punts. (RECTIFICACION, p. 1): Es modifiquen a tots els documents de l’expedient de referència totes les cites on s’indica “Looker Studios” per les de “Google Data Studio”. (RECTIFICACION, p. 2): L’acreditació es realitzarà mitjançant la presentació dels certificats de formació específica o altres acreditacions emeses per Google o per tercers que permetin acreditar suficientment els coneixements en aquestes eines. FGC podrà requerir altra documentació addicional que acrediti el compliment de l’experiència requerida.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 54
+          },
+          {
+            "doc": "RECTIFICACION",
+            "pagina": 1
+          },
+          {
+            "doc": "RECTIFICACION",
+            "pagina": 2
+          }
+        ]
+      },
+      {
+        "criterio": "Disposició de membres de l’equip professional mínim amb certificació programa Power Bi Data Analyst Associate",
+        "puntos": 4,
+        "como_se_calcula": "Es valorarà que el licitador ofereixi membres de l’equip professional amb certificació del programa Power Bi Data Analyst Associate. S’atorgarà 2 punt per cada membre de l’equip professional mínim que acrediti aquesta certificació. Certificació programa Power BI Data Analyst Associate = 2 punt. L’acreditació es realitzarà mitjançant la presentació del certificat corresponent expedit per Microsoft. FGC podrà requerir altra documentació addicional que acrediti el compliment de l’experiència requerida.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 54
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 55
+          }
+        ]
+      },
+      {
+        "criterio": "Adscripció d’especialistes addicionals de suport",
+        "puntos": 2,
+        "como_se_calcula": "Es valorarà que el licitador ofereixi especialistes addicionals de suport als sol·licitats com equip mínim professional. S’atorgarà 1 punt per cada especialista addicional, fins un màxim de 2 punts: Certificat o acreditació especialitzada en SEO (Search Engine Optimitation) = 1 punt; Certificat o acreditació especialitzada en compliance en protecció de dades personals, privacitat o delegat de protecció de dades (RGPD/LOPDGDD) = 1 punt. Aquests especialistes no es poden considerar-se membres de l’equip professional adscrit a l’execució del contracte, atès que la seva intervenció en el servei objecte de la licitació només serà en cas de consultes puntuals. L’acreditació es realitzarà mitjançant els certificats o acreditacions corresponents emeses per entitats formatives, i/o currículums de l’equip amb detall de l’experiència professional. FGC podrà requerir altra documentació addicional que acrediti el compliment de l’experiència requerida.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 55
+          }
+        ]
+      },
+      {
+        "criterio": "Condicions de qualitat social basada en les condicions laborals dels treballadors",
+        "puntos": 4,
+        "como_se_calcula": "El licitador que acrediti el major percentatge del personal adscrit a l’execució del contracte amb contracte laboral indefinit en el moment de presentar l’oferta o compromís de transformació a indefinit abans de la formalització del contracte, se li assignarà la màxima puntuació, això és 4 punts. Entre aquest personal adscrit s’haurà d’incloure, com a mínim, el requerit a la solvència i és podrà incloure aquell personal que el licitador consideri necessari i imprescindible per a la correcta execució del contracte, amb una dedicació mínima del 50%. A la resta se’ls assignarà la puntuació que resulti de l’aplicació de la següent fórmula: Punts atorgats = (% amb contracte indefinit a l′equip de l′oferta que es puntua / Major % amb contracte indefinit a l′equip ofertat) x 4. Haurà de mantenir-se el percentatge ofert durant tota la vigència del contracte. L’acreditació d’aquest criteri es farà a través de l’aportació d’una declaració responsable al respecte per part del licitador indicant els treballadors adscrits, la dedicació de cadascun d'ells (mínim 50%), el treball que realitzarà cadascun d’ells en l’execució del contracte i el tipus de contracte (indefinit o temporal, i/o, en aquest últim cas, si escau, compromís de transformació dels temporals en indefinits). FGC podrà requerir altra documentació addicional que acrediti el compliment del criteri.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 55
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 56
+          }
+        ]
+      },
+      {
+        "criterio": "Criteri d’igualtat de gènere",
+        "puntos": 3,
+        "como_se_calcula": "El licitador que acrediti el major percentatge de dones adscrites a l’execució del contracte en el moment de presentar l’oferta, se li assignarà la màxim puntuació, això és 3 punts. A la resta de licitadors se’ls assignarà la puntuació que resulti de l’aplicació de la següent fórmula: Punts atorgats = (% Proporció de dones en l′equip de l′oferta que es puntua / % Oferta amb major proporció de dones en l′equip) x 3. El percentatge ofert es mantindrà durant tota la vigència del contracte.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 56
+          }
+        ]
+      },
+      {
+        "criterio": "Mesures de conciliació",
+        "puntos": 2,
+        "como_se_calcula": "Es valorarà el licitador que disposi mesures de conciliació entre la vida personal i laboral a la plantilla que executi el contracte addicionals a les establertes a la normativa i al conveni col·lectiu al qual s’addereix l’empresa (xecs de serveis, menjadors, guarderies, millores en reduccions de jornades, excedències, llicències, flexibilitat horària...) en el moment de presentar l’oferta. S’atorgarà 1 punt per cada mesura, fins un màxim de 2 punts: Mesura favorable a la conciliació entre la vida personal i laboral a la plantilla que executi el contracte = 1 punt. L’acreditació d’aquest criteri es farà a través de l’aportació d’una declaració responsable al respecte per part del licitador, juntament amb el llistat de mesures FGC podrà requerir altra documentació addicional que acrediti el compliment del criteri.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 56
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 57
+          }
+        ]
+      },
+      {
+        "criterio": "Condicions mediambientals i d’execució",
+        "puntos": 1,
+        "como_se_calcula": "Compromís d’utilització de vehicles elèctrics o de baix consum que es considerin adequats per al transport de treballadors per a l’execució del servei objecte d’aquest contracte. Es valorarà un màxim de 1 vehicle: Compromís d′utilització de 1 vehicle elèctric o de baix consum (distintiu 0 o ECO DGT) = 1 punt. Compromís d′utilització de 1 vehicle de baix consum (distintiu C de la DGT) = 0,5 punt. L’acreditació d’aquest criteri es farà a través de l'aportació de la fitxa tècnica amb el marcatge CE del vehicle o carta de compromís conforme abans de la signatura del contracte es disposarà del vehicle ofert amb la corresponent fitxa tècnica.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 57
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Pv=[1-((Ov-Om)/IL)×(1/Vp)]×49 On: Pv = Puntuació de l’oferta a Valorar Om = Oferta Millor Ov = Oferta a Valorar IL = pressupost de licitació Vp=valor de ponderació=1",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 52
+        }
+      ]
+    },
+    "anormalidad": {
+      "valor": "El càlcul de la baixa desproporcionada s’aplicarà sobre el preu global de l’oferta, incloent només les partides que admeten baixa segons els paràmetres per determinar possibles valors anormals o desproporcionats previstos a la clàusula 6.1.2 del present plec. En el supòsit que alguna de les ofertes pugui ser considerada que conté valors anormals o desproporcionats, FGC farà el requeriment corresponent a la valoració de la seva oferta, en els termes previstos a la LCSP. L’empresa licitadora tindrà un termini de tres dies hàbils, a comptar des de la data de recepció de la sol·licitud, per presentar les justificacions per escrit. Es considera un paràmetre objectiu per apreciar que les proposicions no poden ser complertes com a conseqüència de la inclusió de valors anormalment baixos la indicació d’un preu inferior als costos mínims per categoria professional, segons el conveni laboral vigent, així com també que no compleix amb les obligacions aplicables en matèria medi ambiental i social. En tot cas, es considerarà que una oferta és anormalment baixa en el cas de que es constati l’incompliment del conveni col·lectiu sectorial vigent. Paràmetres per determinar que una oferta pot contenir valors anormals o desproporcionats: En el cas de que concorri un únic licitador: Es considera que una oferta pot contenir valors anormals o desproporcionats si l’oferta econòmica presenta una baixa respecte el pressupost de licitació/preu unitari superior o igual al 25%. En el cas de que concorrin 2 licitadors: Es considera que una oferta pot contenir valors anormals o desproporcionats si l’oferta econòmica presenta una baixa respecte el pressupost de licitació/preu unitari superior o igual al 20%. En el cas que concorrin 3 licitadors: Es considerarà que una oferta conté valors anormals o desproporcionats quan la seva proposta econòmica sigui inferior en més d’un 15% a la mitjana aritmètica de les ofertes presentades, calculada amb dos decimals. No obstant això, si entre aquestes ofertes n’hi ha que superen la mitjana en més de 10 punts percentuals, es recalcularà la mitjana excloent aquestes ofertes, tot mantenint el mateix llindar de 15% aplicable en aquest cas per determinar una oferta presumptament desproporcionada. En el cas de que concorrin 4 o més licitadors: Es considerarà que una oferta conté valors anormals o desproporcionats quan la seva proposta econòmica sigui inferior en més d’un 15% a la mitjana aritmètica de les ofertes presentades, calculada amb dos decimals. No obstant això, si entre aquestes ofertes n’hi ha que superen la mitjana en més de 10 punts percentuals, es recalcularà la mitjana excloent aquestes ofertes, tot mantenint el mateix llindar de 15% aplicable en aquest cas per determinar una oferta presumptament desproporcionada. Així mateix, en cas d’ofertes presentades per empreses del mateix grup, únicament es tindrà en compte a efectes de càlcul de la mitjana l’oferta més baixa de les presentades per les empreses del grup.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 21
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 22
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 52
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 53
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 54
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 55
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 56
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 57
+      },
+      {
+        "doc": "RECTIFICACION",
+        "pagina": 1
+      },
+      {
+        "doc": "RECTIFICACION",
+        "pagina": 2
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-01T12:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Les propostes es presentaran en el termini màxim que s’assenyala en l’anunci de licitació, mitjançant l’eina de Sobre Digital accessible a l’adreça web indicada a l’anunci de licitació. Les ofertes presentades en suport físic al registre d’FGC, per correu, correu administratiu o altre sistema que no sigui l’eina del Sobre Digital, no seran admeses.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesBasiquesPublicacio/tipusOfertaElectronica/ca"
+        }
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "fecha_publicacion",
+      "motivo": "Las fuentes no coinciden y NO se resuelve aquí. 24/11/2026: ANUNCIO_JSON /dataPublicacioReal (2026-11-24T06:18:05.692Z) y API (2026-11-24T07:18). 05/11/2026: fecha del DOC_CN del feed 1044 (Perfil del contratante) y primera versión del feed (2026-11-05T16:03, estado PUB), según data/listado.json; esa publicación no está en la carpeta. El registro del 24/11 se declara ESMENA (/publicacio/tipusEsmena/ca = «Esmena») y su motivo dice: «El contingut de la present esmena s’ajusta al document publicat a l’anunci de licitació, anomenat “POS159-26 Esmena PCAP - signed”. S’estableix nou termini de presentació d’ofertes.» Por tanto, el 24/11 consta como publicación de una corrección, no como primera publicación acreditada. Ningún PDF indica en su texto la fecha de publicación: la portada del PCAP solo pone «10/2026» (p. 1) y la RECTIFICACION no está fechada en el texto. Los metadatos de los PDF son indicios, no prueban la publicación: PCAP y PPT creados el 05/11/2026 (07:36 y 07:37); RECTIFICACION creada el 23/11/2026 (12:59) y modificada el 24/11/2026 (07:08). Se conserva 2026-11-24 por indicación del orquestador, porque lo exige el validador: que el validador lo acepte no confirma la fecha. Además, solo la respalda un registro. Revisar a mano si una corrección publicada el 24/11 entra en el criterio de fecha."
+    },
+    {
+      "campo": "enlace",
+      "motivo": "Ningún documento contiene la URL completa del anuncio: el valor viene de data/listado.json. ANUNCIO_JSON solo tiene sus identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId) y el PCAP (p. 10), la dirección general de la plataforma."
+    },
+    {
+      "campo": "titulo",
+      "motivo": "No hay anuncio en PDF. La denominación exacta, con «(ref. POS159/26)», solo está en ANUNCIO_JSON. PCAP (p. 1) y RECTIFICACION (p. 1) respaldan el nombre del servicio, y la RECTIFICACION también la referencia POS159/26. La portada del PPT (p. 1) usa otro nombre: «SERVEI D’ANALÍTICA DE RENDIMENT DE LLOCS WEB, APLICACIONS MÒBILS I BOTIGUES EN LÍNIA D’FGC TURISME»."
+    },
+    {
+      "campo": "organo_contratacion",
+      "motivo": "Contratación conjunta de tres entidades: FGC «actua com a òrgan de contractació principal», junto con Vallter SA y Actius de Muntanya, SA, y se formaliza un contrato por entidad (PCAP p. 2). Los documentos identifican a la entidad, pero no el cargo u órgano unipersonal o colegiado que ejerce la competencia, ni mencionan una delegación. La resolución de aprobación del expediente no está en la carpeta."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "El PCAP (p. 5) fija el final en el 31/12/2028, y ANUNCIO_JSON lo repite en /publicacio/dadesPublicacioLot/0/duradaTermini/observacions/ca. Sin embargo, los campos numéricos de /publicacio/dadesPublicacioLot/0/duradaTermini indican 1 año, 1 mes y 26 días, plazo que no llega a esa fecha si el contrato se formaliza tras el cierre de ofertas (diciembre de 2026). Se conserva el texto del PCAP. No consta la fecha de formalización."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "El primer 5 % se abona «a la formalització del contracte» según el PCAP (p. 7), pero «a l’inici del contracte» según el PPT (p. 9). Se conserva el PCAP: su cláusula 1.3 (p. 11) le da prevalencia sobre el PPT en caso de contradicción. El 85 % se abona mensualmente según el PCAP (p. 7), y el PPT (p. 10) precisa que se liquida cada mes el importe de los servicios realizados; no consta una cuota fija. El plazo de pago remite a la normativa vigente, sin número de días. Se exige factura electrónica, pero no se identifica el punto de entrada ni cómo se reparte la facturación entre las tres entidades."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "Ningún documento declara un total en puntos. El PCAP (p. 52) indica «Criteris automàtics (objectius): 100 %», que es una ponderación, y reparte 49 puntos (p. 52) y 51 puntos (p. 53). No se escribe la suma como total declarado."
+    },
+    {
+      "campo": "baremo.criterios[1]",
+      "motivo": "El PCAP no es coherente sobre la experiencia mínima de la que parte el cómputo: la p. 53 habla de «un projecte de cada tipus per cada professional», mientras que la p. 44 pide 1 experiencia de cada tipo «entre els perfils» del responsable y el analista. El modelo de oferta (p. 49) indica mínimo 1 y máximo 6 por tipo, sin separar por profesional. La RECTIFICACION (p. 1) cambia el nombre «Looker Studios» (en plural), pero el PCAP dice «Looker Studio»; se copian ambos textos. No cambia los puntos."
+    },
+    {
+      "campo": "baremo.criterios[2]",
+      "motivo": "El texto exige un plazo inferior a 8 semanas (p. 53), pero el modelo de oferta admite un máximo de 8 (p. 50). Con 8 semanas, la regla expresa da 0 puntos (p. 54), aunque la fórmula daría un valor mayor que 0; tampoco se aclara qué ocurre si la oferta más corta es de 8 semanas. Se copian la fórmula y la regla."
+    },
+    {
+      "campo": "baremo.criterios[3]",
+      "motivo": "Criterio modificado por la RECTIFICACION. El PCAP (p. 54) pedía certificados «expedits per Google»; el texto corregido (RECTIFICACION p. 2) admite formación específica u otras acreditaciones «emeses per Google o per tercers». En la ficha figura la acreditación corregida. El nombre del criterio se copia del PCAP, seguido de la corrección general de «Looker Studios» (en plural) por «Google Data Studio» (RECTIFICACION p. 1), aunque el PCAP usa el singular. Los 8 puntos no cambian. No se indica un máximo por herramienta."
+    },
+    {
+      "campo": "baremo.criterios[4]",
+      "motivo": "El PCAP (p. 54) da 2 puntos por cada miembro certificado, hasta 4, pero el modelo de oferta (p. 50) solo permite responder «Si/No», sin indicar cuántos miembros."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "La fecha solo consta en registros: ANUNCIO_JSON da 2026-12-01T11:00:00.000Z, que en hora peninsular de invierno (UTC+1) son las 12:00. Coincide con la API catalana y el feed 1044 (12:00, sin zona), pero no es una comprobación independiente. El PCAP (pp. 5 y 18) remite al anuncio y no hay anuncio en PDF. La corrección del 24/11 fija un «nou termini de presentació d’ofertes» (/publicacio/motiuEsmena/ca); la RECTIFICACION en PDF no menciona ningún plazo y el plazo anterior no figura en la carpeta."
+    },
+    {
+      "campo": "cierre.lugar_presentacion",
+      "motivo": "El PCAP (p. 18) remite al anuncio para la dirección web de Sobre Digital. No hay anuncio en PDF y ANUNCIO_JSON confirma la herramienta, pero no da la URL de presentación."
+    }
+  ],
+  "notas": [
+    "RECTIFICACION leída entera y comparada con el PCAP y el PPT. Tiene tres correcciones: (1) en todos los documentos, «Looker Studios» pasa a «Google Data Studio» (p. 1); (2) cambia la acreditación de la solvencia del anexo 1B, apartado e (RECTIFICACION p. 1, PCAP p. 45); (3) cambia la acreditación del criterio 2.3 del anexo 4 (RECTIFICACION pp. 1-2, PCAP p. 54). No cambia importes, duración, pago, puntos, fórmulas ni reglas de anormalidad.",
+    "La RECTIFICACION corrige el apartado e de la solvencia (PCAP p. 45), pero no menciona la frase de la p. 43 que exige «les certificacions que atorga Google» y las de Microsoft para Power BI. Esa frase queda incompleta («pel criteri”.»). Puede haber una contradicción en la solvencia, que no es un campo de la ficha.",
+    "Valor estimado: 36.000,00 € sin IVA = 30.000,00 € de presupuesto + 0,00 € de prórrogas + 6.000,00 € de posibles modificaciones (PCAP p. 3). No es el presupuesto base. ANUNCIO_JSON coincide con los importes y con que no se prevén prórrogas.",
+    "Sin lotes (PCAP pp. 2-3). El presupuesto total de 30.000,00 € sin IVA se reparte entre FGC (25.800,00 €), Vallter (1.800,00 €) y AMSA (2.400,00 €) (PCAP p. 4). Expedientes: CONTR/2026/550, 551 y 552 (PCAP p. 2). El PCAP usa 550 y el registro, 0000000550.",
+    "CPV 79342000, servicios de marketing: coincide en PCAP (p. 5) y ANUNCIO_JSON.",
+    "Fórmulas transcritas tras comparar el texto con las imágenes de las páginas 52, 54 y 56 del PCAP; también se miraron las páginas 55 y 57. Las fracciones se escriben en una línea con «/» y paréntesis. Se conservan erratas como «Optimitation» y «2 punt». Las tablas de las páginas 4, 49 y 50 también se comprobaron en imagen. En los criterios, «(RECTIFICACION, p. X)» indica de dónde sale el texto, igual que «(PPT, p. X)» en la forma de pago: no figura en los documentos. El 10 % del PPT es el mismo que el del PCAP, no otro pago.",
+    "ANEXOS es el anexo 2 del PPT: política de FGC Turisme (p. 1, solo imagen) y criterios ambientales para proveedores (pp. 2-4). El texto extraído pierde líneas, así que las cuatro páginas se leyeron en imagen. No afecta a ningún campo.",
+    "El anexo 1 del PPT (p. 11) enlaza documentación externa del proyecto actual (Dropbox) y cuadros de mando de Data Studio. No se han consultado porque no se usa la red y no hacen falta para la ficha.",
+    "documentos.json también incluye la memoria justificativa, la resolución de aprobación y el ZIP de anexos editables, que no están descargados. El PCAP ya incluye los modelos (pp. 40-63). No hay anuncio en PDF ni registro de la publicación del 05/11. Serviría para aclarar la fecha de publicación, pero no se marca como documentación incompleta porque hay un registro oficial y la discrepancia consta como duda.",
+    "Relación con software, web o IA: es un servicio de analítica web y de aplicaciones. Incluye mantener y desarrollar el sistema de medición, configurar GA4, crear cuadros de mando, implantar la gestión del consentimiento de cookies y pagar licencias si hace falta (PPT pp. 3-6). No incluye desarrollar los sitios web, aplicaciones o tiendas: el PPT prevé colaborar con sus desarrolladores (pp. 4-5). Los documentos leídos no mencionan la IA.",
+    "No se han encontrado instrucciones dirigidas a un asistente en los documentos."
+  ]
+}

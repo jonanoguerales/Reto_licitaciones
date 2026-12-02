@@ -1,0 +1,297 @@
+{
+  "expediente": "55027/2026",
+  "organo_contratacion": "Concejalía Delegada del Ayuntamiento de Eivissa",
+  "titulo": "Servicios mantenimiento, actualización y soporte de los sistemas EUROCOP y subsistemas de la policía local de Eivissa.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSVdLbvLasidkQsA7ROvsg%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "50324200",
+    "72230000",
+    "72261000",
+    "72267000",
+    "72320000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "titulo": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "enlace": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  },
+  "que_piden": {
+    "valor": "Mantenimiento, actualización, soporte técnico e integración de los sistemas policiales EuroCop (Cube, Mobile y Mobile ANPR), con el radar Tradesegur y la app móvil de la Policía Local de Eivissa, incluidas las integraciones con DGT, padrón, AS400, 112 y GESTIONA, y la migración de datos. Incluye soporte (4 horas en incidencias críticas), mantenimiento correctivo, evolutivo y adaptativo, y formación. Lote único, duración de 4 años y valor estimado de 39.669,42 € sin IVA; procedimiento abierto simplificado abreviado.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 2
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 3
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 3
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 39669.42,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 48000.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "4 años. Fecha de inicio del servicio: desde la recepción del decreto de adjudicación.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "No se admite prórroga del contrato.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Pago contra factura, una vez ejecutada y recibida de conformidad la prestación. Periodicidad de facturación: SEMESTRAL. Facturas electrónicas a través de FACe; las entidades no obligadas las presentarán en el Registro General del Ayuntamiento de Eivissa. Datos de la factura: oficina contable L01070260, órgano gestor L01070260 y unidad tramitadora LA0004487. Tramitación: la factura debe ser conformada por el Responsable del Contrato con el visto bueno del concejal delegado del área; el pago se efectuará dentro del plazo máximo del artículo 198 de la Ley 9/2017 (el cuadro no fija un número de días). Documentación con la factura: certificado de la Seguridad Social de estar al corriente del pago de las cuotas de los trabajadores adscritos (y, en su caso, de la subcontratista) y certificado de la AEAT de estar al corriente de sus obligaciones tributarias, o autorización expresa para que el Ayuntamiento consulte los datos de la TGSS y la AEAT.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 23
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta económica (precio)",
+        "puntos": 60,
+        "como_se_calcula": "P = 60 X (OB/O). Donde: P = Corresponde a la puntuación de cada oferta; OB = Corresponde a la oferta más baja; O = Corresponde a la oferta a puntuar.; 60 = Es la puntuación máxima que se otorga por la oferta económica. El valor máximo (60 puntos) corresponderá a la oferta económica más baja de acuerdo con el precio y el resto de las ofertas en consonancia con la fórmula siguiente.",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 22
+        }
+      },
+      {
+        "criterio": "1. Ampliación del horario de soporte",
+        "puntos": 10,
+        "como_se_calcula": "Horario mínimo exigido → 0 puntos. Ampliación hasta las 20:00 → 3 puntos. Hasta las 21:00 → 6 puntos. Hasta las 22:00 → 10 puntos.",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 22
+        }
+      },
+      {
+        "criterio": "2. Formación adicional de forma anual (tanto en el escenario 1 como en el escenario 2)",
+        "puntos": 10,
+        "como_se_calcula": "Formación mínima incluida en el PPT → 0 puntos. +5 horas → 2 puntos. +10 horas → 4 puntos. +15 horas → 6 puntos. +20 horas → 8 puntos. +25 horas → 10 puntos.",
+        "cita": [
+          {
+            "doc": "CUADRO",
+            "pagina": 22
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 23
+          }
+        ]
+      },
+      {
+        "criterio": "3. Reducción del tiempo máximo de respuesta ante fallos graves",
+        "puntos": 10,
+        "como_se_calcula": "4 h → 0 puntos. 3 h → 3 puntos. 2 h → 6 puntos. 1 h → 9 puntos. 30 min → 10 puntos. En el sobre núm. 1 deberá incluir una memoria justificativa de viabilidad de la reducción de tiempo de respuesta según su operatividad.",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 23
+        }
+      },
+      {
+        "criterio": "4. Bolsa adicional de horas de mantenimiento evolutivo",
+        "puntos": 10,
+        "como_se_calcula": "Horas mínimas incluidas en el PPT: 0 puntos. +25 horas/año: 2 puntos. +50 horas/año: 4 puntos. +75 horas/año: 6 puntos. +100 horas/año: 8 puntos. +125 horas/año o más: 10 puntos.",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 23
+        }
+      }
+    ],
+    "formula_precio": {
+      "valor": "1. OFERTA ECONÓMICA: máximo de 60 puntos. Se valorará con un máximo de 60 puntos la oferta presentada, siendo 60 puntos el máximo de puntos que se podrán obtener en este apartado correspondiente a la oferta económica de cada licitador. El valor máximo (60 puntos) corresponderá a la oferta económica más baja de acuerdo con el precio y el resto de las ofertas en consonancia con la fórmula siguiente: P = 60 X (OB/O). Donde: P = Corresponde a la puntuación de cada oferta; OB = Corresponde a la oferta más baja; O = Corresponde a la oferta a puntuar.; 60 = Es la puntuación máxima que se otorga por la oferta económica. Los parámetros objetivos en función de los cuales se apreciará, en su caso, que las proposiciones económicas no pueden cumplirse como consecuencia de la inclusión de valores anormales o desproporcionados será el previsto en la Letra K) del QCC.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 22
+      }
+    },
+    "anormalidad": {
+      "valor": "Parámetros objetivos: precio y sobre los demás criterios evaluables por fórmula matemática: 1. Si concurre un solicitador, se considerará anormalmente baja cuando cumpla, de forma simultánea los siguientes criterios: a) Que su oferta económica sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales. b) Que la puntuación que le corresponde en el resto de criterios de adjudicación evaluables por fórmula matemática sea superior al 30% de la puntuación del total establecida por éstos en el pliego. 2. Si concurren dos empresas licitadoras, se considerará anormalmente baja la oferta que cumpla los siguientes criterios, simultáneamente: a) Que la oferta económica sea inferior en más de un 20% a la de la otra oferta. b) Que la puntuación que le corresponda en el resto de criterios de adjudicación evaluables por fórmula matemática y distintos del precio sea superior en más de un 20% a la puntuación más baja. 3. Si concurren tres o más empresas licitadoras, se considerará anormalmente baja la oferta que cumpla con los siguientes criterios simultáneamente: a) Que la oferta económica sea inferior en más de un 10% a la media aritmética de todas las ofertas económicas presentadas. No obstante, se excluirá para el cómputo de esa media la oferta de cuantía más elevada cuando sea superior en más de 10 unidades porcentuales a esa media. b) Que la puntuación que le corresponda al resto de criterios de adjudicación evaluables por fórmula matemática y distintos del precio sea superior a la suma de la media aritmética de las puntuaciones de todas las ofertas ya la desviación media de estas puntuaciones. Para calcular la desviación media de las puntuaciones se obtendrá para cada oferta el valor absoluto de la diferencia entre su puntuación y la media aritmética de las puntuaciones de todas las ofertas. La desviación media de las puntuaciones es igual a la media aritmética de estos valores absolutos. En todo caso se rechazarán ofertas que son anormalmente bajas por vulnerar convenios colectivos sectoriales vigentes, o normas de subcontratación, o incumplimiento de obligaciones medioambientales, sociales, laborales según lo previsto en los artículos 149.4 y 201 de Ley 9/2017. Audiencia y plazo: se otorgará audiencia de 5 días hábiles, a contar desde la fecha de envío de la comunicación electrónica, al/los licitador/es que presente/n oferta considerada presuntamente incursa en baja desproporcionada (QCC letra K). El PCAP añade (cláusula 15, p. 15): «s'ha de donar audiència únicament a ell amb un termini màxim de cinc (5 ) dies hàbils» y (cláusula 14, p. 18): «el termini màxim perquè justifiqui la seva oferta el licitador no podrà superar els 5 dies hàbils des de l'enviament de la corresponent comunicació».",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 4
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 9
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 10
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 22
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 23
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 15
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 18
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-11-26T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Electrónica, obligatoria, a través de la Plataforma de Contratación del Sector Público (PLACE, https://contrataciondelestado.es/), con su herramienta de preparación y presentación de ofertas. Solo de forma excepcional, si falla el envío (cláusula 12 del PCAP), por registro físico: Registro de l'Oficina d'Atenció Ciutadania del Ajuntament d'Eivissa, carrer Canàries, 35, torre 2, Edifici CETIS, 07800 Eivissa.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 8
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    }
+  }
+}

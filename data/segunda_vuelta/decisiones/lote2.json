@@ -1,0 +1,576 @@
+{
+ "1044:20823750": {
+  "relevancia": "no"
+ },
+ "1044:20997735": {
+  "relevancia": "no"
+ },
+ "643:21009545": {
+  "relevancia": "no"
+ },
+ "1044:20963235": {
+  "relevancia": "no"
+ },
+ "643:20967897": {
+  "relevancia": "no"
+ },
+ "643:21009220": {
+  "relevancia": "no"
+ },
+ "1044:20997785": {
+  "relevancia": "no"
+ },
+ "643:21009408": {
+  "relevancia": "no"
+ },
+ "1044:20849561": {
+  "relevancia": "no"
+ },
+ "1044:20891409": {
+  "relevancia": "no"
+ },
+ "1044:20701549": {
+  "relevancia": "no"
+ },
+ "1044:20825448": {
+  "relevancia": "no"
+ },
+ "1044:20858364": {
+  "relevancia": "no"
+ },
+ "1044:19835264": {
+  "relevancia": "no"
+ },
+ "1044:20997644": {
+  "relevancia": "no"
+ },
+ "1044:20840642": {
+  "relevancia": "no"
+ },
+ "1044:20997707": {
+  "relevancia": "no"
+ },
+ "643:21009338": {
+  "relevancia": "no"
+ },
+ "1044:20997596": {
+  "relevancia": "no"
+ },
+ "643:21009348": {
+  "relevancia": "no"
+ },
+ "643:21009318": {
+  "relevancia": "no"
+ },
+ "1044:20858448": {
+  "relevancia": "no"
+ },
+ "643:20897081": {
+  "relevancia": "no"
+ },
+ "643:21009352": {
+  "relevancia": "no"
+ },
+ "643:21009484": {
+  "relevancia": "no"
+ },
+ "643:21009500": {
+  "relevancia": "no"
+ },
+ "1044:20997730": {
+  "relevancia": "no"
+ },
+ "1044:20870898": {
+  "relevancia": "no"
+ },
+ "643:20815794": {
+  "relevancia": "no"
+ },
+ "643:21009014": {
+  "relevancia": "no"
+ },
+ "1044:20673841": {
+  "relevancia": "dudosa",
+  "motivo": "Soporte para diseñar, parametrizar y configurar el registro de entrada de datos de los modelos tributarios; parece configuración de una aplicación, pero el texto no la nombra ni aclara si es implantación o solo apoyo."
+ },
+ "643:20816266": {
+  "relevancia": "no"
+ },
+ "1044:20997774": {
+  "relevancia": "no"
+ },
+ "643:21009649": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro de sistemas de comunicación y alertas para población vulnerable; no se aclara si son dispositivos o incluyen plataforma o software."
+ },
+ "643:21009584": {
+  "relevancia": "no"
+ },
+ "643:21009069": {
+  "relevancia": "no"
+ },
+ "1044:20997758": {
+  "relevancia": "no"
+ },
+ "643:20417708": {
+  "relevancia": "no"
+ },
+ "643:21008191": {
+  "relevancia": "no"
+ },
+ "1044:20997716": {
+  "relevancia": "no"
+ },
+ "1044:20997593": {
+  "relevancia": "no"
+ },
+ "643:20255853": {
+  "relevancia": "no"
+ },
+ "643:12760477": {
+  "relevancia": "no"
+ },
+ "1044:20997611": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento de equipos y aplicaciones informáticas; los lotes son de fabricantes de infraestructura (Huawei, Mitel, HPE SimpliVity, librerías de cintas) y no consta mantenimiento evolutivo."
+ },
+ "1044:20783624": {
+  "relevancia": "no"
+ },
+ "643:21009554": {
+  "relevancia": "no"
+ },
+ "643:21009769": {
+  "relevancia": "dudosa",
+  "motivo": "Sistema EDR de ciberseguridad y trazabilidad del dato; el título no detalla si incluye implantación o integración, o solo licencias y servicio (el CPV apunta a implantación)."
+ },
+ "643:21009414": {
+  "relevancia": "no"
+ },
+ "643:21009463": {
+  "relevancia": "no"
+ },
+ "643:21009681": {
+  "relevancia": "no"
+ },
+ "643:21009607": {
+  "relevancia": "no"
+ },
+ "1044:20783845": {
+  "relevancia": "no"
+ },
+ "1044:20678507": {
+  "relevancia": "no"
+ },
+ "1044:20997632": {
+  "relevancia": "dudosa",
+  "motivo": "Suscripciones del software comercial de dictado y textualización Invox; solo constan las suscripciones."
+ },
+ "1044:20997603": {
+  "relevancia": "no"
+ },
+ "1044:20831337": {
+  "relevancia": "no"
+ },
+ "643:20659076": {
+  "relevancia": "no"
+ },
+ "1044:20963487": {
+  "relevancia": "no"
+ },
+ "643:20935265": {
+  "relevancia": "dudosa",
+  "motivo": "Herramienta de software para automatizar el soporte TIC de los puestos de trabajo; no consta si es licencia, implantación o desarrollo."
+ },
+ "1044:20762142": {
+  "relevancia": "no"
+ },
+ "1044:20997744": {
+  "relevancia": "no"
+ },
+ "1044:20805522": {
+  "relevancia": "no"
+ },
+ "643:21009124": {
+  "relevancia": "no"
+ },
+ "643:21008323": {
+  "relevancia": "no"
+ },
+ "1044:20971894": {
+  "relevancia": "no"
+ },
+ "643:21009595": {
+  "relevancia": "no"
+ },
+ "1044:20733970": {
+  "relevancia": "dudosa",
+  "motivo": "Servicio de comunicación con un lote de comunicación digital y gestión de redes sociales; hay servicios digitales, pero no consta trabajo web ni de software."
+ },
+ "643:21009312": {
+  "relevancia": "no"
+ },
+ "1044:20800383": {
+  "relevancia": "no"
+ },
+ "643:21009481": {
+  "relevancia": "no"
+ },
+ "1044:20558200": {
+  "relevancia": "clara",
+  "motivo": "Además de equipos, el lote 2 incluye migración de servicios a la nube y despliegue de nuevas herramientas ofimáticas (implantación de software)."
+ },
+ "1044:20985149": {
+  "relevancia": "no"
+ },
+ "643:21009430": {
+  "relevancia": "no"
+ },
+ "1044:20666572": {
+  "relevancia": "no"
+ },
+ "643:21009594": {
+  "relevancia": "no"
+ },
+ "643:21008577": {
+  "relevancia": "no"
+ },
+ "643:20983118": {
+  "relevancia": "no"
+ },
+ "1044:20997704": {
+  "relevancia": "no"
+ },
+ "643:21009749": {
+  "relevancia": "no"
+ },
+ "643:20806474": {
+  "relevancia": "no"
+ },
+ "643:21009758": {
+  "relevancia": "no"
+ },
+ "643:21009807": {
+  "relevancia": "no"
+ },
+ "1044:20997791": {
+  "relevancia": "no"
+ },
+ "1044:20265586": {
+  "relevancia": "no"
+ },
+ "643:21009483": {
+  "relevancia": "no"
+ },
+ "643:20983043": {
+  "relevancia": "no"
+ },
+ "1044:20997795": {
+  "relevancia": "no"
+ },
+ "643:21009331": {
+  "relevancia": "no"
+ },
+ "1044:20825462": {
+  "relevancia": "dudosa",
+  "motivo": "Suscripción anual de productos de software Autodesk; solo licencias."
+ },
+ "1044:20825515": {
+  "relevancia": "no"
+ },
+ "643:21009261": {
+  "relevancia": "no"
+ },
+ "643:21009423": {
+  "relevancia": "no"
+ },
+ "643:21009684": {
+  "relevancia": "no"
+ },
+ "1044:20265439": {
+  "relevancia": "no"
+ },
+ "643:21008845": {
+  "relevancia": "no"
+ },
+ "643:21009525": {
+  "relevancia": "no"
+ },
+ "1044:20928171": {
+  "relevancia": "dudosa",
+  "motivo": "Alojamiento en la nube del servidor SALTO; solo consta el alojamiento."
+ },
+ "643:21009137": {
+  "relevancia": "no"
+ },
+ "643:21008751": {
+  "relevancia": "no"
+ },
+ "1044:20866681": {
+  "relevancia": "no"
+ },
+ "1044:20997646": {
+  "relevancia": "no"
+ },
+ "1044:20997620": {
+  "relevancia": "no"
+ },
+ "643:21009698": {
+  "relevancia": "no"
+ },
+ "1044:20997752": {
+  "relevancia": "no"
+ },
+ "643:21009553": {
+  "relevancia": "no"
+ },
+ "1044:20004627": {
+  "relevancia": "no"
+ },
+ "643:20983174": {
+  "relevancia": "no"
+ },
+ "643:21009904": {
+  "relevancia": "no"
+ },
+ "1044:20997641": {
+  "relevancia": "dudosa",
+  "motivo": "Plataforma GLPI en modalidad SaaS con suscripción de licencias, mantenimiento y soporte; no constan implantación ni evolutivos."
+ },
+ "643:21008553": {
+  "relevancia": "no"
+ },
+ "643:21009874": {
+  "relevancia": "no"
+ },
+ "1044:20997776": {
+  "relevancia": "no"
+ },
+ "643:21009260": {
+  "relevancia": "no"
+ },
+ "643:21009738": {
+  "relevancia": "no"
+ },
+ "643:21009522": {
+  "relevancia": "no"
+ },
+ "643:21009752": {
+  "relevancia": "no"
+ },
+ "643:21009832": {
+  "relevancia": "no"
+ },
+ "1044:20493925": {
+  "relevancia": "no"
+ },
+ "643:21009653": {
+  "relevancia": "no"
+ },
+ "1044:20997742": {
+  "relevancia": "no"
+ },
+ "643:21009380": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro de equipos informáticos con un lote de licencia de AutoCAD LT; no consta desarrollo ni implantación."
+ },
+ "1044:20762133": {
+  "relevancia": "no"
+ },
+ "643:20828005": {
+  "relevancia": "no"
+ },
+ "643:21009480": {
+  "relevancia": "no"
+ },
+ "643:21009672": {
+  "relevancia": "no"
+ },
+ "1044:20651315": {
+  "relevancia": "no"
+ },
+ "1044:20913566": {
+  "relevancia": "no"
+ },
+ "643:21009395": {
+  "relevancia": "no"
+ },
+ "643:21009383": {
+  "relevancia": "no"
+ },
+ "1044:20529512": {
+  "relevancia": "no"
+ },
+ "1044:20997773": {
+  "relevancia": "no"
+ },
+ "643:21009815": {
+  "relevancia": "no"
+ },
+ "643:20983323": {
+  "relevancia": "no"
+ },
+ "1044:20997754": {
+  "relevancia": "no"
+ },
+ "643:21009420": {
+  "relevancia": "no"
+ },
+ "643:21009313": {
+  "relevancia": "no"
+ },
+ "643:21009892": {
+  "relevancia": "no"
+ },
+ "643:21009269": {
+  "relevancia": "no"
+ },
+ "643:21008260": {
+  "relevancia": "no"
+ },
+ "1044:20773447": {
+  "relevancia": "dudosa",
+  "motivo": "Suscripciones de la plataforma web Liferay en entornos productivos y no productivos; no consta desarrollo ni evolución."
+ },
+ "643:21009808": {
+  "relevancia": "no"
+ },
+ "643:21009707": {
+  "relevancia": "no"
+ },
+ "1044:20400961": {
+  "relevancia": "no"
+ },
+ "1044:20792237": {
+  "relevancia": "no"
+ },
+ "643:21009900": {
+  "relevancia": "no"
+ },
+ "1044:20081581": {
+  "relevancia": "no"
+ },
+ "643:19746837": {
+  "relevancia": "no"
+ },
+ "1044:20997511": {
+  "relevancia": "no"
+ },
+ "1044:20997569": {
+  "relevancia": "no"
+ },
+ "643:21009865": {
+  "relevancia": "no"
+ },
+ "643:21008348": {
+  "relevancia": "no"
+ },
+ "1044:20924053": {
+  "relevancia": "no"
+ },
+ "643:21009461": {
+  "relevancia": "dudosa",
+  "motivo": "Tres licencias de Autodesk AEC Collection con soporte técnico para su instalación y mantenimiento; es licencia con soporte, sin desarrollo ni evolutivos."
+ },
+ "1044:20997668": {
+  "relevancia": "clara",
+  "motivo": "Sistema de digitalización y clasificación de documentos con IA y chatbot de IA generativa integrado en la intranet municipal."
+ },
+ "643:21009547": {
+  "relevancia": "no"
+ },
+ "1044:20997692": {
+  "relevancia": "dudosa",
+  "motivo": "Comunicación y gestión del entorno digital de Mobility Lab, con difusión de proyectos del Espacio de Datos; no consta desarrollo ni evolución web."
+ },
+ "643:20957541": {
+  "relevancia": "no"
+ },
+ "643:20098507": {
+  "relevancia": "no"
+ },
+ "1044:20849624": {
+  "relevancia": "no"
+ },
+ "1044:20997580": {
+  "relevancia": "no"
+ },
+ "1044:20805523": {
+  "relevancia": "no"
+ },
+ "1044:20819954": {
+  "relevancia": "no"
+ },
+ "1044:20997639": {
+  "relevancia": "no"
+ },
+ "cat:a63e8397-1c3a-465d-8e5a-f99e237eca5d": {
+  "relevancia": "no"
+ },
+ "643:21009851": {
+  "relevancia": "no"
+ },
+ "1044:20800319": {
+  "relevancia": "dudosa",
+  "motivo": "Licencias de Dynatrace con soporte y mantenimiento; no consta implantación ni mantenimiento evolutivo."
+ },
+ "643:21009563": {
+  "relevancia": "no"
+ },
+ "1044:20997607": {
+  "relevancia": "no"
+ },
+ "643:21009654": {
+  "relevancia": "no"
+ },
+ "643:21009543": {
+  "relevancia": "dudosa",
+  "motivo": "Explotación de la base de datos BIFAP, tareas de ETL y soporte al entorno OMOP; es un servicio de datos y las ETL pueden implicar desarrollo, pero no consta."
+ },
+ "1044:20840586": {
+  "relevancia": "no"
+ },
+ "1044:20997613": {
+  "relevancia": "dudosa",
+  "motivo": "Renovación del soporte y mantenimiento de 10 licencias perpetuas CA-PLEX (herramienta de desarrollo); no consta trabajo de desarrollo."
+ },
+ "643:21009706": {
+  "relevancia": "no"
+ },
+ "1044:20997618": {
+  "relevancia": "no"
+ },
+ "1044:20783805": {
+  "relevancia": "no"
+ },
+ "643:20001283": {
+  "relevancia": "no"
+ },
+ "1044:20997767": {
+  "relevancia": "no"
+ },
+ "1044:20635743": {
+  "relevancia": "no"
+ },
+ "643:21008111": {
+  "relevancia": "no"
+ },
+ "643:21009362": {
+  "relevancia": "no"
+ },
+ "1044:20997676": {
+  "relevancia": "no"
+ },
+ "643:20982964": {
+  "relevancia": "no"
+ },
+ "643:21009890": {
+  "relevancia": "no"
+ },
+ "643:13472939": {
+  "relevancia": "no"
+ },
+ "643:21009852": {
+  "relevancia": "no"
+ }
+}

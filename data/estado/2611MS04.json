@@ -1,0 +1,321 @@
+{
+  "expediente": "2611MS04",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Annex 4: modelo de proposición económica citado en el apartado H; no está en el PCAP ni en el inventario",
+        "necesario_para": [
+          "baremo.criterios[0]"
+        ]
+      },
+      {
+        "documento": "Resolució aprovació expedient 2611MS04.pdf (en el inventario, no recibida)",
+        "necesario_para": [
+          "organo_contratacion"
+        ]
+      },
+      {
+        "documento": "PDF del anuncio de licitación (el JSON incluye pathPdf; no recibido ni listado en documentos.json)",
+        "necesario_para": [
+          "titulo",
+          "enlace",
+          "fecha_publicacion"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "Informe justificatiu inici expedient.pdf (en el inventario, no recibido)",
+        "necesario_para": []
+      },
+      {
+        "documento": "Certificat disponibilitat pressupostària RedHat.pdf (en el inventario, no recibido)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El valor coincide con /organ/nom. Los PDF nombran a la CCMA, SA como entidad que contrata y mencionan «l’òrgan de contractació» sin decir quién es. No consta una delegación ni otro órgano, pero no se ha recibido la resolución de aprobación, que podría aclararlo.",
+      "extractor: La CCMA, SA figura como entidad contratante (ANUNCIO_JSON /organ/nom; PCAP p. 18 y 24; PPT p. 1), pero los pliegos hablan de «l’òrgan de contractació» sin decir qué órgano o cargo de la sociedad lo ejerce ni si actúa por delegación."
+    ],
+    "titulo": [
+      "verificador (dudoso): Coincide con la denominación del JSON («Subcripció llicències RedHat»), pero ningún PDF recoge ese título. Los pliegos usan «Subministrament de la subscripció de llicències de RedHat».",
+      "extractor: Solo lo respalda el registro: no hay anuncio en PDF. Se copia con su errata («Subcripció»). La portada del PCAP (p. 1) dice «CONTRACTACIÓ DEL SUBMINISTRAMENT DE LA SUBSCRIPCIÓ DE LLICÈNCIES DE REDHAT» (también p. 24 y 25; PPT p. 1, con «PER LA CONTRACTACIÓ DEL...»). El título de data/listado.json es en realidad la descripción del objeto (/publicacio/dadesBasiquesPublicacio/descripcio/ca), por eso no se usa."
+    ],
+    "enlace": [
+      "verificador (dudoso): Ningún documento contiene la URL completa. El JSON solo respalda sus dos identificadores (idExpedient y publicacioExpedientId). Los enlaces del PCAP a la plataforma llevan al perfil general de la CCMA, SA, no a esta licitación. La ficha no aporta cita.",
+      "extractor: Sin cita: la URL completa procede de data/listado.json. El registro solo contiene sus identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId). El PCAP (p. 4 y 5) solo da la URL general del perfil del contratante."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): Coincide con dataPublicacioReal (2026-11-24T09:42:05.336Z), pero ningún PDF la respalda: los pliegos solo indican «novembre de/del 2026» junto al lugar.",
+      "extractor: Solo la respalda el registro (2026-11-24T09:42:05.336Z; la planificada, /dataPublicacioPlanificada, es del mismo día). Los pliegos solo indican «novembre» de 2026."
+    ],
+    "baremo.criterios[0]": [
+      "verificador (dudoso): Nombre, 100 puntos, reglas y fórmula son literales (fórmula comprobada en imagen). Pero el cálculo remite al modelo de oferta del «Annex 4», que no existe en el PCAP ni en el inventario. El apartado F indica el Annex 2, que sí contiene el modelo. Los documentos se contradicen y la ficha recoge una de las versiones.",
+      "extractor: El PCAP (p. 20) remite al modelo de oferta del «Annex 4», que no existe en el documento; según la p. 19, el modelo es el Annex 2 (p. 25). Se excluye a quien supere el máximo «d'algun dels aspectes a valorar» (p. 21), pero solo consta un precio máximo global. No se dice expresamente si Om y Ov se toman sin IVA, aunque el precio máximo se indica sin IVA. El registro no detalla criterios (/publicacio/dadesPublicacioLot/0/criterisAdjudicacio está vacío)."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): Es null. El pliego asigna hasta 100 puntos al único criterio, pero no declara un total. La suma de 100 es coherente, aunque no confirma un total declarado.",
+      "extractor: El pliego no declara un total: «Fins a 100 punts» (PCAP p. 20) es el máximo del único criterio."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: No se fija la fecha de inicio: el PCAP (p. 2) la remite al contrato o, en su defecto, a su formalización. El PPT (p. 1) pide renovar un año más unas suscripciones en mantenimiento hasta el 14/01/2027, sin aclarar si el año empieza al terminar ese periodo."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "extractor: El cuadro marca «NO: X» (PCAP p. 19) y el registro coincide (/publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs = false), pero el PCAP (p. 18) dice que el valor estimado incluye «l'import previst per les possibles pròrrogues». El valor estimado es igual al presupuesto base (22.000,00 €). Se conserva la marca expresa del apartado C, al que remite la cláusula cuarta (p. 2)."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: La cláusula 16.1 (PCAP p. 9) remite al apartado J para las condiciones especiales de pago, pero J es la revisión de precios (p. 21) y esas condiciones están en K, marcado «No» (p. 22). Además, la factura se vincula al mes en que se ejecutan las prestaciones, sin aclarar cuándo se considera ejecutada una suscripción anual ni si hay un pago único."
+    ],
+    "baremo.anormalidad": [
+      "extractor: Texto ambiguo (PCAP p. 21): dice «un 20% inferior» a la media, sin aclarar si incluye bajas superiores al 20 %, si la oferta analizada entra en la media ni qué ocurre si hay una sola oferta. Se copia literalmente."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: El PCAP (p. 4) fija el límite en las 13:00:59 del 09/12/2026; las ofertas recibidas desde las 13:01:00 son extemporáneas. El registro coincide: /publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud = 2026-12-09T12:00:59.999Z (UTC), es decir, 13:00:59 peninsular. En data/listado.json, PLACSP indica 13:00:59 y la API catalana 13:00:00, ambas sin zona: hay una diferencia de 59 segundos."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El modelo de oferta económica es el Annex 2 según el apartado F y el propio anexo, pero el apartado H remite a un Annex 4 que no está en el PCAP.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 25
+        }
+      ]
+    },
+    {
+      "descripcion": "La portada del PCAP indica «procediment obert simplificat»; el apartado D, «Obert Més Simplificat», y el JSON, «Obert simplificat abreujat». El apartado D y el JSON son coherentes entre sí, pero la portada no lo precisa.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesBasiquesPublicacio/procedimentAdjudicacio/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción: B1 dice que el valor estimado incluye las «possibles pròrrogues», pero el apartado C marca que no hay y el valor estimado es igual al presupuesto base.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        }
+      ]
+    },
+    {
+      "descripcion": "Remisiones cruzadas: la cláusula 16.1 sitúa las condiciones especiales de pago en el apartado J y la 16.2 sitúa la revisión de precios en el K. En el cuadro es al revés: J es revisión de precios y K, condiciones especiales de pago. Ambos marcan «No».",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción: la cláusula 17 prevé penalidades, también por incumplimiento lingüístico, y remite al apartado L para las previstas, pero L marca «No».",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 7.1 remite a los requisitos mínimos de solvencia de E.1 y la 19 menciona la documentación de solvencia técnica, pero E.1 dice «No aplica». El JSON indica «VEURE PLECS».",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/solvenciesTecniques/0/descripcioCriteriSolvencia/ca"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/solvenciesEconomiques/0/descripcioCriteriSolvencia/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 2.1 describe el objeto como «prestació dels serveis», pero la portada, el apartado A, el PPT y el JSON lo tratan como suministro.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesBasiquesPublicacio/tipusContracte/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula segunda habla de los lotes en que se divide el objeto, pero el apartado A marca que no hay lotes.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 14.3 sitúa la cuantía de la garantía en el apartado 16.1, que regula el pago; la 14.1 remite al apartado I, que marca que no hay garantía.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción: la cláusula 8.3 menciona la firma del DEUC, pero el apartado F no lo incluye en la documentación que hay que presentar.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        }
+      ]
+    },
+    {
+      "descripcion": "El total del modelo de oferta lleva la llamada «(*)», pero no hay ninguna nota que la explique (comprobado en imagen).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 25
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción: se excluye a quien supere el importe máximo «d'algun dels aspectes a valorar», pero solo se fija un máximo global de 22.000,00 €, sin máximos por producto.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 25
+        }
+      ]
+    },
+    {
+      "descripcion": "El título del JSON («Subcripció llicències RedHat») no coincide literalmente con la denominación de los pliegos.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 25
+        }
+      ]
+    },
+    {
+      "descripcion": "El JSON indica «Llei 2017/2019» como ley asociada, mientras que el PCAP cita la Llei 9/2017 (LCSP). Parece una errata del registro.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/dadesExpedient/lleiAssociada"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}

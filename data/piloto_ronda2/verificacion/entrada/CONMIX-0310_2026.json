@@ -1,0 +1,279 @@
+{
+  "expediente": "CONMIX-0310/2026",
+  "organo_contratacion": "Ajuntament de Reus",
+  "titulo": "Subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH i d’un xatbot per l’espai laboral.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72212220",
+    "48983000",
+    "72420000",
+    "72200000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "titulo": {
+      "doc": "ANUNCIO",
+      "pagina": 2
+    },
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de un sistema con IA para digitalizar y clasificar el archivo en papel de RRHH (estimación: 3.500 expedientes laborales y 120.000 hojas). El personal de RRHH escanea y valida; el sistema separa los expedientes, los clasifica y extrae sus metadatos. Incluye su funcionamiento y soporte técnico en la nube durante 1 año. También se suministra un asistente virtual o chatbot web con IA generativa (RAG), instalado en los sistemas municipales e integrado en el espacio laboral de la intranet, para consultas del personal sobre normativa, instrucciones y convenio laboral.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 7
+      },
+      {
+        "doc": "PPT",
+        "pagina": 10
+      },
+      {
+        "doc": "PPT",
+        "pagina": 11
+      },
+      {
+        "doc": "PPT",
+        "pagina": 12
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 28181.76,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 58
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 34099.93,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "1 año y 6 meses, a contar desde el día siguiente a la formalización del contrato (aceptación de la adjudicación): 6 meses de plazo de entrega para el suministro de los sistemas y 1 año posterior de soporte y mantenimiento con el servicio en la nube.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": null,
+      "cita": null
+    },
+    "forma_pago": {
+      "valor": "La implantación de cada sistema se factura a partir del acta de recepción que acredite que funciona y está implantado conforme a todos los requisitos del PPT. El soporte y mantenimiento en la nube del sistema de digitalización se factura trimestralmente, por servicios prestados, hasta el final del contrato. El pago se hace contra factura, en los plazos y condiciones del artículo 198 de la LCSP: máximo de 30 días para aprobar la factura y de 30 días para pagarla desde su aprobación; el exceso en la aprobación se resta del plazo de pago, sin que el plazo global pueda superar 60 días. Las facturas se entregan por medios electrónicos, en formato «facturae» y con firma electrónica reconocida (XAdES); deben incluir el número de expediente de contratación y el número interno de operación (NIO). El PPT añade que el formato de las facturas será el establecido por el responsable municipal del contrato. En cada año no se puede percibir más que la cantidad consignada en la anualidad correspondiente, afectada por el coeficiente de adjudicación.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 35
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Preu subministrament i instal·lació sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH",
+        "puntos": 67,
+        "como_se_calcula": "Automático, hasta 67 puntos. Precio máximo: 18.798,50 € sin IVA. Fórmula: Pi = Pmax * (IMax – Ov ) / (IMax – Om). La puntuación se redondea a dos decimales.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      },
+      {
+        "criterio": "Preu subministrament i instal·lació sistema Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal",
+        "puntos": 13,
+        "como_se_calcula": "Automático, hasta 13 puntos. Precio máximo: 3.759,70 € sin IVA. Fórmula: Pi = Pmax * (IMax – Ov ) / (IMax – Om). La puntuación se redondea a dos decimales.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      },
+      {
+        "criterio": "Preu de suport i manteniment i del servei al núvol",
+        "puntos": 20,
+        "como_se_calcula": "Automático, hasta 20 puntos. Precio máximo: 5.623,56 € sin IVA. Fórmula: Pi = Pmax * (IMax – Ov ) / (IMax – Om). La puntuación se redondea a dos decimales.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "formula_precio": {
+      "valor": "Pi = Pmax * (IMax – Ov ) / (IMax – Om) Essent: Pmax = Puntuació màxima del criteri; Pi = Puntuació obtinguda per cada licitador; Om = Import total més baix ofert pels licitadors (IVA exclòs); Ov = Import total del licitador que es valora (IVA exclòs); IMax = Imports màxim de licitació (IVA exclòs). La puntuació s’arrodonirà a dos decimals.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    },
+    "anormalidad": {
+      "valor": "Es consideraran, en principi, com a anormals o desproporcionades quan el preu global ofert resultant de la suma de tots els preus oferts es trobi en algun dels següents supòsits: - Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en més de 25 unitats percentuals. - Quan concorrin dos licitadors, la que sigui inferior en més de 20 unitats percentuals a l’altra oferta. - Quan concorrin tres licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades. No obstant, s’exclourà pel còmput de l’esmentada mitja l’oferta de quantia més elevada quan sigui superior en més de 10 unitats percentuals a l’esmentada mitja. - Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades. No obstant, si entre elles existeixen ofertes que siguin superiors a l’esmentada mitja en més de 10 unitats percentuals, es procedirà al càlcul d'una nova mitja només amb les ofertes que no es trobin en el supòsit indicat. En tot cas, si el número de les restants ofertes és inferior a tres, la nova mitja es calcularà sobre les tres ofertes de menor quantia. Si s'aprecia una baixa anormal s'aplicaria el tràmit previst legalment.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 15
+      }
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 9
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 15
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 30
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 31
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 32
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 58
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 3
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59",
+      "cita": {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "Únicamente por vía electrónica, en un sobre electrónico único, con la herramienta «presentació telemàtica d’ofertes» del perfil del contratante del Ajuntament de Reus: https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/cap.pscp?reqCode=viewDetail&keyword=reus&idCap=1502462&ambit=& o a través del enlace de la web www.reus.cat",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 26
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 27
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 8
+        }
+      ]
+    }
+  }
+}

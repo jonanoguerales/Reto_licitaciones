@@ -1,0 +1,247 @@
+{
+  "expediente": "962/2026",
+  "organo_contratacion": "MESA DEL PARLAMENTO VASCO",
+  "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "50323000",
+    "50324000",
+    "72267100"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "PCAP",
+        "pagina": 10
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cbc:Name"
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+      }
+    ]
+  },
+  "que_piden": {
+    "valor": "Mantenimiento presencial (onsite), en cuatro lotes, de equipos situados en la sede del Parlamento Vasco (Vitoria-Gasteiz). Lote 1: 4 servidores Huawei RH2288H. Lote 2: 3 librerías IBM (2 TS3200 y 1 TS4300). Lote 4: renovación del mantenimiento del entorno HPE SimpliVity (2 nodos 380 Gen10). En estos tres lotes, el alcance detalla asistencia de hardware: diagnóstico, repuestos e intervenciones presenciales. Lote 3: centralita Shoretel/Mitel con bolsa de 10 horas; incluye incidencias de la infraestructura de voz «con sus aplicaciones», cambios de configuración, actualización del software de los dispositivos, informes y asesoramiento. Escalado telefónico de incidencias 8x5 en todos los lotes; no es obligatorio el soporte del fabricante.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 45700.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 55297.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "Duración total o plazo de ejecución total o fecha límite: 1 año. Fecha de inicio: 1 de enero de 2027. Plazos parciales: no.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "prorrogas": {
+      "valor": "Prórroga del contrato: no",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "forma_pago": {
+      "valor": "Sistema de determinación del precio: tanto alzado. Modalidad de pago del precio: pagos parciales que se efectuarán con la siguiente periodicidad: SEMESTRAL. [...] se presentarán certificaciones parciales dentro de los treinta (30) días siguientes a cada uno de los vencimientos periódicos establecidos en la citada cláusula. La contratista deberá presentar en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato la/s certificación/es de servicios que incluya/n los siguientes datos: a) Código del expediente. b) Nombre o denominación social y NIF de la contratista. c) Relación valorada – con arreglo al/los precio/s pactado/s – de los servicios prestados o ejecutados (sin IVA.) d) Datos de las prestaciones ejecutadas por subcontratistas: nombre/s de subcontratista/s, trabajo realizado, condiciones estipuladas relacionadas directamente con el plazo de pago. e) Período al que corresponden los servicios (en el caso de que la certificación sea parcial). La/el responsable del contrato debe aprobar la certificación de servicios dentro de los treinta (30) días siguientes a la fecha de registro y remitir copia del documento de aprobación a la contratista ese mismo día, mediante correo electrónico. Una vez recibida la copia del documento de aprobación, la contratista presentará la factura en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato en los términos establecidos en la normativa vigente sobre factura electrónica en el plazo de treinta (30) días desde la fecha de la prestación del servicio. El poder adjudicador deberá abonar el precio dentro de los treinta (30) días siguientes a la fecha de aprobación de la certificación de servicios. La contratista debe expedir y remitir las facturas electrónicamente a través del Portal del Proveedor de Eusko Legebiltzarra-Parlamento Vasco: https://enpresak.legebiltzarra.eus/. La expedición y remisión de las facturas electrónicamente no es obligatoria cuando el importe de la factura, IVA incluido, sea menor o igual a 5.000,00 euros [...]. No obstante, deben expedir y remitir factura electrónica en todo caso las entidades indicadas en el art. 4 de la Ley 25/2013 [...]. PPT: La facturación se efectuará sobre el total ofertado mediante emisión del correspondiente documento.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Calidad técnica de la oferta",
+        "puntos": 25,
+        "como_se_calcula": "Criterios cuya cuantificación depende de un juicio de valor. Para valorar esto comprobaremos la existencia y detalle de los siguientes apartados: Índice, versión, autor del documento y datos de contacto → 5 puntos. Equipamiento a mantener → 5 puntos. Alcance del servicio ofertado→ 5 puntos. Procedimiento de escalado de incidencias (teléfono, web, correo electrónico, aplicación) → 5 puntos. Descripción de los medios humanos y técnicos, así como de las certificaciones personales y de empresa relacionadas, en su caso → 5 puntos.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      },
+      {
+        "criterio": "Oferta económica",
+        "puntos": 75,
+        "como_se_calcula": "Criterios evaluables de forma automática mediante aplicación de fórmulas. Fórmula: ((POE / POV)×75). POE = precio de la oferta más económica. POV= precio de la oferta que es objeto de valoración",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PPT",
+        "pagina": 5
+      }
+    },
+    "formula_precio": {
+      "valor": "((POE / POV)×75)\nPOE = precio de la oferta más económica\nPOV= precio de la oferta que es objeto de valoración",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "anormalidad": {
+      "valor": "Ofertas anormalmente bajas: se establecen los siguientes parámetros o límites para su apreciación: En cuanto al precio: no procede. En cuanto a la oferta considerada en su conjunto: sí, el/los siguiente(s): Parámetros objetivos que permiten apreciar su carácter anormal: Aquellas que no garanticen las condiciones salariales del personal.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 12
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T14:00:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 11
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Registro Telemático de Contratación Electrónica. La presentación de ofertas se realizará por medios electrónicos a través de la plataforma KONTRATAZIO PUBLIKOA EUSKADIN / CONTRATACIÓN PÚBLICA EN EUSKADI.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    }
+  }
+}

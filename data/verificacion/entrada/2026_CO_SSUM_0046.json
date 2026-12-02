@@ -1,0 +1,274 @@
+{
+  "expediente": "2026/CO_SSUM/0046",
+  "organo_contratacion": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+  "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48218000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:LocatedContractingParty/cac:Party/cac:PartyName/cbc:Name"
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/title"
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": [
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 7
+      }
+    ]
+  },
+  "que_piden": {
+    "valor": "Soporte y mantenimiento, del 1 de enero de 2027 al 31 de diciembre de 2029, de 10 licencias perpetuas CA-Plex 7 que ya son propiedad del Ayuntamiento, con soporte vigente hasta diciembre de 2026. Se busca permitir la evolución de los desarrollos ante cambios de sistemas operativos y seguir manteniendo las aplicaciones en CA Plex 7.2.x. El soporte de primer nivel debe ser en castellano; el integrador, distribuidor autorizado de CA-Plex, y la empresa, estar homologada por Broadcom para dar soporte; quien dé el soporte debe acreditar más de 2 años de experiencia. La oferta debe incluir el precio total, las condiciones de los niveles de servicio ofertados y proporcionados por el fabricante y la consulta al soporte del fabricante.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 44628.09,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 6
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 54000.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 6
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "No. Además, la cláusula 5 indica: «En el caso de que como consecuencia de incidencias resultantes de acontecimientos imprevisibles para el Ayuntamiento, producidas en el procedimiento de adjudicación y existan razones de interés público para no interrumpir la prestación, y que al vencimiento del contrato no se hubiera formalizado un nuevo contrato que garantice la continuidad de la prestación a realizar por el contratista, se podrá prorrogar el contrato originario hasta que comience la ejecución del nuevo contrato y en todo caso por un período máximo de 9 meses, sin modificar las restantes condiciones del contrato, siempre que el anuncio de licitación del nuevo contrato se haya publicado con un antelación mínima de tres meses respecto de la fecha de finalización del contrato originario.»",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Abonos a cuenta: NO. Periodicidad del pago: Pago anual. Anualidades (IVA Incluido): 2027, 18.000,00 euros; 2028, 18.000,00 euros; 2029, 18.000,00 euros. El importe del suministro realizado se acreditará por medio de documentos que certifiquen la realización total o parcial del contrato: facturas, minutas, etc. Las facturas con importe igual o superior a 5.000 euros (IVA incluido) deberán emitirse en formato electrónico y darse de alta en la dirección web: www.vitoria-gasteiz.org/facturas. Datos a incluir en la factura electrónica: Centro contable (Oficina Contable): Intervención. General Presupuestos y Contabilidad LA0006915; Órgano de contratación (Órgano Gestor): Dirección General de Tecnologías de la Información LA0007218; Órgano de destino (Unidad Tramitadora): Servicio de Presupuestos, Gestión Financiera y Tesorería LA0007060. Si el Ayuntamiento no abonase el precio en el plazo de treinta días siguientes a la fecha de aprobación de la recepción de la conformidad con el suministro efectuado, deberá abonar a la persona contratista los intereses de demora y la indemnización por los costes de cobro. Para que haya lugar al inicio del cómputo de plazo para el devengo de intereses, la persona contratista deberá haber cumplido la obligación de presentar la factura ante el Registro indicado en el punto 1º de la Carátula, en tiempo y forma, en el plazo de treinta días desde la fecha de los documentos de aprobación mencionados. Si la persona contratista incumpliera el plazo de treinta días para presentar la factura ante el Registro, el devengo de intereses no se iniciará hasta transcurridos treinta días desde la fecha de la correcta presentación de la factura en el Registro, sin que el Ayuntamiento haya aprobado la conformidad, si procede, y efectuado el correspondiente abono.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta económica",
+        "puntos": 75,
+        "como_se_calcula": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima). Siendo: Puntuación oferta = Puntuación de la oferta; Puntuación máxima = Puntuación máxima posible a obtener; Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      },
+      {
+        "criterio": "Mejoras: 2.1. 2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)",
+        "puntos": 10,
+        "como_se_calcula": "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      },
+      {
+        "criterio": "Mejoras: 2.2. 0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato",
+        "puntos": 15,
+        "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 11
+      }
+    },
+    "formula_precio": {
+      "valor": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima). Siendo: Puntuación oferta = Puntuación de la oferta; Puntuación máxima = Puntuación máxima posible a obtener; Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 11
+      }
+    },
+    "anormalidad": {
+      "valor": "El Departamento gestor, de acuerdo con lo dispuesto con el artículo 149 de la LCSP 2017, podrá apreciar que la proposición de una empresa no podrá ser cumplida, cuando su oferta económica sea considerada anormal o desproporcionada, en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP. Cuando hubieren presentado ofertas empresas que pertenezcan a un mismo grupo, en el sentido del artículo 42.1 del Código de Comercio, se tomará únicamente, para aplicar el régimen de identificación de las ofertas incursas en presunción de anormalidad, aquella que fuere más baja, y ello con independencia de que presenten su oferta en solitario o conjuntamente con otra empresa o empresas ajenas al grupo y con las cuales concurran en unión temporal. En todo caso de acuerdo con el artículo 149 4º de la LCSP 2017, se rechazarán las ofertas si se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral, nacional o internacional, incluyendo el incumplimiento de los convenios colectivos sectoriales vigentes en aplicación del artículo 201 de dicha LCSP 2017. En el caso de que la oferta del licitador que haya obtenido la mejor puntuación se presuma anormalmente baja por darse los supuestos previstos en el artículo 149 de la LCSP 2017, la Mesa deberá requerir a dicho licitador dándole el plazo máximo de 5 días hábiles para que justifique y desglose razonada y detalladamente el bajo nivel de precios, o de costes o cualquier otro parámetro en base al cual se haya definido la anormalidad de la oferta y solicitar el asesoramiento técnico del servicio correspondiente.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 10
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 11
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 28
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-16T14:00:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Las ofertas deberán ser presentadas única y exclusivamente, con carácter obligatorio, de forma electrónica a través de la Plataforma de contratación de Euskadi: https://www.contratacion.euskadi.eus",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    }
+  }
+}

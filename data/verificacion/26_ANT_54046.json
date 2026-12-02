@@ -1,0 +1,335 @@
+{
+  "expediente": "26/ANT/54046",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El número 26/ANT/54046 coincide en el anuncio, en el Anexo I del PCAP (ANEXOS p1) y en el registro ATOM (ContractFolderID).",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "Rectorado de la Universidad de Sevilla figura como órgano de contratación en el anuncio y en el PCAP, y el ATOM lo confirma. El PCAP nombra también otras unidades (Área de Gestión Económica para contabilidad, Área de Contratación para la tramitación), con funciones distintas, no como órgano de contratación.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título 'Renovación de 15 Licencias Toad For Oracle Xpert Edition' coincide literalmente con el del anuncio; el Anexo I describe el mismo objeto.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "La URL del texto del anuncio y su hipervínculo (anotación URI) son idénticos a la ficha y apuntan a la detalle de esta licitación (deeplink detalle_licitacion). El ATOM contiene el mismo enlace.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica publicación en PLACSP el 24-11-2026 a las 09:25; el ATOM tiene IssueDate 2026-11-24.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "CPV 48000000 (Paquetes de software y sistemas de información) en el anuncio; el Anexo I lo da como 48000000-8.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Suministro de renovación de 15 licencias Toad for Oracle Xpert Edition (per seat maintenance renewal pack), por tres años, para el Servicio de Informática y Comunicaciones, y canal de interlocución para incidencias de soporte durante la vigencia (PPT p1). El Anexo I confirma el objeto y los 3 años. No añade nada que no conste.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "34.500,00 € sin IVA (valor estimado y presupuesto neto) en el Anexo I §05 y §06.a, y en el anuncio. Las tres anualidades de 11.500 € suman 34.500 €. El ATOM (TaxExclusiveAmount 34500) coincide.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "dudoso",
+      "motivo": "El presupuesto total de 41.745 € (Anexo I §06.c, anuncio y ATOM) es coherente con 34.500 € + 7.245 € de IVA (21 %). Pero las anualidades del Anexo I §08 (13.697,65 € cada año, RC 13.698 €) suman 41.092,95 € (RC 41.094 €), con 652,05 € menos. Además, el IVA por anualidad (2.197,65 €, 'IVA no deducible 9%') no coincide ni con el 9 % de 11.500 € (1.035 €) ni con el 21 % (2.415 €). Los documentos se contradicen y la ficha recoge uno de ellos. La RC y la autorización de reajuste de anualidades no se han recibido.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "El Anexo I §12 y el anuncio dan 3 años, entrega 11/01/2027 o fecha de formalización si es posterior, y duración de tres años desde esa fecha o desde la adjudicación si es posterior. La ficha reproduce ese texto.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null, pero los documentos no regulan prórrogas. El PCAP §4 solo fija un máximo de cinco años 'incluyendo las posibles prórrogas' y el Anexo I da una duración de tres años sin mencionar ninguna prórroga. El silencio no equivale a ausencia de prórrogas, y la autorización de reajuste no se ha recibido. Por tanto no se puede confirmar ni la existencia ni la ausencia.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Lo que consta sí coincide: facturación anual, primera factura al inicio de la vigencia y las siguientes en la misma fecha de 2028 y 2029 (Anexo I §15), entrega en FACe con los códigos y el destinatario (Anexo I §18-19 y p2), descripción y vigencia en la factura (ANEXOS p3), y pago tras la entrega y la recepción conforme (PCAP p16). Pero el valor omite condiciones: los importes por anualidad del Anexo I §08 (11.500 € + IVA, 13.697,65 € cada año, RC 13.698 €), que además no cuadran con el total; que transporte, embalaje, puesta en marcha y formación no se facturan por separado (ANEXOS p3); y el pago electrónico (ANUNCIO p3). El plazo de pago no figura: el PCAP §16 remite al art. 198 LCSP sin plazo expreso. Faltan la autorización de reajuste de anualidades y la RC.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 2
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Un único criterio: 'Valoración económica del precio', 100 puntos, cálculo 'Puntos = Puntuación máxima x Oferta más baja / Oferta licitador'. Coincide con el Anexo III (ANEXOS p5, imagen revisada) y con el anuncio (subtipo Precio, ponderación 100, p4 imagen revisada).",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "El total es 100 puntos: 'máximo 100 puntos' en el Anexo III y ponderación 100 en el anuncio.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula 'Puntos = Puntuación máxima x Oferta más baja / Oferta licitador' figura igual en el texto y en la imagen de la página del Anexo III (ANEXOS p5) y en la imagen de la página del anuncio (p4).",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha copia literal el Anexo III (ANEXOS p5), que remite al artículo 85 del RD 1098/2001 (RGLCAP). El PCAP §22 y §23 de la ficha no aclara el criterio, pero en el PCAP p21 la exclusión de ofertas anormalmente bajas se remite al artículo 149 LCSP, y el PCAP p2 aplica el RGLCAP solo en lo que no se oponga a la LCSP. Los documentos remiten a normas distintas para el mismo concepto, así que el criterio aplicable no es unívoco.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "El Anexo III (ANEXOS p5) y el anuncio (p4) respaldan los datos de baremo: criterio, peso y fórmula.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio fija el plazo de presentación hasta el 10/12/2026 a las 18:00 (p2), y la nota de rectificación (p5, notas [1] y [2]) cambia la fecha del 27/11/2026 al 10/12/2026. El ATOM tiene 2026-12-10 18:00:00 sin zona horaria, que se toma como hora peninsular de la plataforma. Los PDF respaldan el valor; la nota [4] de la rectificación no afecta a esta fecha.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Presentación electrónica a través de la Herramienta de Preparación y Presentación de ofertas de PLACSP (ANEXOS p4, 'exclusivamente de forma electrónica'; anuncio p1). Recepción de ofertas en el Rectorado, San Fernando 4, 41004 Sevilla (anuncio p2).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 4
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Las anualidades del Anexo I §08 (2027, 2028 y 2029: 13.697,65 € cada una, RC 13.698 €) suman 41.092,95 € (RC 41.094 €), frente al presupuesto total de 41.745 € del mismo Anexo I (§06.c) y del anuncio. Cada anualidad incluye 2.197,65 € de IVA 'no deducible 9%', que no coincide ni con el 9 % de 11.500 € (1.035 €) ni con el 21 % implícito en el presupuesto (7.245 € en total, 2.415 € por anualidad).",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Criterio de ofertas anormales: el Anexo III remite al artículo 85 del RD 1098/2001 (RGLCAP), mientras que el PCAP p21 remite al artículo 149 LCSP para las ofertas anormalmente bajas. El PCAP p2 aplica el RGLCAP solo en lo que no se oponga a la LCSP.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Rectificación incompleta: la nota [4] del anuncio dice 'Eliminado donde se decía' sin indicar el texto suprimido, y no aparece ninguna marca [4] en las páginas 1 a 5 del anuncio recibido.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "0 Autorizacion Admon Reajuste Anualidades.pdf (listado en documentos.json; destino null, no recibido)",
+      "necesario_para": [
+        "cuanto_pagan.importe_con_iva",
+        "cuanto_pagan.prorrogas",
+        "cuanto_pagan.forma_pago"
+      ]
+    },
+    {
+      "documento": "RC (retención de crédito, citado en el ATOM; no recibido)",
+      "necesario_para": [
+        "cuanto_pagan.importe_con_iva",
+        "cuanto_pagan.forma_pago"
+      ]
+    },
+    {
+      "documento": "Nota Informativa (citada en el ATOM; no recibida)",
+      "necesario_para": []
+    },
+    {
+      "documento": "5 Modelos PCAP.docx (listado en documentos.json; destino null, no recibido)",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

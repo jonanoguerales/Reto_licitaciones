@@ -1,0 +1,404 @@
+{
+  "expediente": "PcPG/2026/829652",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "dudoso",
+      "motivo": "El identificador PcPG/2026/829652 solo consta en ANUNCIO_ATOM (ContractFolderID). Los PDF usan la referencia «Ref. Expediente: AMT-2027-0009» (PCAP p.1; ANEXOS p.15 y p.17). Como el dato solo aparece en el registro, no puede ser correcto. Documentos no contradicen el dato, pero no lo respaldan.",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cbc:ContractFolderID"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "El nombre coincide en PCAP p.1 y ANEXOS p.19 (AMTEGA como órgano). Sin embargo, el PCAP (apartado 34.2, p.13) identifica como órgano de contratación a «la persona titular de la dirección» de la Agencia, y la RECTIFICACION firma la resolución con la fórmula «P.D.» (por delegación). La ficha no aclara ni la delegación ni la persona titular, por lo que el dato es ambiguo.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título coincide literalmente con «Denominación del expediente» del PCAP p.1 (versión castellana). ANUNCIO_ATOM lo repite con el prefijo AMT-2027-0009.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "La URL https://www.contratosdegalicia.gal/licitacion?N=829652 solo consta en ANUNCIO_ATOM (/entry/link/@href) y en documentos.json (inventario). Ningún PDF la contiene: el PCAP p.2 solo cita la plataforma general (contratosdegalicia.gal/) y los hipervínculos de los PDF son códigos CSV. Sin respaldo de PDF no puede ser correcto, y el anuncio en PDF no se ha recibido.",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/link/@href"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "2026-11-24 consta solo en ANUNCIO_ATOM (IssueDate del perfil del contratante). Ningún PDF recoge la fecha de publicación. La fecha de la RECTIFICACION (24-11-2026) es la de la corrección de la resolución, no la de publicación del anuncio, por lo que no sirve de respaldo. El anuncio en PDF no se ha recibido.",
+      "cita": {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+      }
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El código 48000000 (CPV 48.000000-8, «Paquetes de software y sistemas de información») coincide en PCAP p.1 y en PCAP p.3 (apartado 1.3). ANUNCIO_ATOM coincide también.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "El objeto coincide con PCAP p.1-2 y PPT p.3-6: suscripciones anuales de Invox Medical (Genesis, Dictation, Aura), límite de 10 usuarios concurrentes o 3.000 informes mensuales (PPT §9), anualidades 2027-2029, actualizaciones y soporte del fabricante, distribuidor autorizado (PPT §12-14), procedimiento abierto simplificado art. 159.6 LCSP, tramitación anticipada y criterio único de precio. No añade nada no recogido en los pliegos.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "dudoso",
+      "motivo": "Los documentos PDF dan 24.000,00 € sin IVA: PCAP p.1, p.2 (apartado 2.1), p.3 (valor estimado 2.4 y desglose 2.5) y RECTIFICACION p.1. El IVA 5.040 € (21 %) cuadra. Sin embargo, ANUNCIO_ATOM declara TaxExclusiveAmount = 29040, que es la cifra con IVA, y su resumen indica «Importe: 29040.00». Los documentos se contradicen entre sí y la ficha recoge el valor de los PDF, por lo que es dudoso. El EstimatedOverallContractAmount del ATOM (24000) sí coincide. La RECTIFICACION solo corrige el párrafo de recursos de la resolución; no cambia importes.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cac:BudgetAmount/cbc:TaxExclusiveAmount"
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "dudoso",
+      "motivo": "Los PDF dan 29.040,00 € con IVA (PCAP p.1, p.3 apartado 2.3; RECTIFICACION p.1), y 24.000 × 1,21 = 29.040 €. Pero ANUNCIO_ATOM asigna la cifra 29040 al campo sin IVA (TaxExclusiveAmount) y su resumen dice «Importe: 29040.00» sin precisar IVA. Hay una contradicción documental sobre esa misma cifra, así que el dato es dudoso.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/summary"
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "Los pliegos fijan 3 años de vigencia desde la activación (PCAP p.7, apartado 16.1; PCAP p.1 «Plazo: 3 años»), anualidades 2027-2029 (PCAP p.4 apartado 3; PPT p.4 [7]), primera activación al vencer la suscripción vigente (01/05/2027) o en 48 horas desde la aceptación si ya ha vencido, y las siguientes el día anterior al fin de cada anualidad. La fecha de activación consta en el acta del apartado 29.1 (PCAP p.12), que la ficha no cita pero no contradice.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "No hay prórroga y los pliegos lo dicen expresamente: «Prórroga: No» (PCAP p.1), «Posibilidad de prórroga: no» (PCAP p.3, apartado 2.4) y «Prórroga: No se establece» (PCAP p.7, apartado 16.3). El PCAP p.3 también indica que no hay posibilidad de modificación (apartado 2.4 y, en p.11, apartado 25.1 «No se prevé»).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Lo que la ficha recoge es correcto: 3 facturas por anualidad, importe = unidades × precio unitario sin IVA (PCAP p.9-10, apartado 21.2), SEF tras conformidad, pago en 30 días desde la aprobación de la conformidad con intereses de demora, factura en 30 días desde la entrega, y memoria del apartado 22.1 con la última factura (PCAP p.53-54, ANEXOS p.19). Pero omite condiciones: (1) la adjudicación queda sometida a la condición suspensiva de existencia de crédito adecuado y suficiente en cada ejercicio (Hoja apartado 5.1, PCAP p.4), que condiciona el pago de las anualidades; (2) el apartado 26.1 (PCAP p.12) prevé retener la última factura si no se presenta la memoria, y penalizar en 1 mes con el importe de esa factura (tope del 10 % del precio inicial sin IVA), mientras la ficha solo dice «conlleva penalidades». Además, el reparto por anualidades del apartado 3 (PCAP p.4: 9.680 € por año, 29.040 € en total) es con IVA y no se indica, frente a la factura sin IVA de 8.000 € anuales (PCAP p.3).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 53
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 54
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 19
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Criterio «Precio», único evaluable de forma automática, 100 puntos (PCAP p.5, apartado 8.1.1). El cálculo coincide con el apartado 8.1.2 (PCAP p.6): oferta única con puntuación máxima; 2-5 ofertas admitidas con Vi = 100 × (Bi/Be)^(1/(8−n)); más de 5 con Vi = 100 × (Bi/Be)^(1/2). Los exponentes se han comprobado en la imagen de la página 6. La propuesta técnica del apartado 8.1.3 es solo de cumplimiento mínimo, no puntuable.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha tiene valor null, así que el dato no está recogido. El PCAP p.5 (apartado 8.1.1) indica una puntuación de 100 para el único criterio, pero el campo no se ha rellenado y no puedo confirmarlo como valor de la ficha.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "El texto coincide con PCAP p.6 (apartado 8.1.2): los tres supuestos (oferta única, 2-5 y más de 5 propuestas), las fórmulas y la definición de Vi, Bi, Be y n. La imagen de la página 6 confirma los exponentes 1/(8−n) y 1/2 y el cociente Bi/Be.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "El texto coincide con PCAP p.8-9 (apartado 19.1) y con PCAP p.32 (7.3): presunción de temeridad con Bi que excede en 10 o más unidades porcentuales a Br; Bi como baja sobre presupuesto sin IVA; Bm = (1/n)ΣBi; si n ≤ 5, Br = Bm; si n > 5, σ y el intervalo Bm ± σ para Br; audiencia y procedimiento del 149.4 LCSP; rechazo de las ofertas anormalmente bajas por incumplimientos. La imagen de la página 8 confirma las fórmulas de Bm, σ, Br y el intervalo. La página 9 no contiene fórmulas.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las citas del baremo (PCAP p.5, p.6, p.8, p.9 y p.32) respaldan el criterio, la fórmula y la anormalidad.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "PCAP p.7 (apartado 13.1) fija las 14:00 horas, pero remite «al día indicado en la publicación oficial». Ningún PDF da la fecha 2026-12-11; solo ANUNCIO_ATOM (EndDate y EndTime). El anuncio en PDF no se ha recibido, así que la fecha es dudosa. El ATOM no declara zona horaria, y no se ha calculado la fecha a partir de plazos.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "PCAP p.7 (apartados 13.1 y 14.1): presentación directamente en el portal SILEX de la Xunta de Galicia, www.conselleriadefacenda.es/silex.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "ANUNCIO_ATOM asigna 29040 a TaxExclusiveAmount (sin IVA), mientras los PDF dan 24.000 € sin IVA y 29.040 € con IVA. El resumen del ATOM indica «Importe: 29040.00» sin precisar IVA. El EstimatedOverallContractAmount del ATOM (24000) sí coincide con el valor estimado de los pliegos.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cac:BudgetAmount/cbc:TaxExclusiveAmount"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/summary"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "El reparto por anualidades del PCAP (9.680 € por año, 29.040 € en total, repetido en la partida presupuestaria) es con IVA y no lo indica, mientras la factura se calcula sin IVA (8.000 € anuales por unidad, 24.000 € en total).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "Órgano de contratación: los PDF nombran a la Agencia (PCAP p.1, ANEXOS p.19), pero el PCAP apartado 34.2 identifica al órgano como la persona titular de la dirección, y la RECTIFICACION firma la resolución «P.D.» (por delegación). Hay una posible delegación no aclarada.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Identificadores distintos: la ficha usa PcPG/2026/829652 (solo en ANUNCIO_ATOM), mientras los PDF usan «Ref. Expediente: AMT-2027-0009».",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cbc:ContractFolderID"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "ANUNCIO en PDF (publicación en el perfil del contratante)",
+      "necesario_para": [
+        "expediente",
+        "enlace",
+        "fecha_publicacion",
+        "cierre.fecha_hora"
+      ]
+    },
+    {
+      "documento": "Informe justificativo de necesidad e idoneidad (citado en PCAP p.3 apartado 2.5 y en PCAP p.13 apartado 31.3)",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

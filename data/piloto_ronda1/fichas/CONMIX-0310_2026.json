@@ -1,0 +1,126 @@
+{
+  "expediente": "CONMIX-0310/2026",
+  "organo_contratacion": "Ajuntament de Reus",
+  "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72212220",
+    "48983000",
+    "72420000",
+    "72200000"
+  ],
+  "que_piden": {
+    "valor": "Suministro de un sistema en la nube que, con IA, clasifica y separa en expedientes los documentos en papel del archivo de RRHH ya escaneados por el Ayuntamiento, con funcionamiento y soporte técnico en la nube durante 1 año (el escaneo lo hace el personal de RRHH). También un asistente virtual web (chatbot) con IA generativa, integrado en el espacio laboral de la intranet municipal, para consultar normativa, instrucciones y convenio a partir de la documentación cargada. Es un contrato mixto de suministros y servicios, sin lotes.",
+    "cita": {
+      "doc": "PCAP",
+      "pagina": 4
+    }
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 28181.76,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 58
+      }
+    },
+    "importe_con_iva": {
+      "valor": 34099.93,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    },
+    "duracion": {
+      "valor": "La durada del contracte és d’un any i sis mesos, a comptar des de l’endemà de la formalització del contracte administratiu (acceptació de l’adjudicació). El termini de lliurament serà de 6 mesos pel subministrament dels sistemes objecte del contracte i 1 any posterior de suport i manteniment amb el servei al núvol.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 9
+      }
+    },
+    "prorrogas": {
+      "valor": null,
+      "cita": null
+    },
+    "forma_pago": {
+      "valor": "El contractista facturarà la implantació de cada sistema a partir de l’acta de recepció conforme està funcionant i està implantat d’acord a tots els requisits del present plec. El servei de suport i manteniment al núvol del sistema de digitalització es facturarà trimestralment a serveis prestats fins a la finalització del contracte.",
+      "cita": {
+        "doc": "PPT",
+        "pagina": 35
+      }
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Preu subministrament i instal·lació sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH (preu màxim 18.798,50€ sense IVA)",
+        "puntos": 67,
+        "como_se_calcula": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)\nEssent:\nPmax = Puntuació màxima del criteri\nPi = Puntuació obtinguda per cada licitador\nOm = Import total més baix ofert pels licitadors (IVA exclòs)\nOv = Import total del licitador que es valora (IVA exclòs)\nIMax = Imports màxim de licitació (IVA exclòs)\nLa puntuació s’arrodonirà a dos decimals."
+      },
+      {
+        "criterio": "Preu subministrament i instal·lació sistema Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal (preu màxim 3.759,70€ sense IVA)",
+        "puntos": 13,
+        "como_se_calcula": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)\nEssent:\nPmax = Puntuació màxima del criteri\nPi = Puntuació obtinguda per cada licitador\nOm = Import total més baix ofert pels licitadors (IVA exclòs)\nOv = Import total del licitador que es valora (IVA exclòs)\nIMax = Imports màxim de licitació (IVA exclòs)\nLa puntuació s’arrodonirà a dos decimals."
+      },
+      {
+        "criterio": "Preu de suport i manteniment i del servei al núvol (preu màxim 5.623,56€ sense IVA)",
+        "puntos": 20,
+        "como_se_calcula": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)\nEssent:\nPmax = Puntuació màxima del criteri\nPi = Puntuació obtinguda per cada licitador\nOm = Import total més baix ofert pels licitadors (IVA exclòs)\nOv = Import total del licitador que es valora (IVA exclòs)\nIMax = Imports màxim de licitació (IVA exclòs)\nLa puntuació s’arrodonirà a dos decimals."
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    },
+    "formula_precio": {
+      "valor": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)\nEssent:\nPmax = Puntuació màxima del criteri\nPi = Puntuació obtinguda per cada licitador\nOm = Import total més baix ofert pels licitadors (IVA exclòs)\nOv = Import total del licitador que es valora (IVA exclòs)\nIMax = Imports màxim de licitació (IVA exclòs)\nLa puntuació s’arrodonirà a dos decimals.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    },
+    "anormalidad": {
+      "valor": "Es consideraran, en principi, com a anormals o desproporcionades quan el preu\nglobal ofert resultant de la suma de tots els preus oferts es trobi en algun dels\nsegüents supòsits:\n- Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en\nmés de 25 unitats percentuals.\n- Quan concorrin dos licitadors, la que sigui inferior en més de 20 unitats\npercentuals a l’altra oferta.\n- Quan concorrin tres licitadors, les que siguin inferiors en més de 10 unitats\npercentuals a la mitja aritmètica de les ofertes presentades. No obstant, s’exclourà\npel còmput de l’esmentada mitja l’oferta de quantia més elevada quan sigui\nsuperior en més de 10 unitats percentuals a l’esmentada mitja.\n- Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10\nunitats percentuals a la mitja aritmètica de les ofertes presentades. No obstant, si\nentre elles existeixen ofertes que siguin superiors a l’esmentada mitja en més de 10\nunitats percentuals, es procedirà al càlcul d'una nova mitja només amb les ofertes\nque no es trobin en el supòsit indicat. En tot cas, si el número de les restants\nofertes és inferior a tres, la nova mitja es calcularà sobre les tres ofertes de menor\nquantia.\nSi s'aprecia una baixa anormal s'aplicaria el tràmit previst legalment.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 15
+      }
+    },
+    "cita": {
+      "doc": "PCAP",
+      "pagina": 13
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": null,
+      "cita": null
+    },
+    "lugar_presentacion": {
+      "valor": "Tramitació mitjançant l’eina de «presentació telemàtica d’ofertes» disponible al Perfil del Contractant de l’Ajuntament de Reus.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 18
+      }
+    }
+  },
+  "notas": [
+    "cierre.fecha_hora: null. Los PDF no dan fecha ni hora. PCAP p. 18 (apartado U.a): «10 dies hàbils a comptar des de l’endemà de la publicació de l’anunci de licitació al perfil del contractant.» y, si el último día es inhábil, se prorroga al primer día hábil siguiente; PCAP p. 26 (cláusula 11.2) remite al plazo del anuncio. Valor de data/listado.json: 2026-12-09 23:59:00, igual en las fuentes «1044» (PLACSP) y «api_catalunya»; ambas constan con «zona no declarada en la fuente». Si es hora peninsular, el cierre es 2026-12-09T23:59; si el valor de la API catalana estuviera en UTC, como indica la skill, sería 2026-12-10T00:59 peninsular. Sin resolver: hay que comprobarlo en el anuncio oficial.",
+    "cuanto_pagan.prorrogas: null. La cláusula cuarta (PCAP p. 21) dice que el contrato se podrá prorrogar según el apartado D, pero el apartado D (PCAP p. 9) no prevé ninguna prórroga. El cálculo del valor estimado (PCAP p. 5) tampoco incluye prórrogas. Contradicción interna del PCAP; no se interpreta.",
+    "cuanto_pagan.importe_sin_iva: 28.181,76 € consta como «preu màxim» total, IVA excluido, en el modelo de oferta (PCAP p. 58), como «Durada inicial» en el cálculo del VEC (PCAP p. 5) y en la tabla en imagen de PCAP p. 7 (consultada visualmente). El apartado B3 (PCAP p. 5) solo da el presupuesto base con IVA. El valor estimado, 33.818,11 € sin IVA (PCAP p. 5), suma un 20 % de posibles modificaciones y no es el presupuesto base.",
+    "cuanto_pagan.importe_con_iva: en el desglose de PCAP p. 5, 22.746,19 + 4.549,24 suman 27.295,43 €, pero el pliego indica 27.295,42 € (diferencia de 0,01 €). El total de 34.099,93 € sí coincide con 27.295,42 + 6.804,51.",
+    "cuanto_pagan.duracion: el apartado D (PCAP p. 9) cuenta desde el día siguiente a la formalización (aceptación de la adjudicación); la cláusula cuarta (PCAP p. 21), desde el día de la aceptación. Dudoso solo el día de inicio.",
+    "cuanto_pagan.forma_pago: PCAP p. 9 remite al apartado 18 del PPT (p. 35), que es el texto copiado. Pago contra factura electrónica, en los plazos del art. 198 LCSP: PCAP p. 40-41. Anualidades presupuestarias: PCAP p. 8.",
+    "baremo: PCAP p. 9 habla de «un únic criteri d’adjudicació», pero p. 13 puntúa tres precios por separado (67 + 13 + 20 = 100). Se recogen los tres.",
+    "baremo.formula_precio: dudosa su aplicación. El texto es legible y está copiado literalmente, pero define Om y Ov como «Import total» aunque Pmax es la puntuación de cada criterio; no aclara si se usa el precio de cada criterio o el total. Tampoco dice qué ocurre si la oferta más baja iguala el máximo (denominador cero). PCAP p. 13.",
+    "Contradicción baremo PCAP-PPT: el PPT dice que se valorarán aspectos como arquitectura (p. 13), diseño (p. 28), horario de soporte (p. 29), equipo de soporte (p. 31) y medios personales (p. 38; también PCAP p. 12), pero los 100 puntos del PCAP (p. 13) son solo precio. La documentación técnica es obligatoria y su falta, o no justificar cada requisito, es causa de exclusión (PCAP p. 14; PPT p. 47).",
+    "Tensiones internas del PPT: el chatbot se instala exclusivamente on premise (p. 5), en un servidor municipal que puede ejecutar LLM pequeños y medianos (p. 12), y la información interna de RRHH no puede ser tratada por sistemas externos (p. 11); sin embargo, p. 21 exige Google Vertex con Gemini 3.5 Flash, siempre que no se envíen datos personales ni confidenciales, y p. 15 pide desplegar «el sistema» totalmente en la nube. Además, p. 14 exige tecnologías exclusivamente de código abierto.",
+    "que_piden: PCAP p. 4; el detalle sobre escaneo, proceso en la nube y separación de expedientes está en PPT p. 5-7. El PPT (p. 5) estima 3.500 expedientes y 120.000 hojas. El coste de IA de la digitalización está incluido en el contrato; el del chatbot lo asume el Ayuntamiento (PPT p. 21).",
+    "Alcance: no es solo suministro. Configuración y parametrización: PPT p. 39. Integraciones: PPT p. 12-13. Desarrollo: PPT p. 9 (campos dinámicos definidos en la «fase de desenvolupament»), p. 15 (código fuente en el GIT municipal), p. 27 (réplica de la base de datos que debe desarrollar el contratista) y p. 28 (propiedad municipal de los desarrollos). PCAP p. 7 estima horas de programador y p. 11 exige un programador sénior web.",
+    "cpv: códigos de data/listado.json; coinciden con los cuatro de PCAP p. 5, donde figuran con dígito de control y en otro orden."
+  ]
+}

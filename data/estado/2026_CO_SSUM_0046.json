@@ -1,0 +1,120 @@
+{
+  "expediente": "2026/CO_SSUM/0046",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "6095074_CO_SS_Resolucion_Aprobacion_Expediente_Ser-Sum.pdf (listado en documentos.json, no recibido)",
+        "necesario_para": [
+          "cuanto_pagan.importe_sin_iva"
+        ]
+      },
+      {
+        "documento": "5994054_CO_Informe_Inicio_Ser-Sum.pdf (listado en documentos.json, no recibido)",
+        "necesario_para": [
+          "cuanto_pagan.importe_sin_iva",
+          "cuanto_pagan.prorrogas"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": []
+  },
+  "campos_a_revisar": {
+    "enlace": [
+      "verificador (dudoso): La URL coincide con ANUNCIO_ATOM /entry/link/@href y con la entrada ANUNCIO de documentos.json, pero no aparece en ningún PDF: ANUNCIO.pdf no tiene hipervínculos y su texto solo muestra el perfil general (KPELicitacion). Al estar respaldada solo por un registro, no puede ser correcto.",
+      "extractor: Solo lo respalda el Atom. El ANUNCIO (p. 1 y 2) solo trae la dirección general de la plataforma (https://www.contratacion.euskadi.eus/KPELicitacion), no la URL completa de esta licitación, así que no se cita."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "verificador (dudoso): El tipo de licitación (44.628,09 €) está en PCAP p6, ANUNCIO p1 y p6, y ANUNCIO_ATOM TaxExclusiveAmount 44628.09. Pero el mismo PCAP p6 indica en el valor estimado (IVA excluido) «TOTAL: 44.628,08 €», una diferencia de 0,01 € que no se resuelve con los documentos recibidos. Ver contradicciones.",
+      "extractor: El ANUNCIO (p. 1 y 6) confirma 44.628,09 € sin IVA, igual que su valor estimado (p. 6). Sigue pendiente lo del PCAP (p. 6): el desglose del valor estimado suma 44.628,09 + 0,00 + 0,00, pero da como total 44.628,08 €; y el bloque se titula «Presupuesto base de licitación (IVA incluido)», aunque la línea «Tipo de licitación» no incluye el IVA. Se conserva 44.628,09."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "verificador (dudoso): PCAP p6 (carátula, punto 1º) dice «Prórrogas: No». Pero PCAP p15 (punto 5) regula que el contrato originario «se podrá prorrogar» hasta 9 meses cuando no esté formalizado el nuevo contrato. El pliego no aclara si esa figura cuenta como prórroga, y la ficha recoge ambas cosas sin resolverlo.",
+      "extractor: La carátula dice «Prórrogas: No.» y 0,00 € de prórrogas (PCAP p. 6), pero la cláusula 5 (p. 15) permite, con condiciones, prorrogar el contrato hasta 9 meses si no se ha formalizado el siguiente. El pliego no aclara si ese «No» excluye también este supuesto. Se recogen los dos textos."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): El texto copia fielmente PCAP p13 y p28 (artículo 149 LCSP, grupos de empresas, rechazo por incumplimientos, requerimiento de 5 días hábiles). Pero la sección titulada «Parámetros objetivos» (PCAP p13) no fija ningún parámetro numérico y remite a los criterios del artículo 85 RGLCSP, que no están en los documentos recibidos. El pliego no concreta el umbral.",
+      "extractor: El pliego cita el «artículo 85 del RGLCSP» (PCAP p. 13), una sigla que no define: en la p. 14 define «RGLCAP». Se copia tal cual. La apreciación corresponde al «Departamento gestor» en la p. 13, y el requerimiento, a la «Mesa» en la p. 28. Sin embargo, la p. 18 exceptúa el procedimiento supersimplificado de la asistencia de la Mesa. El ANUNCIO (p. 2) confirma «Procedimiento de adjudicación: Abierto supersimplificado», el caso que la p. 18 del PCAP excluye de la asistencia de la Mesa."
+    ],
+    "organo_contratacion": [
+      "extractor: El ANUNCIO (p. 2) confirma como órgano de contratación «Concejala Delegada del Departamento de Modernización de la Administración», igual que el Atom. Sigue pendiente: ningún documento dice quién delega esa competencia ni con qué resolución. El PCAP (p. 7), en los datos de la factura electrónica, escribe «Órgano de contratación (Órgano Gestor): Dirección General de Tecnologías de la Información»."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: El ANUNCIO (p. 7) confirma 16/12/2026 14:00, igual que el Atom. Sigue pendiente: ningún documento declara la zona horaria. El valor se mantiene sin convertir, como indica el Atom, y no se ha comprobado que sea hora peninsular."
+    ],
+    "cierre.lugar_presentacion": [
+      "extractor: El valor coincide con el ANUNCIO (p. 4, «Dirección: www.contratacion.euskadi.eus»). Pero el mismo bloque «Lugar de presentación» del ANUNCIO (p. 4) también da como «Dirección Web: http://www.vitoria-gasteiz.org», que no es una plataforma de presentación. El PCAP (p. 5 y 19) solo indica la plataforma de Euskadi. Se conserva el valor del PCAP."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: No se aclara si el pago anual es al inicio o al final de cada anualidad. El plazo de treinta días solo aparece en la cláusula de intereses de demora (PCAP p. 42-43), no como plazo de pago independiente."
+    ],
+    "baremo.criterios[0]": [
+      "extractor: La fórmula figura antes de los criterios, sin decir expresamente que se aplica a «Oferta económica». Se le asigna porque se basa en el porcentaje de baja y las mejoras tienen su propia regla (PCAP p. 11). Ver también la duda de baremo.formula_precio. El ANUNCIO (p. 4) indica para los «Criterios relativos al coste» una «Ponderación: 100» y «Criterio: Ver pliegos»; el PCAP asigna 75 puntos a este criterio y 25 a mejoras (p. 11). No se sabe si la ponderación del anuncio se refiere solo al precio o a todos los criterios."
+    ],
+    "baremo.formula_precio": [
+      "extractor: No indica sobre qué importe se calcula el porcentaje de baja. «Baja máxima» se refiere a las ofertas «presentadas», pero la regla del 10% se refiere a las «admitidas». «Este parámetro» no se nombra; por el contexto, parece ser «Baja máxima» (PCAP p. 11). La fórmula tampoco se vincula expresamente al criterio de precio."
+    ],
+    "baremo.criterios[1]": [
+      "extractor: No indica en qué debe ser la experiencia, de quién ni cómo se acredita. El anexo X solo tiene un hueco «Experiencia:» (PCAP p. 55). El PPT exige más de 2 años a la empresa que dé el soporte (p. 2), pero los puntos cuentan a partir de 5. Los 10,00 puntos no llevan la palabra «máximo»; se interpretan así porque «Mejoras» tiene un máximo de 25,00 (PCAP p. 11)."
+    ],
+    "baremo.criterios[2]": [
+      "extractor: No define qué es una consulta «fuera del soporte oficial». El anexo X usa otra expresión, «Consultas extras al soporte base» (PCAP p. 55), y el PPT solo menciona «Consulta al soporte del fabricante» (p. 2). Los 15,00 puntos no llevan la palabra «máximo»; se interpretan así porque «Mejoras» tiene un máximo de 25,00 (PCAP p. 11)."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Valor estimado sin IVA de PCAP p6: «TOTAL: 44.628,08 €», frente a «Tipo de licitación: 44.628,09 €» en el mismo PCAP p6, en ANUNCIO p6 (valor estimado 44.628,09) y en ANUNCIO_ATOM (44628.09).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 6
+        }
+      ]
+    },
+    {
+      "descripcion": "PCAP p6 indica «Prórrogas: No», pero PCAP p15 (punto 5) permite prorrogar el contrato originario hasta 9 meses si no hay nuevo contrato formalizado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        }
+      ]
+    },
+    {
+      "descripcion": "PCAP p7 recoge «Único criterio de adjudicación: precio más bajo» con marcas «Sí: No: 8» ambiguas. ANUNCIO p4 indica que «El precio no es el único criterio de adjudicación» y el PCAP p11 contiene tres criterios (económico y mejoras).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      ]
+    },
+    {
+      "descripcion": "PCAP p13 titula «Parámetros objetivos para considerar una oferta anormal» pero no fija valores numéricos y remite al artículo 85 RGLCSP.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      ]
+    }
+  ]
+}

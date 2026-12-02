@@ -1,0 +1,164 @@
+{
+  "expediente": "006_26001719",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP indica «Codi de contracte 006_26001719», repetido en el pie «Exp 006_26001719». Coincide con codiExpedient del ANUNCIO_JSON. El 006_P2601048 del PPT figura como «Codi de petició», que es otro identificador.",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "La portada indica «Gerència de l’ICUB». La cláusula 4.1 la identifica como «la Gerència de l’Institut de Cultura de Barcelona», por delegación de la Presidencia. El ANUNCIO_JSON nombra la entidad (Institut de Cultura de Barcelona) y no lo contradice.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "PCAP", "pagina": 7}]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el título de la portada del PCAP, salvo mayúsculas, y con /publicacio/dadesBasiquesPublicacio/denominacio/ca del ANUNCIO_JSON.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"}]
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "citas_basicas.enlace es null. He revisado el texto y los hipervínculos de los dos PDF y ninguno lleva a esta licitación; el PCAP solo enlaza el perfil general (p. 7). Los dos identificadores de la URL coinciden con idExpedient y publicacioExpedientId del ANUNCIO_JSON, pero la URL completa no aparece en ningún documento.",
+      "cita": [{"doc": "PCAP", "pagina": 7}, {"doc": "ANUNCIO_JSON", "campo": "/idExpedient"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/publicacioExpedientId"}]
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "dataPublicacioReal es 2026-11-24T09:02:10.453Z, que corresponde al 24-11-2026 en hora peninsular y coincide con la ficha. Ningún PDF recibido da la fecha de publicación: las fechas del 17/11/2026 (PCAP, p. 65) y del 21/10/2026 (PPT, p. 23) son de firma.",
+      "cita": {"doc": "ANUNCIO_JSON", "campo": "/dataPublicacioReal"}
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP indica 72220000-3; la ficha solo omite el dígito de control. El ANUNCIO_JSON da el mismo CPV principal y ninguno secundario.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/cpvPrincipal/codi"}]
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "Las páginas citadas respaldan todo lo que dice el resumen: sin desarrollos, Festival Grec, unos tres proyectos sin mínimo ni máximo, control del mantenimiento web, informes mensuales, cuadros de mando, Microsoft 365, equipo, horario y transferencia. La duda es el alcance. El objeto de la portada del PCAP y del PPT incluye «projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania», pero la cláusula 1.1.1 del PCAP y el apartado 1 del PPT concretan la planificación, la coordinación y el seguimiento solo en proyectos web. La ficha recoge la versión restringida y omite las aplicaciones y los demás servicios digitales. Los pliegos no aclaran esta diferencia.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "PCAP", "pagina": 3}, {"doc": "PPT", "pagina": 1}, {"doc": "PPT", "pagina": 2}, {"doc": "PPT", "pagina": 3}, {"doc": "PPT", "pagina": 4}, {"doc": "PPT", "pagina": 5}, {"doc": "PPT", "pagina": 6}, {"doc": "PPT", "pagina": 7}, {"doc": "PPT", "pagina": 8}, {"doc": "PPT", "pagina": 10}, {"doc": "PPT", "pagina": 11}, {"doc": "PPT", "pagina": 12}, {"doc": "PPT", "pagina": 15}, {"doc": "PPT", "pagina": 16}, {"doc": "PPT", "pagina": 17}]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "Las tres páginas citadas indican 57.953,80 €, igual que el ANUNCIO_JSON. También cuadra con las horas y los precios máximos: 545 × 66,44 + 800 × 27,18 = 57.953,80. La errata en el desglose del precio júnior (p. 5) no cambia el total.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "PCAP", "pagina": 4}, {"doc": "PCAP", "pagina": 5}]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "Las tres páginas citadas indican 70.124,10 €, que son 57.953,80 € más 12.170,30 € de IVA al 21 %. Coincide con el ANUNCIO_JSON.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "PCAP", "pagina": 4}, {"doc": "PCAP", "pagina": 5}]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "Es copia literal del primer párrafo de la cláusula 3.1. La cláusula 16.1 (p. 28) indica un año desde la fecha del acta de inicio y el ANUNCIO_JSON también indica un año. Ambos son compatibles con la regla más detallada de la cláusula 3.1.",
+      "cita": [{"doc": "PCAP", "pagina": 7}, {"doc": "PCAP", "pagina": 28}]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "Reproduce literalmente la previsión de prórroga de la cláusula 3.1 y las cláusulas 3.2 y 3.3. Es coherente con las prórrogas de 2028 a 2030 incluidas en el VEC (p. 6) y con el ANUNCIO_JSON, que prevé prórrogas y remite a la cláusula 3.",
+      "cita": [{"doc": "PCAP", "pagina": 7}, {"doc": "PCAP", "pagina": 6}]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas respaldan todo el valor: precios unitarios máximos y presupuesto no obligatorio (pp. 4 y 5); factura electrónica del período de un mes, euros, IVA separado, los dos plazos máximos de 10 días naturales y los datos exigidos también a la subcontratista (p. 28); datos de la cabecera (p. 1), y retención de la garantía (p. 27). La cláusula 17.3 (suma del coste de las prestaciones) es compatible con aplicar precios unitarios.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "PCAP", "pagina": 4}, {"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 27}, {"doc": "PCAP", "pagina": 28}]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre, los 15 puntos, los subcriterios (6 + 5 + 4), el Pla de treball de 15 páginas como máximo en PDF y la escala de 100, 80, 60, 40 y 0 %.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 18}, {"doc": "PCAP", "pagina": 19}]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre, los 15 puntos, los subcriterios (5 + 5 + 5), el Pla de treball y la escala completa.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 18}, {"doc": "PCAP", "pagina": 19}, {"doc": "PCAP", "pagina": 20}]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre, los 15 puntos, los subcriterios (5 + 6 + 4), el Pla de treball y la escala completa.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 18}, {"doc": "PCAP", "pagina": 20}]
+    },
+    "baremo.criterios[3]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre coincide con la p. 17. La p. 21, vista también en imagen, confirma los 25 puntos, su reparto (15 sénior y 10 júnior), los máximos de 66,44 y 27,18 €/h, la aplicación por precio unitario y la puntuación máxima para el precio admisible más bajo. El Anexo V repite los máximos. La falta de definición de la anormalidad se valora en su propio campo.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 49}]
+    },
+    "baremo.criterios[4]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre, los 10 puntos y los dos compromisos de 5 puntos. El Anexo V permite marcar uno o más y sirve como declaración responsable. El posible solapamiento con los mínimos del PPT consta en contradicciones y no cambia la puntuación.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 22}, {"doc": "PCAP", "pagina": 49}, {"doc": "PCAP", "pagina": 50}]
+    },
+    "baremo.criterios[5]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre y los 10 puntos: 3 por el informe quincenal o 5 por el semanal, y 5 por los informes ejecutivos. El Anexo V confirma que solo se marca una opción por tabla y que se acredita con esa declaración responsable.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 22}, {"doc": "PCAP", "pagina": 50}]
+    },
+    "baremo.criterios[6]": {
+      "veredicto": "correcto",
+      "motivo": "Coinciden el nombre, los 10 puntos y los compromisos de 3, 3 y 4 puntos. El Anexo V permite marcar uno o más y confirma la acreditación. El posible solapamiento con los mínimos del PPT consta en contradicciones y no cambia la puntuación.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 22}, {"doc": "PCAP", "pagina": 50}, {"doc": "PCAP", "pagina": 51}]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "La cláusula 10.5 declara «(B+C): 100 punts». Los criterios de la ficha también suman 100 (45 + 55).",
+      "cita": {"doc": "PCAP", "pagina": 23}
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "He generado y leído la imagen completa de la p. 21. Coinciden el numerador, el denominador, el factor «Punts màx» y el resultado. La ficha conserva la errata «unitati» del original y solo pasa la fracción a una línea con paréntesis equivalentes.",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "Es copia literal de las cláusulas 10.6 y 10.7, pero al pliego le falta información para calcular los umbrales. La oferta consiste en dos precios unitarios y el Anexo V no pide un total. La p. 21 habla de un precio unitario anormalmente bajo, mientras que la p. 23 usa la media de las ofertas y, con un único licitador, la baja sobre el presupuesto neto. No aclara si se calcula por precio o sobre un total, ni cómo se ponderaría ese total.",
+      "cita": [{"doc": "PCAP", "pagina": 23}, {"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 49}]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "He abierto todas las páginas citadas. En conjunto respaldan los criterios, los puntos, las escalas, la fórmula, el total, el texto sobre anormalidad y el Anexo V. La duda sobre la anormalidad se debe al contenido del pliego, no a la cita.",
+      "cita": [{"doc": "PCAP", "pagina": 17}, {"doc": "PCAP", "pagina": 18}, {"doc": "PCAP", "pagina": 19}, {"doc": "PCAP", "pagina": 20}, {"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 22}, {"doc": "PCAP", "pagina": 23}, {"doc": "PCAP", "pagina": 49}, {"doc": "PCAP", "pagina": 50}, {"doc": "PCAP", "pagina": 51}]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El ANUNCIO_JSON indica 2026-12-28T11:00:00.000Z, que son las 12:00 en hora peninsular (UTC+1), como en la ficha. El PCAP (p. 14) confirma las 12:00, pero ningún PDF recibido da el día. Además, si hay discrepancia prevalece el anuncio del DOUE (pp. 7 y 14), que no he recibido.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"}, {"doc": "PCAP", "pagina": 14}, {"doc": "PCAP", "pagina": 7}]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "dudoso",
+      "motivo": "La cláusula 9.8 del PCAP respalda literalmente el portal, la URL y que sea la única vía. El ANUNCIO_JSON nombra el mismo portal, pero para la oferta electrónica da otra dirección: https://licitacions.bcn.cat/. La p. 15 del PCAP vincula el acceso privado de ese dominio (/login) a trámites distintos de presentar ofertas. Los documentos no aclaran si ambas direcciones llevan al mismo sitio de presentación y la ficha recoge solo una.",
+      "cita": [{"doc": "PCAP", "pagina": 14}, {"doc": "PCAP", "pagina": 15}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesBasiquesPublicacio/descripcioAltres/ca"}]
+    }
+  },
+  "contradicciones": [
+    "Alcance (posible): el objeto de la portada del PCAP (p. 1) y del PPT (p. 1) incluye aplicaciones y otros servicios digitales. La cláusula 1.1.1 del PCAP (p. 3) y el apartado 1 del PPT (p. 1) concretan la planificación, la coordinación y el seguimiento solo en proyectos web.",
+    "Portal de presentación (posible): el PCAP (p. 14) indica https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica. El ANUNCIO_JSON (/publicacio/dadesBasiquesPublicacio/descripcioAltres/ca) indica https://licitacions.bcn.cat/. El PCAP (p. 15) vincula el acceso privado https://licitacions.bcn.cat/login a trámites distintos de presentar ofertas.",
+    "Anormalidad (posible): el PCAP (p. 21) se refiere a cada precio unitario. La p. 23 usa la media de las ofertas y, con un único licitador, el presupuesto neto. El Anexo V (p. 49) solo pide dos precios y no un total.",
+    "Contenido de la oferta económica: el PCAP (p. 13) exige desglosar costes directos e indirectos, beneficio industrial y gastos generales, y separar el IVA. El modelo del Anexo V (p. 49) solo tiene casillas para los dos precios por hora.",
+    "Garantía definitiva: el PCAP (p. 27) la fija en el 5 % del presupuesto neto, pero indica 2.899,20 €. El 5 % de 57.953,80 € (pp. 1, 4 y 5) es 2.897,69 €. El ANUNCIO_JSON (/publicacio/dadesPublicacioLot/0/importGarantiaDefinitiva) repite 2.899,2.",
+    "Precio júnior (PCAP, p. 5, comprobado en imagen): el desglose indica 576 € de Seguridad Social por hora, incompatible con el precio de 27,18 € y con el 32 % de 18 € (5,76 €). Aun con 5,76 €, los componentes suman 27,14 €. Con un beneficio del 6 % (1,08 € en vez de 1,04 €) sumarían 27,18 €.",
+    "Costes salariales: el PCAP (p. 6) presenta 36.209,80 € y 21.744,00 € como retribución salarial con Seguridad Social. Según las horas y los precios de la p. 5, esas cifras son los precios completos (545 × 66,44 y 800 × 27,18), que también incluyen gastos y beneficio. Salarios y Seguridad Social suman 50.661,60 € en la p. 5, no 57.953,80 €.",
+    "Criterio C2 (posible solapamiento): el PCAP (pp. 21 y 49) puntúa como mejora indicadores avanzados, cuadros de mando y actualización automatizada. El PPT (pp. 12 y 16) ya exige indicadores y cuadros de mando siempre actualizados. El PCAP pide que la mejora supere los mínimos, pero no define «avançat».",
+    "Criterio C3 (posible solapamiento): el PCAP (pp. 22 y 50) puntúa informes ejecutivos con riesgos, desviaciones y medidas correctoras. El PPT (pp. 4, 12 y 15) ya exige un resumen ejecutivo y ese contenido en el reporting. El PCAP no precisa qué los diferencia.",
+    "Criterio C4 (posible solapamiento): el PCAP (pp. 22 y 50) puntúa la clasificación y priorización de incidencias y un registro trazable integrado en herramientas corporativas. El PPT ya exige clasificarlas y priorizarlas (p. 13) y tener un registro trazable integrado en las herramientas de seguimiento (p. 14), que deben ser de Microsoft 365 (p. 11).",
+    "Perfil sénior: el PCAP (p. 9) pide 5 años de experiencia en informática y, aparte, experiencia en gestión y coordinación sin indicar años. El PPT (p. 9) pide 5 años en coordinación de proyectos tecnológicos. En Drupal, el PCAP exige 40 horas de formación y el PPT, conocimiento acreditable sin mínimo de horas.",
+    "Perfil júnior: el PCAP (p. 10) pide 2 años de experiencia en informática. El PPT (p. 9) pide 2 años de apoyo a la gestión de proyectos tecnológicos o digitales. El PCAP exige 40 horas de formación en Drupal y el PPT no fija un mínimo.",
+    "Nivel del ENS: el PPT (p. 14) exige nivel bajo. El Anexo VI del PCAP indica nivel bajo en la p. 58, pero en la p. 59 añade como obligatorias las medidas y la acreditación de nivel medio.",
+    "Interlocutor de seguridad: para los servicios con sistemas municipales, el Anexo VI del PCAP (pp. 52 a 57) remite al Departament de Seguretat de l’IMI. El Anexo 1 del PPT (pp. 18 a 23) remite a la Dirección de Seguridad de la Información de BIT. Dentro del PCAP, las pp. 58 y 59 también pasan a referirse a BIT.",
+    "Sistemas accesibles (posible): el PCAP (p. 32) prevé acceder a la «Plataforma digital de catàleg i adquisició d’entrades». El alcance del PPT (pp. 1 a 8) no menciona esa plataforma.",
+    "Sobre C: el PCAP (p. 23) llama «avaluables mitjançant judici de valor» a los criterios del sobre C. Según las pp. 13, 17 y 20 y el propio título de la cláusula 10.4.5 (p. 23), son automáticos y los juicios de valor van en el sobre B.",
+    "Comunicación inclusiva: el PCAP la incluye entre las medidas (p. 3) y adjunta un protocolo que la trata como condición especial de ejecución (pp. 60 y 61). No figura entre las condiciones especiales de la cláusula 20.1 (pp. 30 a 32).",
+    "Subcontratación sin comunicar (posible): el PCAP (p. 33) prevé una penalización de hasta el 5 % del precio del contrato. La p. 38 prevé hasta el 50 % del importe del subcontrato o la resolución.",
+    "Pago a subcontratistas (posible): para la obligación de justificar los pagos en plazo, el PCAP (p. 30) la considera esencial y prevé hasta un 10 % del importe de adjudicación. La p. 35 califica como grave el incumplimiento de las obligaciones de justificación del art. 217.1 LCSP, y la p. 38 limita las faltas graves al 6 % del precio.",
+    "Remisión interna: el PCAP (p. 8) sitúa las reglas de conducta en la cláusula 30, que no existe. Están en la cláusula 29 (pp. 2, 40 y 41), a la que sí remiten las pp. 37 y 38.",
+    "Paginación: el índice del PCAP (p. 2) sitúa el Anexo V en la p. 48 y el Anexo VI en la p. 51, pero empiezan en las pp. 49 y 52. La numeración indica 59 páginas y el PDF tiene 65, porque los protocolos adjuntos (pp. 60 a 65) no están numerados."
+  ],
+  "documentos_que_faltan": [
+    "006_26001719 InformeNecessitat.pdf: figura en documentos.json y el PCAP remite a él (pp. 3 y 17).",
+    "006_26001719 ResolucioAprovacio.pdf: figura en documentos.json.",
+    "006_26001719 DEUC.pdf: figura en documentos.json; el PCAP (p. 11) indica que el DEUC se adjunta como anexo.",
+    "006_26001719 DEUC.xml: figura en documentos.json.",
+    "Anuncio de licitación del DOUE: el ANUNCIO_JSON lo referencia en /publicacio/publicacionsOficials/0. Es necesario para confirmar el cierre porque prevalece si hay discrepancias (PCAP, pp. 7 y 14).",
+    "Anuncio de licitación en PDF: el ANUNCIO_JSON lo referencia en /pathPdf. No figura en documentos.json y no lo he recibido.",
+    "Instrucció de la Gerència Municipal y decretos de alcaldía de 22/06/2017 y 22/02/2018 sobre la fórmula de precios: el PCAP remite a ellos (p. 21). La fórmula está completa en el PCAP, así que no hacen falta para comprobar la copia."
+  ],
+  "global": "dudoso"
+}

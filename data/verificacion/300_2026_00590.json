@@ -1,0 +1,440 @@
+{
+  "expediente": "300/2026/00590",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El número 300/2026/00590 coincide en el anuncio, en la portada del PCAP y en el ContractFolderID del Atom.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "El anuncio y el Atom nombran como órgano de contratación al Área de Gobierno de Cultura, Turismo y Deporte, pero el Anexo I, apartado 2, del PCAP designa como órgano de contratación al Director General de Bibliotecas, Archivos y Museos (DIR3 LA0000826). Los documentos nombran órganos distintos, así que el campo es ambiguo.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 36
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título coincide literalmente con el del anuncio y con el del PCAP (portada, «CLUBS DE LECTURA VIRTUALES»).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "La URL de detalle de licitación (idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D) coincide con el anuncio y con el enlace del Atom, y apunta a esta licitación.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica publicación el 24-11-2026 a las 09:02, igual que el valor del campo.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El CPV 30211300 (Plataformas informáticas) coincide con el anuncio y con el Atom.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "El objeto, el número de clubes, las licencias, las copias de seguridad, los tiempos de respuesta y la duración coinciden con el PPT y el PCAP. Pero la ficha afirma que incluye «mantenimiento», mientras que el Anexo I del PCAP indica «Incluye mantenimiento: NO» (referido al presupuesto), y el PPT y la cláusula 9 sí imponen mantenimiento; el alcance queda ambiguo. Además, la formación es de 12 h/año según el PPT, pero el anuncio exige 3 h en los 3 primeros meses, lo que la ficha no recoge.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 38
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "El presupuesto sin IVA es 28.820,96 EUR en el PCAP (Anexo I, apartado 5) y en el anuncio. Validado: 28.820,96 x 1,21 = 34.873,36.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "El presupuesto con IVA es 34.873,36 EUR (IVA 6.052,40 al 21 %) en el PCAP y en el anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP (Anexo I, apartado 8) indica plazo total de 24 meses, computables desde la notificación de la adjudicación, con inicio previsto el 1 de diciembre de 2026. El anuncio fija «Del 01/12/2026 durante 24 meses». La discrepancia entre ambas fechas de inicio se recoge en contradicciones.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "La prórroga de hasta 24 meses, con máximo de 4 años, y su régimen (acuerdo del órgano, obligatoriedad con preaviso de 2 meses, sin tácita) coinciden con el PCAP. Pero la ficha omite excepciones del PCAP: contratos de duración inferior a dos meses exentos de preaviso, no obligatoriedad para el contratista si la Administración se demora más de seis meses en el pago (art. 198.6 LCSP), y la prórroga técnica de hasta nueve meses del art. 29.4 LCSP sin preaviso.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Coinciden la factura trimestral por 1/8 del importe adjudicado, la factura electrónica vía FACe por encima de 5.000 €, la ausencia de abonos a cuenta, el plazo de 30 días, los intereses de la Ley 3/2004, el plazo de 30 días para presentar la factura y el pago electrónico. Pero la ficha omite la condición del PCAP (cláusula 25, DA 32ª LCSP) de que cada factura identifique al órgano de contabilidad pública, al órgano de contratación y al destinatario según el Anexo I, apartado 2.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 38
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Oferta económica, 35 puntos, con descuento sobre el PBL sin IVA; el cálculo de cero a 35 según el mayor descuento coincide con el PCAP y con el anuncio (subtipo Precio, ponderación 35).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        }
+      ]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "Plazo de resolución de incidencias, 20 puntos (12 + 6 + 2). Los tramos y puntos de los subcriterios 2.1.1, 2.1.2 y 2.1.3 coinciden con el PCAP. Los plazos máximos del PPT son 3, 24 y 72 horas. La suma y la regla de 0 puntos coinciden con el PCAP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        }
+      ]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "correcto",
+      "motivo": "Plazo de disponibilidad de libros electrónicos, 15 puntos, con tramos de 8, 12, 16, 20 y 24 horas y puntos 15, 10, 5, 3 y 1, además de 0 puntos a 24 horas. Coincide con el PCAP y con el anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.criterios[3]": {
+      "veredicto": "correcto",
+      "motivo": "Contenidos adicionales, 30 puntos, con cuatro contenidos de 7,5 puntos cada uno y 0 puntos si no hay ninguno. Coincide con el PCAP y con el anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "El campo está a null y ningún documento declara un total. Los criterios suman 100 (35 económico + 65 cualitativo, PCAP Anexo I, apartado 14), pero el total no consta de forma explícita.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        }
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula Y = M x X/K, con M = 35, X el descuento ofertado sobre el PBL sin IVA y K el mayor descuento de las ofertas admitidas, se ha comprobado en la imagen de la página 41 del PCAP y coincide con el texto del anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Procede: SI. Los parámetros de baja adicional por criterio (0,40/0,30/0,20; 0,10/0,05/0,04; 0,03/0,02; 0,50 a 0,10 para disponibilidad; 0,10 por cada contenido), los umbrales de 25, 20 y 10 unidades porcentuales, los 5 días hábiles y la remisión al art. 149.2 LCSP coinciden con el PCAP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas del PCAP citadas (10, 13, 40 a 44) respaldan los criterios, la fórmula y la anormalidad.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica plazo hasta el 11/12/2026 a las 23:59. El Atom da EndDate 2026-12-11 y EndTime 23:59:00, en coherencia con la hora peninsular, sin zona declarada.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndTime"
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Presentación electrónica a través de PLACSP, y si el envío es en dos fases, registro en Calle Montalbán 1 (28014 Madrid), según la cláusula 18 y el apartado 13 del Anexo I del PCAP. Coincide con el anuncio.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Órgano de contratación: el anuncio y el Atom nombran al Área de Gobierno de Cultura, Turismo y Deporte (DIR3 del Atom LA0007396), mientras que el PCAP, Anexo I apartado 2, designa al Director General de Bibliotecas, Archivos y Museos (DIR3 LA0000826). El PCAP, Anexo I apartado 5, también indica como oficina contable un DIR3 distinto (LA0008533).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/LocatedContractingParty/Party/PartyIdentification (DIR3)"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 36
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        }
+      ]
+    },
+    {
+      "descripcion": "Formación: el PPT establece una bolsa de 12 horas al año para el personal bibliotecario, mientras que el anuncio impone una acción formativa mínima de 3 horas en los 3 primeros meses al personal que preste la asistencia técnica al personal bibliotecario.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Mantenimiento: el PCAP indica «Incluye mantenimiento: NO» en el presupuesto (Anexo I, apartado 5), pero el PPT y la cláusula 9 del PCAP imponen al contratista y al arrendador el mantenimiento de la plataforma durante la vigencia del contrato.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 38
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    {
+      "descripcion": "Procedimiento: el anuncio lo denomina «Abierto simplificado abreviado», y el PCAP y su portada, «abierto simplificado sumario».",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Denominación del área: el anuncio indica «Área de Gobierno de Cultura, Turismo y Deporte», mientras que el PCAP (Anexo I, apartado 1.3) indica «Área de Gobierno de Cultura y Deportes».",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 35
+        }
+      ]
+    },
+    {
+      "descripcion": "Inicio del plazo: el anuncio fija «Del 01/12/2026 durante 24 meses», mientras que el PCAP (Anexo I, apartado 8, y cláusula 9) computa los 24 meses desde la notificación de la adjudicación, con inicio «previsto» el 1 de diciembre de 2026.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [],
+  "global": "dudoso"
+}

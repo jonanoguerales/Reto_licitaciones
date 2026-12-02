@@ -1,0 +1,325 @@
+{
+  "expediente": "067-26",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Anuncio inicial de la plataforma, anterior a la enmienda (no figura en documentos.json), para saber si la fecha del JSON es la del anuncio inicial o la de la enmienda",
+        "necesario_para": [
+          "fecha_publicacion"
+        ]
+      },
+      {
+        "documento": "PDF del anuncio o de la enmienda generado por la plataforma (/pathPdf en ANUNCIO_JSON; no figura en documentos.json)",
+        "necesario_para": [
+          "fecha_publicacion",
+          "cierre.fecha_hora"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "067-26_Informe_necessitat_servidor.pdf (informe de necesidad)",
+        "necesario_para": []
+      },
+      {
+        "documento": "067-26_Resolucio_aprovacio_expedient_servidor_SALTO.pdf (resolución de aprobación)",
+        "necesario_para": []
+      },
+      {
+        "documento": "ANNEX B_PCAP_Declaracio Respon.docx (Annex B, modelo de declaración responsable)",
+        "necesario_para": []
+      },
+      {
+        "documento": "067-26_Annex_C_Model_oferta_economica_i_tecnica_SALTO.docx (Annex C, modelo de oferta)",
+        "necesario_para": []
+      },
+      {
+        "documento": "Directriu 1/2020, de 24 de julio, de la Direcció General de Contractació Pública (externa; el PCAP y el Annex A reproducen la fórmula completa)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "enlace": [
+      "verificador (dudoso): Ningún documento contiene la URL completa y citas_basicas.enlace es null. El JSON solo respalda sus dos identificadores: 79a43024-f3e6-4629-8257-c5cf7a019766 y 300948335. El anuncio solo da la URL del perfil general y los cuatro PDF no tienen hipervínculos. No se ha usado la red para comprobarla.",
+      "extractor: Ningún documento contiene la URL completa. El ANUNCIO_JSON solo tiene los identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId) y el ANUNCIO (p. 1), la URL general del perfil. El valor procede de data/listado.json."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): Coincide con /dataPublicacioReal (2026-11-24T08:50:07.019Z), pero ningún PDF indica la fecha de publicación. Además, el registro está marcado como 'Esmena' por ampliación de plazo. Con lo recibido no se puede saber si esa fecha es la del anuncio inicial o la de la enmienda.",
+      "extractor: Fuentes discrepantes, sin resolver. 24/11/2026: ANUNCIO_JSON /dataPublicacioReal (2026-11-24T08:50:07.019Z) y API catalana (2026-11-24T09:50). 16/11/2026: DOC_CN del feed 1044 (Perfil del contratante), según data/listado.json, que registra versiones del 16/11, 18/11 y 24/11. El mismo JSON contiene /publicacio/tipusEsmena/ca = «Esmena» y /publicacio/motiuEsmena/ca = «modificació per ampliació de data de presentació d'ofertes fins al 15/12/2026»: la publicación del 24/11 figura como enmienda de plazo, lo que apunta a que el 24/11 podría no ser la primera publicación. Ningún PDF da la fecha de publicación: el ANUNCIO solo dice «en la data de la signatura electrònica» (p. 3). Los metadatos de los cuatro PDF dan como fecha de creación el 16/11/2026 (09:03-09:06), lo que no prueba la fecha de publicación. No se dispone de la publicación del 16/11 ni se sabe qué cambió el 18/11. Se conserva 2026-11-24 por indicación del orquestador y porque lo exige el validador; hay que decidir a mano si una enmienda cuenta como publicación de ese día."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Todas las frases son literales y las páginas citadas las respaldan. Sin embargo, la ficha recoge el precio a tanto alzado de los PDF, mientras que el JSON indica preuUnitari=true. Además, los pliegos hablan del período facturado sin fijar la periodicidad de las facturas.",
+      "extractor: No consta la periodicidad de facturación: las facturas indican «el període facturat» (PCAP p. 11), pero no cada cuánto se emiten. El precio es «a tant alçat» (CUADRO p. 1, PCAP p. 4), mientras que ANUNCIO_JSON /publicacio/dadesPublicacioLot/0/preuUnitari indica true. El canal e-FACT solo aparece en el ANUNCIO (p. 3)."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): La transcripción es completa y literal, pero la letra c es ambigua. Exige que se den a la vez 'les dues circumstàncies següents' y enumera cuatro apartados (i-iv). Los apartados i y iii parecen las condiciones, y ii y iv las reglas de cálculo, pero el pliego no lo dice. Tampoco indica expresamente que la nueva media de ii sustituya a la de i.",
+      "extractor: Redacción ambigua: el caso c) habla de «les dues circumstàncies següents», pero enumera cuatro apartados (i-iv) (CUADRO p. 5). El caso b) anuncia un criterio y enumera dos apartados (i-ii) (CUADRO pp. 4-5). «10 unitats percentuals» se aplica a importes. Se copia sin corregir."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El JSON indica 2026-12-15T10:00:00.000Z, que son las 11:00:00 en hora peninsular. El día y la hora de la ficha coinciden, pero faltan los segundos que da la fuente. El motivo de la enmienda solo confirma el día 15/12/2026. Ningún PDF da la fecha ni la hora: indican diez días hábiles, el PCAP remite al anuncio y el anuncio a la plataforma. Ningún PDF recoge la ampliación. No se ha calculado la fecha a partir del plazo.",
+      "extractor: Solo lo respalda ANUNCIO_JSON: 2026-12-15T10:00:00.000Z (UTC), convertido una vez a las 11:00 peninsulares; la API y el feed 1044 dan 2026-12-15 11:00 sin zona. /publicacio/motiuEsmena/ca confirma la ampliación hasta el 15/12/2026, pero no la hora. Los PDF solo indican diez días hábiles desde el día siguiente a la publicación (ANUNCIO p. 3, PCAP p. 5, CUADRO p. 2) y no reflejan la ampliación. El ANUNCIO remite a la plataforma para la fecha y la hora; el PCAP (p. 5) dice que constarán en el anuncio. No consta el plazo anterior a la enmienda."
+    ],
+    "organo_contratacion": [
+      "extractor: ANUNCIO (p. 1) identifica a Reactivació Badalona, SA como entidad adjudicadora y el PCAP (p. 3) como «entitat contractant». Los documentos mencionan «l’òrgan de contractació» sin decir qué órgano o cargo de la sociedad ejerce esa función. No consta delegación."
+    ],
+    "titulo": [
+      "extractor: El listado usa como título la descripción completa (ANUNCIO_JSON /publicacio/dadesBasiquesPublicacio/descripcio/ca). Se usa la denominación del encabezado del ANUNCIO (p. 1), sin el prefijo «Expedient 067-26 ·», que coincide con /publicacio/dadesBasiquesPublicacio/denominacio/ca."
+    ],
+    "baremo.criterios[1]": [
+      "extractor: La fórmula es ambigua tal como está escrita: «(mínim entre les vCPU ofertes i 8 − 6)» no aclara si se resta 6 al mínimo o solo a 8. Es igual en PCAP p. 7 y CUADRO p. 3. Se copia sin corregir."
+    ],
+    "baremo.criterios[2]": [
+      "extractor: La fórmula es ambigua tal como está escrita: «(mínim entre els GB de RAM oferts i 16 − 8)» no aclara si se resta 8 al mínimo o solo a 16. Es igual en PCAP p. 7 y CUADRO p. 4. Se copia sin corregir."
+    ],
+    "baremo.criterios[3]": [
+      "extractor: La fórmula es ambigua tal como está escrita: «(mínim entre els GB NVMe oferts i 500 − 300)» no aclara si se resta 300 al mínimo o solo a 500. Es igual en PCAP p. 7 y CUADRO p. 4. Se copia sin corregir."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El Annex A y el PCAP fijan un precio a tanto alzado, pero el JSON indica preuUnitari=true.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/preuUnitari"
+        }
+      ]
+    },
+    {
+      "descripcion": "Los PDF prevén una modificación de hasta el 20 %, pero el JSON indica dos veces que no hay modificaciones previstas, aunque su valor estimado de 12.600 € coincide con el de los PDF, que incluye los 2.100 € de la modificación.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/preveuenModificacionsAlsPlecs"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/modificacioPrevista"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/valorEstimatContracte"
+        }
+      ]
+    },
+    {
+      "descripcion": "El JSON es una enmienda que amplía el plazo hasta el 15/12/2026. Los PDF mantienen los diez días hábiles desde el día siguiente a la publicación y no mencionan la ampliación.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/tipusEsmena/ca"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/motiuEsmena/ca"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "El PCAP dice que la fecha y la hora límite constarán en el anuncio. El anuncio en PDF no las incluye y remite a la plataforma.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "El PCAP dice que el anuncio incluirá el enlace directo al expediente. El anuncio en PDF solo incluye la URL del perfil general y no tiene hipervínculos.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "En la letra c de las ofertas anormales, el Annex A exige que se den a la vez dos circunstancias, pero enumera cuatro apartados (i-iv) y no distingue expresamente las condiciones de las reglas de cálculo.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "El anuncio en PDF deja pendiente de determinar la financiación con fondos de la UE, pero el JSON indica que no la hay.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/contracteRelacionatFinanciatFonsUnioEuropea"
+        }
+      ]
+    },
+    {
+      "descripcion": "Para justificar que no haya lotes, el Annex A alega la unidad técnica y funcional y las dificultades de gestión. El JSON alega otro motivo: el riesgo de restringir la competencia (art. 99.3 a).",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/justificacioNoExistenciaLots/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción sobre las modificaciones: se exige aplicar los precios contractuales sin crear precios unitarios nuevos, pero el Annex A deja pendientes de determinar los precios de las ampliaciones.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      ]
+    },
+    {
+      "descripcion": "Los PDF solo admiten ofertas en catalán o castellano, pero el JSON también marca como admitidos el inglés (en) y el occitano (oc).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/seleccioLlenguesRedactarOfertes"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible diferencia en el lugar de ejecución: los PDF indican la nube, con alojamiento físico en la UE, y el JSON indica Badalona.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/llocExecucio/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "Los datos de contacto no coinciden. El anuncio en PDF indica 08915 Badalona y un correo de reactivaciobadalona.cat. El JSON indica el código postal 99999, 'Altres/Diversos, No Consta' como localidad y un correo de bcin.cat.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/organ/codiPostal"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/organ/localitat"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/organ/email"
+        }
+      ]
+    },
+    {
+      "descripcion": "Los PDF citan la Ley 9/2017 como ley de contratos aplicable, pero el JSON indica 'Llei 2017/2019' como ley asociada.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/dadesExpedient/lleiAssociada"
+        }
+      ]
+    }
+  ]
+}

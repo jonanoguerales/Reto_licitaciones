@@ -1,0 +1,264 @@
+{
+  "expediente": "2026-065",
+  "organo_contratacion": "Gerencia Calviá 2000",
+  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48450000",
+    "48000000",
+    "48900000"
+  ],
+  "que_piden": {
+    "valor": "Contrato mixto de suministro en modalidad SaaS (suscripción) de la aplicación de gestión de recursos humanos y nóminas A3INNUVA (hasta 800 trabajadores), con los módulos de formación y WebServices, para 8 usuarios concurrentes. Incluye la implantación, la migración de los datos desde A3EQUIPO y un servicio de mantenimiento, soporte técnico y formación durante 3 años. El licitador debe ser Partner Gold de Wolters Kluwer. Se valora el precio (80 %) y una demostración práctica del equipo de soporte (20 %).",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 3
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 60450.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 73144.5,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "3 años desde la formalización del contrato (PCAP, apartado D: «Será de 3 años desde la formalización del contrato»). El PPT fija como plazo máximo para la migración y puesta en funcionamiento 30 días naturales desde el inicio del contrato, y añade que el contrato tendrá una duración de 3 años.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Admisión de prórroga del contrato: NO (casilla marcada). No consta duración ni número máximo de prórrogas.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "forma_pago": {
+      "valor": "Factura mensual, presentada en el registro de CALVIÀ 2000 en la dirección facturas@calvia2000.es, en el plazo de 30 días desde la ENTREGA EFECTIVA; la factura se dirigirá a CALVIÀ 2000, SA, CIF A07251895. CALVIÀ 2000 aprobará o rechazará los documentos de conformidad en 30 días siguientes a la ENTREGA EFECTIVA y abonará el precio en el plazo máximo de 30 días siguientes a la fecha de APROBACIÓN de los documentos de conformidad.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Valoración económica",
+        "puntos": 80,
+        "como_se_calcula": "(OfM / OfP) x PUN. PUN: Puntos que se reparten por el criterio PRECIO. OfM: Importe de la Oferta MENOR valida. OfP: Importe de la Oferta del Licitante.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      },
+      {
+        "criterio": "Conocimiento funcional de la aplicación",
+        "puntos": 4,
+        "como_se_calcula": "Demostración práctica grabada sobre A3INNUVA. Excelente 100 % (4,0 puntos): localiza y ejecuta con total agilidad, precisión y autonomía todas las funcionalidades requeridas. Buena 75 % (3,0): cumplimiento sólido, operando correctamente, con vacilaciones leves puntuales de navegación. Suficiente 50 % (2,0): ejecuta operaciones rutinarias y mínimos, con falta de agilidad en procesos avanzados. Insuficiente 25 % (1,0): bloqueos operativos, procesos incompletos o errores graves, o describe verbalmente en lugar de demostrar un manejo real. No realizada o inadecuada 0 % (0,0). Se valora también la utilización de herramientas de inteligencia artificial para la gestión de consultas.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 12
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 13
+          }
+        ]
+      },
+      {
+        "criterio": "Diagnóstico y resolución de incidencias",
+        "puntos": 5,
+        "como_se_calcula": "Se valora la metodología para: identificar el origen de la incidencia; efectuar las comprobaciones necesarias; determinar las consecuencias del error; ejecutar o proponer la solución técnicamente adecuada; y comprobar posteriormente que la incidencia ha quedado correctamente resuelta. No se valoran los procedimientos organizativos de registro, asignación o escalado (apartado 2.4).",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      },
+      {
+        "criterio": "Conocimiento de la normativa laboral, fiscal y de Seguridad Social aplicada a la gestión de nóminas",
+        "puntos": 3,
+        "como_se_calcula": "Capacidad para identificar las implicaciones de las situaciones planteadas, explicar su tratamiento en la aplicación y determinar cuándo resulta necesaria la intervención de un especialista. Excelente 100 % (3,00 puntos): identifica con total precisión las implicaciones laborales, fiscales (IRPF) y de Seguridad Social. Buena 75 % (2,25). Suficiente 50 % (1,50). Insuficiente 25 % (0,75). No realizada o inadecuada 0 %.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      },
+      {
+        "criterio": "Organización del soporte, priorización y escalado de incidencias",
+        "puntos": 5,
+        "como_se_calcula": "Se valora la metodología propuesta y demostrada para gestionar una incidencia desde su recepción hasta su cierre, incluyendo: registro y trazabilidad; clasificación; determinación de prioridad; asignación al nivel de soporte; identificación de incidencias críticas que puedan comprometer el cálculo, cierre o pago de las nóminas; coordinación con niveles técnicos o especialistas; y seguimiento hasta la resolución y cierre.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 13
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 14
+          }
+        ]
+      },
+      {
+        "criterio": "Comunicación y atención al usuario",
+        "puntos": 3,
+        "como_se_calcula": "Claridad de las explicaciones, capacidad para identificar las necesidades del usuario y adecuación de las instrucciones facilitadas para la resolución de los problemas. Excelente 100 % (3,00 puntos). Buena 75 % (2,25). Suficiente 50 % (1,50). Insuficiente 25 % (0,75). No realizada o inadecuada 0 % (0,00 puntos).",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 14
+        }
+      }
+    ],
+    "formula_precio": {
+      "valor": "1. Valoración económica (Hasta 80 puntos)\n(OfM / OfP) x PUN\nPUN: Puntos que se reparten por el criterio PRECIO\nOfM: Importe de la Oferta MENOR valida\nOfP: Importe de la Oferta del Licitante.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "anormalidad": {
+      "valor": "Parámetros objetivos para identificar ofertas anormalmente bajas (art. 149 LCSP): «Los indicados reglamentariamente».",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 12
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 14
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 15
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Licitación electrónica, a través de PLACSP («Presentación de la oferta: Electrónica a través de PLACSP»).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  }
+}

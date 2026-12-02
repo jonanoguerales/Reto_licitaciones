@@ -1,0 +1,354 @@
+{
+  "expediente": "8004330008-2026-0011604",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Anuncio de licitación en PDF. El PCAP (p. 13) remite al anuncio para la fecha y hora de cierre. Solo se ha recibido ANUNCIO_JSON, que incluye un pathPdf.",
+        "necesario_para": [
+          "enlace",
+          "fecha_publicacion",
+          "cierre.fecha_hora"
+        ]
+      },
+      {
+        "documento": "Decret aprov_8004330008_2026_0011604.pdf. Figura en documentos.json, pero no se ha recibido.",
+        "necesario_para": [
+          "organo_contratacion"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "memòria_8004330008_2026_0011604.pdf. Figura en documentos.json, pero no se ha recibido. El PCAP remite a ella para el sistema de precios (p. 3), las necesidades (p. 11) y las obligaciones esenciales (p. 47).",
+        "necesario_para": []
+      },
+      {
+        "documento": "Guia de licitació electrònica de la Diputació, citada y enlazada en el PCAP (p. 13)",
+        "necesario_para": []
+      },
+      {
+        "documento": "Annex VIII del PCAP (subcontratación y cesión), citado en las p. 5, 22 y 26. No figura en el índice de anexos; en el apartado U y en el V están sin marcar las casillas que remiten a él.",
+        "necesario_para": []
+      },
+      {
+        "documento": "Annex XIV del PCAP (penalidades), citado en las p. 26, 27 y 29. No figura en el índice de anexos ni en el PDF recibido.",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El PCAP (p. 1) identifica a la Diputació de Tarragona como poder adjudicador y administración contratante, pero del órgano de contratación solo da la dirección. El recurso de reposición contra los pliegos se presenta ante la Presidencia (p. 6 y 30). Esto puede apuntar a un órgano concreto, pero no lo confirma ni aclara si hay delegación. /organ/nom coincide con la ficha, pero no lo resuelve. El decreto de aprobación no se ha recibido.",
+      "extractor: El PCAP identifica a la Diputació de Tarragona como «administració contractant» (p. 1) y habla de «l’òrgan de contractació» sin decir qué órgano concreto es. La reposición se presenta «davant la presidenta de la Diputació» (p. 30; también p. 6), pero ningún documento la señala como órgano de contratación ni menciona una delegación. El ANUNCIO_JSON da «Diputació de Tarragona». El decreto de aprobación, que podría aclararlo, no está en la carpeta."
+    ],
+    "enlace": [
+      "verificador (dudoso): citas_basicas.enlace es null y ningún documento recibido contiene la URL completa. El JSON solo respalda sus dos identificadores (/idExpedient y publicacioExpedientId). El texto y los hipervínculos del PCAP llevan al perfil general o a la plataforma de la Diputació, no a esta publicación.",
+      "extractor: Sin cita: la URL completa solo está en listado.json. El ANUNCIO_JSON solo contiene los identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId)."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): /dataPublicacioReal es 2026-11-24T12:38:06.710Z y coincide con la ficha, pero ningún PDF respalda la fecha de publicación. El 24/11/2026 del sello del PCAP es la fecha de emisión de la copia, y el 11/11/2026 es la de firma.",
+      "extractor: Solo la respalda el ANUNCIO_JSON (2026-11-24T12:38:06.710Z, 13:38 hora peninsular). No hay anuncio en PDF."
+    ],
+    "que_piden": [
+      "verificador (dudoso): Las páginas citadas respaldan el resumen: licencia, límites, nube privada, EEE, disponibilidad, mantenimiento, entrega operativa, acceso a los datos y volcado final. Sin embargo, la ficha incluye el mantenimiento y el apartado N del PCAP (p. 4) marca «Manteniment: NO». Según la cláusula 4.8 (p. 28), el mantenimiento conforme al PPT se presta cuando así lo establece ese apartado. En cambio, el objeto (p. 1), el presupuesto (p. 32) y el PPT (p. 3, 6 y 7) sí lo incluyen. El apartado N puede referirse solo al mantenimiento de bienes, pero el pliego no lo aclara.",
+      "extractor: Los documentos no son coherentes. 1) El PCAP marca «N. MANTENIMENT: NO» (p. 4), pero incluye el mantenimiento en el objeto (p. 1) y en el presupuesto (p. 32), igual que el PPT (p. 6-7). 2) El objeto es SaaS, pero el PPT habla de una licencia «on-premise» instalada en una nube privada del adjudicatario (p. 5-6). 3) El PPT descarta la modalidad Basic «per no estar limitada en 10 usuaris» (p. 5), aunque antes dice que admite hasta 10 (p. 4). La cláusula 1 del PCAP (p. 10) da prevalencia al PCAP frente a otros documentos, pero no resuelve sus contradicciones internas: se mantiene el mantenimiento, que respaldan el objeto y el presupuesto."
+    ],
+    "baremo.criterios[0]": [
+      "verificador (dudoso): El nombre, los 20 puntos, las reglas y la fórmula coinciden con la p. 41, cuya imagen se ha leído entera. Sin embargo, el pliego solo define VP e IL: no define P_v, O_v, O_m ni P. Aunque el contexto sugiere su significado, al cálculo le falta información.",
+      "extractor: La fórmula no define P_v, O_v, O_m ni P (p. 41)."
+    ],
+    "baremo.criterios[2]": [
+      "verificador (dudoso): El nombre, los 15 puntos y el texto coinciden con las p. 41 y 42. Sin embargo, solo puntúan las mejoras que superen los mínimos del PPT, y este se contradice sobre las paradas programadas: deben hacerse fuera del horario de 8.30 h a 17.30 h (p. 6), pero se permiten de 15.00 h a 6.00 h (p. 7). La opción A del apartado II da 2 puntos por hacerlas desde las 17.00 h. Mejora el segundo mínimo, pero incumple el primero de 17.00 h a 17.30 h de lunes a viernes. No queda claro cómo debe valorarse."
+    ],
+    "baremo.criterios[4]": [
+      "verificador (dudoso): El nombre, los 15 puntos (10 + 5) y el texto coinciden con la p. 43, también en la imagen. Sin embargo, el apartado I asigna 10 puntos a la mejora de la explotación de datos y analítica sin describir qué se valora ni cómo se obtienen. El Annex IX solo ofrece Sí/No y el PPT no define la mejora.",
+      "extractor: El apartado I, «Millora de l’explotació de dades i analítica integrada» (10 puntos), no explica qué se valora (p. 43). El modelo de oferta solo permite marcar Sí o No (p. 40)."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El valor es null. El pliego asigna hasta 20 y 80 puntos a los dos bloques, pero no declara el total. Que sumen 100 no lo confirma.",
+      "extractor: Ningún documento declara el total; solo figuran los máximos de cada criterio (20 y 80, p. 41)."
+    ],
+    "baremo.formula_precio": [
+      "verificador (dudoso): La imagen de la p. 41 confirma la fórmula, los subíndices, VP = 1 e IL = 57.600,00 €. El pliego no define P_v, O_v, O_m ni P, así que falta información aunque la copia sea exacta.",
+      "extractor: El pliego solo define VP e IL (p. 41). No define P_v, O_v, O_m ni P. Se copia sin completar."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): El texto coincide con las p. 43, 44 y 17. Sin embargo, si hay un solo licitador, se exige que los criterios distintos del precio superen «el 80% de la puntuació total», sin definir ese total. Si es la suma de los máximos (100), el umbral no puede superarse, porque esos criterios suman como máximo 80. Si es la puntuación obtenida o el máximo de esos criterios, el resultado cambia. El pliego no declara el total ni aclara la base del porcentaje.",
+      "extractor: Texto ambiguo. Con un solo licitador, no aclara si «la puntuació total» es el máximo del baremo, el máximo de los demás criterios o la puntuación obtenida, ni si «un 25% més baixa» es una baja exacta o mínima (p. 43-44). Tampoco indica si se compara con el presupuesto con o sin IVA."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El JSON indica 2026-12-02T13:00:00.000Z. En diciembre, la hora peninsular es UTC+1, por lo que las 14:00 de la ficha son correctas, aunque omite los segundos (:00) del registro. Ningún PDF recibido respalda la fecha ni la hora: el PCAP (p. 13) remite al anuncio de licitación.",
+      "extractor: Solo la respalda el ANUNCIO_JSON: 2026-12-02T13:00:00.000Z (UTC), es decir, las 14:00 en hora peninsular. Coincide con listado.json, que sale de los mismos datos. El PCAP remite al anuncio (p. 13), que no está en PDF."
+    ],
+    "cierre.lugar_presentacion": [
+      "verificador (dudoso): El texto es literal de la p. 13, y la p. 1 muestra el mismo dominio. Sin embargo, el anuncio da como dirección para presentar ofertas una URL de econtractacio.diputaciodetarragona.cat, aunque en otro campo indica www.pdc.diputaciodetarragona.cat. En la p. 1 del PCAP, el texto «pdc.diputaciodetarragona.cat» también enlaza a econtractacio. Pueden ser accesos a la misma plataforma, pero los documentos no lo aclaran.",
+      "extractor: Las direcciones no coinciden: el PCAP indica pdc.diputaciodetarragona.cat (p. 1 y 13). El ANUNCIO_JSON da www.pdc.diputaciodetarragona.cat en /publicacio/dadesBasiquesPublicacio/descripcioAltres/ca y otra dirección, en econtractacio.diputaciodetarragona.cat (idExpediente=35527), en /publicacio/dadesPublicacio/adrecaElectronicaPresentacioOfertes/ca. Se conserva la del PCAP; no se ha comprobado si ambas llevan al mismo portal."
+    ],
+    "titulo": [
+      "extractor: Las fuentes no coinciden: listado.json usa como título la descripción del objeto. Se toma la denominación del ANUNCIO_JSON, que coincide con la portada del PCAP (p. 1). La portada del PPT dice «per a la Diputació» (p. 1). No hay anuncio en PDF."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "extractor: El cuadro marca «NO» (PCAP p. 4) y no prevé importe de prórrogas (p. 3), pero la cláusula general 2.1.6 dice que «El contracte podrà ser prorrogat per l'òrgan de contractació» con el preaviso del apartado L (p. 12), que no fija ninguno. Se conserva el dato específico del cuadro. No hay una regla de prevalencia entre el cuadro y el clausulado. El ANUNCIO_JSON también indica que no se prevén."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: No consta el plazo de pago en días. El cuadro prevé pagos anuales al inicio de la suscripción, tras la activación y las comprobaciones (p. 5); la cláusula 3.1 exige entrega y recepción de conformidad (p. 21), y la 5.1 sitúa la recepción de los contratos de tracto sucesivo al final (p. 28). Además, el cuadro solo habla de «les subscripcions dels productes en modalitat Cloud»: no dice de forma expresa si incluye el mantenimiento."
+    ],
+    "baremo.criterios[1]": [
+      "extractor: Se puntúa el compromiso de disponibilidad mensual de la plataforma, pero los niveles se asignan según un documento del proveedor de nube sobre la disponibilidad de la infraestructura (p. 41). El mínimo del PPT se refiere a la aplicación y se calcula en horario laboral (PPT p. 6). No queda claro si ambas medidas son equivalentes."
+    ],
+    "baremo.criterios[3]": [
+      "extractor: El anexo XII suma los puntos de los apartados II.a, II.b y II.c (p. 42-43), pero el modelo de oferta los presenta como «Opció A», «Opció B» y «Opció C» (p. 40), igual que las opciones no acumulables de 2.2. No indica si se puede marcar más de una ni a qué apartado corresponde cada una. «Connexió de connexió remota» es una errata del pliego (p. 40 y 42)."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El apartado N del PCAP marca «Manteniment: NO» y la cláusula 4.8 vincula a ese apartado el mantenimiento conforme al PPT. En cambio, el objeto, el presupuesto (24.000,00 € para mantenimiento avanzado) y el PPT sí lo incluyen.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        }
+      ]
+    },
+    {
+      "descripcion": "El PPT exige que el mantenimiento programado se haga fuera del horario de lunes a viernes de 8.30 h a 17.30 h, pero también permite las paradas de 15.00 h a 6.00 h. La opción A del criterio 2.2.II del PCAP puntúa hacerlas desde las 17.00 h, dentro del horario que excluye el PPT (p. 6).",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia en el nivel del ENS: el apartado B del PCAP indica nivel MIG, mientras que el Annex XIII y el anuncio exigen un certificado de nivel ALT.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 46
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/condicionsExecucio/0/descripcio/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia sobre las prórrogas: la cláusula general 2.1.6 permite prorrogar con el preaviso previsto en el apartado L, pero este marca NO y no fija ningún preaviso. El anuncio tampoco prevé prórrogas.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia sobre el pago: el apartado X prevé pagos anuales al inicio de la suscripción, tras la activación y las comprobaciones. La cláusula 3.1 exige entrega y recepción de conformidad antes de pagar, y la 5.1 sitúa al final la recepción de los contratos de tracto sucesivo, aunque admite recepciones parciales de las partes que puedan usarse por separado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia en el criterio 2.3: el Annex XII suma los puntos de los apartados II.a, II.b y II.c, pero el modelo de oferta los presenta como opciones A, B y C. Usa el mismo formato para las opciones no acumulables del criterio 2.2 y no aclara si en el 2.3 puede marcarse más de una.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 42
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible incoherencia en la regla de anormalidad para un solo licitador: si la «puntuació total» es la suma de los máximos (100), los criterios distintos del precio, que suman como máximo 80, nunca pueden superar el 80 %.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        }
+      ]
+    },
+    {
+      "descripcion": "Las direcciones de presentación usan dominios distintos. El texto del PCAP indica pdc.diputaciodetarragona.cat, pero en la p. 1 ese texto enlaza a econtractacio.diputaciodetarragona.cat. El anuncio también usa econtractacio en la dirección de presentación y www.pdc.diputaciodetarragona.cat en otro campo. Podría ser la misma plataforma, pero no se ha comprobado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/adrecaElectronicaPresentacioOfertes/ca"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesBasiquesPublicacio/descripcioAltres/ca"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia de plazos: el PCAP permite enviar primero la huella electrónica y la oferta en un máximo de 24 horas. El anuncio fija la apertura a las 13:05 UTC, cinco minutos después del cierre.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/ultimaObertura/dataObertura"
+        }
+      ]
+    },
+    {
+      "descripcion": "Las modificaciones previstas usan bases distintas: la cláusula 8.1 pide un porcentaje del precio de adjudicación, pero el Annex XVI lo limita al 4 % del presupuesto base de licitación. Además, el Annex XVI no aclara si incluye el IVA; el apartado F prevé 2.304,00 €, el 4 % de 57.600,00 € sin IVA.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 30
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 48
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible discrepancia sobre las penalidades por incumplir las condiciones especiales de ejecución: la cláusula 4.2 remite al Annex XIV y la 4.7.2 al Annex XIII. El Annex XIV no está en el PCAP recibido.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 26
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 46
+        }
+      ]
+    },
+    {
+      "descripcion": "El PPT llama «GLPI Network Basic» a la modalidad de hasta 10 usuarios, pero al descartarla la llama «GLPI Network Public Basic». Además, dice que se descarta «per no estar limitada» a 10 usuarios, cuando el motivo parece ser precisamente ese límite.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "El apartado de duración del PPT es el 3 en el índice, pero el 2 en el texto, donde se repite el número del apartado anterior.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible error en la referencia legal: el anuncio indica «Llei 2017/2019» como ley asociada, mientras que el PCAP cita la Llei 9/2017.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesExpedient/lleiAssociada"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        }
+      ]
+    }
+  ]
+}

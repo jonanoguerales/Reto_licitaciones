@@ -1,0 +1,32 @@
+{
+  "55027/2026": [
+    "Rectificación: el anuncio del 24/11 cambia el cierre del 20/11 al 26/11/2026 (ANUNCIO p. 5). Hay un DOC_CN anterior, del 09/11. El plazo ya ha terminado"
+  ],
+  "26/ANT/54046": [
+    "Rectificación: el anuncio del 24/11 cambia el cierre del 27/11 al 10/12/2026 (ANUNCIO p. 5). Hay un DOC_CN anterior, del 13/11"
+  ],
+  "0098-26": [
+    "Procedimiento restringido, basado en un sistema dinámico de adquisición (ANUNCIO p. 1). La fuente no tiene anuncio de licitación: ANUNCIO.pdf es el Documento de Pliegos. La ficha está verificada con los documentos disponibles, pero faltan los del sistema dinámico"
+  ],
+  "2026000129/SERV/HAC": [
+    "La fórmula del precio es literal (PCAP p. 8), pero parece invertida: con sus definiciones, menos baja daría más puntos",
+    "El PCAP p. 4 da dos importes con IVA: 30.942 € en el texto y 30.492 € en la tabla. La ficha usa el segundo, igual que el anuncio",
+    "Solo el lote 2 es mantenimiento de software de control horario; el lote 1 es de firma electrónica biométrica"
+  ],
+  "LIC_000014/2026": [
+    "Solo el lote 4 es software: una licencia de AutoCAD LT, 1.500 € sin IVA. El resto son equipos y accesorios"
+  ],
+  "2026CONTRA000112": [
+    "El objeto y el PPT piden AEC Collection, pero otras partes del PCAP y el anuncio hablan de AutoCAD"
+  ],
+  "26/ANT/59252": [
+    "Falta el anuncio en PDF: el cierre, la fecha y el enlace solo constan en el registro oficial"
+  ],
+  "PcPG/2026/829652": [
+    "Incluye IA: generación asistida de informes «mediante inteligencia artificial» (PCAP p. 2)",
+    "El registro oficial da 29.040 € como importe sin IVA, pero los pliegos dicen que es con IVA. La ficha usa 24.000 € sin IVA (PCAP p. 2)",
+    "El PCAP en castellano lleva la marca «TRADUCIDO»; no se ha comparado con la versión en gallego",
+    "El PCAP da la hora de cierre (14:00), pero el día solo consta en el registro oficial",
+    "Los documentos usan la referencia interna AMT-2027-0009"
+  ]
+}

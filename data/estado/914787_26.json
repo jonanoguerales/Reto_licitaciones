@@ -1,0 +1,276 @@
+{
+  "expediente": "914787/26",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Anuncio de licitación en PDF (el JSON incluye pathPdf, pero solo se ha recibido el registro JSON)",
+        "necesario_para": [
+          "enlace",
+          "fecha_publicacion",
+          "cierre.fecha_hora"
+        ]
+      },
+      {
+        "documento": "914787-26 resolució.pdf (documentsAprovacio; figura en documentos.json, sin archivo descargado)",
+        "necesario_para": [
+          "organo_contratacion"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "914787-26 informe.pdf (memoriaJustificativaContracte; figura en documentos.json, sin archivo descargado; la cláusula 1.2 del PCAP remite a la memoria justificativa y al informe de necesidades)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "expediente": [
+      "verificador (dudoso): El PCAP (portada y anexo) y el anuncio JSON indican 914787/26, como la ficha, pero la portada del PPT indica «Exp.914778/2026» (comprobado en la imagen). Los documentos se contradicen y la ficha recoge uno de los dos valores."
+    ],
+    "organo_contratacion": [
+      "verificador (dudoso): Coincide con /organ/nom, la única cita de la ficha. Los PDF identifican a la AMB como entidad contratante, pero hablan de «l'òrgan de contractació» sin decir qué órgano concreto es ni si actúa por delegación. La resolución de aprobación, que podría aclararlo, no se ha recibido.",
+      "extractor: Solo lo respalda el registro (/organ/nom), que identifica a la entidad. El PCAP habla de «l’òrgan de contractació» sin decir qué órgano concreto de la AMB es ni si actúa por delegación; la resolución de aprobación (914787-26 resolució.pdf) no está descargada."
+    ],
+    "enlace": [
+      "verificador (dudoso): La ficha no aporta cita (null) y la URL completa no aparece en ningún documento recibido. Sus dos identificadores sí coinciden con expedientId y publicacioExpedientId del JSON, pero eso solo la respalda en parte. Los PDF no tienen hipervínculos detectables y las URL del PCAP llevan al perfil general de la AMB, no a esta licitación.",
+      "extractor: Ningún documento contiene la URL completa. El registro solo contiene sus identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId). La URL procede de listado.json."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): Coincide con dataPublicacioReal (2026-11-24T11:04:05.358Z), pero ningún PDF recibido respalda la fecha de publicación.",
+      "extractor: Solo la respalda el registro: /dataPublicacioReal = 2026-11-24T11:04:05.358Z (12:04 peninsular). No hay anuncio en PDF."
+    ],
+    "baremo.criterios[0]": [
+      "verificador (dudoso): El nombre, los 100 puntos, la fórmula y las condiciones coinciden con el PCAP, y es el único criterio. Aun así, el cálculo es ambiguo: hay una barra vertical sin explicar en el denominador y no se fija la cifra de Pr ni se aclara si incluye IVA. Además, el criterio remite al «2n punt d'aquest document», pero la cláusula 2 del PCAP trata de la normativa y no especifica las suscripciones.",
+      "extractor: El criterio remite a las suscripciones «especificats al 2n punt d’aquest document», pero la cláusula 2 del PCAP es «Normativa del contracte» (p. 1) y el objeto está en el apartado 3 del PPT (p. 2). Es una remisión errónea que no se ha corregido. También le afectan las dudas de la fórmula."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El valor es null. El PCAP asigna hasta 100 puntos al único criterio, pero no declara un total del baremo por separado. Usar 100 para comprobar la suma no confirma el total.",
+      "extractor: Ningún documento declara un total. El PCAP (pp. 7 y 8) solo asigna «Fins a 100 punts» al único criterio."
+    ],
+    "baremo.formula_precio": [
+      "verificador (dudoso): He leído la fórmula entera en la imagen y la ficha la copia fielmente, con las definiciones y la barra: Pot = ((Pr − Of) / (Pr|− Oe)) * 100. La barra vertical del denominador está sin cerrar y sin explicar. Podría ser un cursor capturado en la imagen, pero el PCAP no permite confirmarlo. Tampoco fija la cifra de Pr («preu de referència de l'expedient»): el criterio se valora sin IVA, pero el «pressupost base de licitació» lo incluye.",
+      "extractor: La fórmula es una imagen (PCAP p. 8). Se lee entera, pero el denominador tiene una barra vertical entre «Pr» y «−» que parece un cursor capturado; se copia tal cual porque el pliego no la aclara. Además, no define el «preu/import de referència de l’expedient» ni dice si equivale al presupuesto base. Si la oferta más económica coincide con Pr, el denominador es 0 y las condiciones dan a la vez 100 y 0 puntos."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El JSON indica 2026-12-09T13:00:00.000Z. Convertido una sola vez de UTC a hora peninsular (UTC+1 en diciembre), da 2026-12-09T14:00, como la ficha. Ningún PDF recibido respalda la fecha ni la hora: el PCAP remite al anuncio.",
+      "extractor: Solo la respalda el registro: 2026-12-09T13:00:00.000Z, convertida una vez a las 14:00 peninsulares (horario de invierno). Coincide con listado.json (14:00, sin zona), pero no es una comprobación independiente. El PCAP (pp. 8 y 9) remite al anuncio y no hay anuncio en PDF."
+    ],
+    "titulo": [
+      "extractor: No hay anuncio en PDF. Se usa el título del registro (/publicacio/dadesBasiquesPublicacio/denominacio/ca, con «contracte» en minúscula), cuyo texto coincide con la cláusula 1.1 (PCAP p. 1). El listado usa la mayúscula inicial de /publicacio/dadesBasiquesPublicacio/descripcio/ca. Otras versiones: portada del PCAP (p. 1), «CONTRACTE DE SUBMINISTRAMENT PER LA SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB»; PPT (p. 1), «SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB»."
+    ],
+    "que_piden": [
+      "extractor: El PPT (p. 1) indica «Exp.914778/2026», pero el PCAP (pp. 1 y 24) y el registro indican 914787/26. El objeto, las cantidades y la duración del PPT coinciden con el PCAP (pp. 1, 6 y 7) y el registro lo publica como «914787-26 plec tècnic.pdf»; puede ser una errata, pero ningún documento lo aclara. Además, el PPT (p. 2) dice que «a l’actualitat» el mantenimiento asociado es válido hasta octubre de 2024, fecha ya pasada, y la tabla de precios del PCAP (p. 6) dice «BIMcollab ZOOM», sin «Pro»."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "extractor: Las cláusulas 5.1 y 5.4 (PCAP pp. 5 y 6) fijan 32.793,00 euros como presupuesto total, pero la 11.2 (p. 8) llama «preu unitari màxim de licitació» al importe de la 5.1. El registro indica preuUnitari = false. Además, la tabla del valor estimado (p. 6, imagen) dice «Cost: 32.79300 €», sin la coma decimal."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: El calendario es ambiguo: hay una factura por cada una de las tres anualidades (23.1) y hay que presentarla en un máximo de dos días naturales desde la entrega (23.2), pero antes se necesita la autorización del responsable (23.1). No se indica cuándo se factura cada anualidad. El plazo de pago solo remite al art. 216 de la LCSP, sin días, y cita una «disposició transitòria sisena». La 23.5 (p. 18) atribuye el certificado a la 23.2, pero figura en la 23.3 (p. 17)."
+    ],
+    "cierre.lugar_presentacion": [
+      "extractor: El PCAP (pp. 8 y 9) identifica la herramienta de la plataforma, pero también remite al lugar indicado en el anuncio, que no está en PDF. El registro indica oferta «Telemàtica» y deja vacío /publicacio/dadesPublicacio/adrecaElectronicaPresentacioOfertes."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El número de expediente es 914787/26 en el PCAP y el anuncio, pero 914778/2026 en la portada del PPT.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 24
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/codiExpedient"
+        }
+      ]
+    },
+    {
+      "descripcion": "En la tabla del valor estimado, el coste figura como «32.79300 €», mientras que el total y las cláusulas indican 32.793,00 €. Parece una errata de formato.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    {
+      "descripcion": "El criterio remite a las suscripciones del «2n punt d'aquest document», pero la cláusula 2 del PCAP es «Normativa del contracte». Los productos aparecen en la tabla de la cláusula 5.4 del PCAP y en el apartado 3 del PPT.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible incoherencia en el límite de las ofertas: el criterio se valora sin IVA, pero la oferta no puede superar el «pressupost base de licitació», que en 5.4 incluye IVA (39.679,53 €). También se excluyen las ofertas superiores al «import de referència de l'expedient», cuya cifra no se define.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 11.2 llama «preu unitari màxim» al importe de 5.1, pero 5.1 fija el presupuesto máximo total. El anuncio indica preuUnitari = false.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/preuUnitari"
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible incoherencia temporal: el PPT, firmado el 22/10/2026, dice que «a l'actualitat» la AMB dispone de las suscripciones, con un mantenimiento válido solo hasta octubre de 2024. Puede ser un texto desactualizado. El fin del mantenimiento no demuestra por sí solo que las suscripciones hayan vencido.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 23.5 sitúa el certificado en el apartado 23.2, pero el documento tributario 01C se regula en 23.3; 23.2 trata de la factura.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción sobre la garantía definitiva: el PCAP menciona su constitución (2.6), la confiscación de la garantía constituida (25.5) y que la garantía definitiva responde de las penalizaciones (26.3), pero el anuncio indica garantiaDefinitiva = false.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacioLot/0/garantiaDefinitiva"
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 17.2 hace responder al contratista de los vicios ocultos detectados en el plazo de garantía, pero la cláusula 31 no establece ningún plazo de garantía.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción en la cláusula 14: primero dice que, de manera ordinaria, el contrato se formaliza al aceptar la adjudicación; después obliga a formalizarlo en un documento administrativo.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        }
+      ]
+    },
+    {
+      "descripcion": "Dos remisiones internas parecen erróneas. La cláusula 26.2 atribuye a la 22 las obligaciones ambientales, sociales y laborales, pero la 22 trata de gastos y esas obligaciones están en 17.5. La 29.3 remite a la 23 (pago) al tratar la corrección de defectos, que se regula en la 25.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    },
+    {
+      "descripcion": "El anuncio identifica la ley asociada como «Llei 2017/2019», mientras que el PCAP aplica la Ley 9/2017 (LCSP).",
+      "citas": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesExpedient/lleiAssociada"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}

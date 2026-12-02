@@ -1,0 +1,144 @@
+{
+  "expediente": "310/26",
+  "errores_deterministas": [
+    {
+      "campo": "cierre.fecha_hora",
+      "error": "falta o no tiene el formato AAAA-MM-DDTHH:MM"
+    }
+  ],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El CUADRO identifica el expediente como 310/26.",
+      "cita": {"doc": "CUADRO", "pagina": 1}
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha indica la Junta de Gobierno. El CUADRO señala como órgano de contratación al «Concejal de Economía, Contratación, Compras y Fondos Europeos por Delegación de la Junta de Gobierno Local de fecha 20 de junio de 2023». La Junta solo aparece como órgano delegante, y la denominación de la ficha no figura como órgano de contratación en los pliegos. No se marca incorrecto porque el CUADRO confirma que la competencia se ejerce por delegación de la Junta. Debe decidirse qué denominación usar.",
+      "cita": {"doc": "CUADRO", "pagina": 3}
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con la denominación del CUADRO, salvo mayúsculas y punto final.",
+      "cita": {"doc": "CUADRO", "pagina": 1}
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "El formato pasa el validador, pero el enlace no aparece en los PDF. El CUADRO (p. 5) solo da la URL del perfil del contratante, que es distinta y no es el detalle de la licitación. No puede comprobarse sin red.",
+      "cita": null
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "2026-11-24 pasa el validador, pero la fecha de publicación no aparece en los cuatro PDF.",
+      "cita": null
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El CUADRO indica «48218000-9 Paquetes de software de gestión de licencias». La ficha recoge el código sin el dígito de control.",
+      "cita": {"doc": "CUADRO", "pagina": 2}
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "El contenido está respaldado por el PPT y no se ha visto nada añadido, pero la página citada (p. 1) no contiene todo el valor. La p. 1 recoge las licencias, la renovación, la actualización, los derechos de uso, el modelo on-premise sin cloud ni SaaS y la bolsa accesoria de 50 horas. El soporte está en las pp. 3-4, el mantenimiento de las integraciones en lo necesario para conservar la compatibilidad en la p. 4, y la exclusión del mantenimiento ordinario y continuado en la p. 6. La duda es por la cita incompleta, no por el contenido.",
+      "cita": {"doc": "PPT", "pagina": 1}
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "La p. 4 indica un presupuesto de licitación de 23.170 € más IVA. El desglose suma 23.170,00 € (5.600 + 5.720 + 5.850 + 6.000). Coincide con el PPT, p. 5.",
+      "cita": {"doc": "CUADRO", "pagina": 4}
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "La p. 4 indica 28.035,70 €. Equivale a 23.170 € más un 21 % de IVA (4.865,70 €) y coincide con el PPT, p. 5.",
+      "cita": {"doc": "CUADRO", "pagina": 4}
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "El texto coincide literalmente con la p. 5 y los 36 meses coinciden en el CUADRO y el PPT, pero el inicio es contradictorio. El CUADRO (pp. 5 y 13) cuenta desde la aceptación de la adjudicación. El PPT (p. 1) fija el periodo del 1 de enero de 2027 al 31 de diciembre de 2029. El PCAP (p. 20, cláusula 25) sitúa el comienzo de los trabajos el día siguiente a la firma del Acta de inicio o, si no la hay, a la formalización. La ficha solo recoge la versión del CUADRO. La cláusula de prevalencia del PCAP (p. 2) excluye las cuestiones técnicas y no se aplica aquí para dar por resuelta la contradicción.",
+      "cita": {"doc": "PPT", "pagina": 1}
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "«Ampliación de plazo: no procede» es literal. El CUADRO no usa la palabra «prórroga», pero el PCAP (p. 4) solo permite prorrogar si el CUADRO lo prevé, y no lo prevé. Aparte, el PCAP (p. 4) admite la prórroga excepcional del art. 29.4 LCSP, de un máximo de nueve meses, hasta que empiece un nuevo contrato.",
+      "cita": {"doc": "CUADRO", "pagina": 5}
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "El texto recogido coincide literalmente con la p. 14, pero el PCAP (p. 21, cláusula 29) da otro régimen de presentación. El CUADRO obliga a usar FACe o la Sede Electrónica, sin umbral. El PCAP solo obliga a usar FACe por encima de 5.000 € y, si no se supera, permite el Registro General. El PCAP remite al CUADRO para la periodicidad «y otras consideraciones», pero no aclara expresamente qué canal prevalece. La ficha omite la conformidad del responsable del Servicio y el anexo con el acuerdo o resolución (CUADRO, p. 14). También omite el parte de trabajo o documento equivalente para justificar las horas (PPT, p. 6) y el abono en treinta días (PCAP, p. 22).",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "baremo.criterios[0].criterio": {
+      "veredicto": "correcto",
+      "motivo": "«PRECIO» figura entre los criterios cuantificables por fórmulas.",
+      "cita": {"doc": "CUADRO", "pagina": 8}
+    },
+    "baremo.criterios[0].puntos": {
+      "veredicto": "correcto",
+      "motivo": "El CUADRO indica «hasta 75 puntos».",
+      "cita": {"doc": "CUADRO", "pagina": 8}
+    },
+    "baremo.criterios[0].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula y las definiciones de P, PL y Pov están en la p. 8. La definición de Pob continúa al inicio de la p. 9. En la extracción de texto, los subíndices ov y ob salen en la línea siguiente. Su orden y las definiciones confirman (PL-Pov) / (PL-Pob).",
+      "cita": {"doc": "CUADRO", "pagina": 8}
+    },
+    "baremo.criterios[1].criterio": {
+      "veredicto": "correcto",
+      "motivo": "«EXPERIENCIA DE AÑOS EN DOCUWARE» coincide literalmente en la p. 9. El problema de la cita general (p. 8) se recoge en baremo.cita.",
+      "cita": {"doc": "CUADRO", "pagina": 9}
+    },
+    "baremo.criterios[1].puntos": {
+      "veredicto": "correcto",
+      "motivo": "El CUADRO indica «hasta 25 puntos». Los máximos de los tres bloques suman 25: 10 por los años de partner, 10 por los entornos y 5 por los técnicos (pp. 9-10).",
+      "cita": {"doc": "CUADRO", "pagina": 9}
+    },
+    "baremo.criterios[1].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Los textos, tramos y puntos coinciden con la p. 9 (años de partner y entornos) y la p. 10 (técnicos). El pliego no asigna puntos a 5 entornos: pasa de «3 o 4» a «6 o 7». La ficha reproduce ese hueco sin corregirlo. Este veredicto solo confirma la transcripción; la puntuación de 5 entornos debe consultarse con el órgano.",
+      "cita": {"doc": "CUADRO", "pagina": 9}
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null y no se ha encontrado un total declarado en los PDF. Los criterios suman 100 (75 + 25), pero es un cálculo, no un total declarado.",
+      "cita": null
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con la fórmula del CUADRO, parte de los pliegos. La fórmula y las definiciones de P, PL y Pov están en la p. 8; la de Pob, en la p. 9. El PCAP (p. 10) remite a los criterios del CUADRO y no da otra fórmula.",
+      "cita": {"doc": "CUADRO", "pagina": 8}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 18 del CUADRO. El PCAP (p. 13, cláusula 18) remite al CUADRO para las circunstancias y al art. 149 LCSP para el procedimiento, sin contradicción.",
+      "cita": {"doc": "CUADRO", "pagina": 11}
+    },
+    "baremo.cita": {
+      "veredicto": "dudoso",
+      "motivo": "La p. 8 solo contiene el criterio PRECIO, y la definición de Pob pasa a la p. 9. El criterio de experiencia no está en la p. 8, sino en las pp. 9-10. La ficha no tiene una cita propia para ese criterio, así que la página citada no respalda todo el baremo. Los valores se han comprobado en las pp. 8-10.",
+      "cita": {"doc": "CUADRO", "pagina": 9}
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null y el validador da error. El CUADRO fija 10 días hábiles desde la publicación, hasta las 23:59, pero no la fecha de cierre. La fecha de publicación tampoco aparece en los PDF. No se calcula: debe confirmarse en el anuncio de PLACSP.",
+      "cita": {"doc": "CUADRO", "pagina": 6}
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 15 del CUADRO. El PCAP (p. 8) también remite a la Plataforma de Contratación del Sector Público.",
+      "cita": {"doc": "CUADRO", "pagina": 7}
+    }
+  },
+  "contradicciones_pcap_ppt": [
+    "Inicio del contrato (afecta a la duración): el CUADRO (pp. 5 y 13) cuenta 36 meses desde la aceptación de la adjudicación; el PPT (p. 1) fija del 1 de enero de 2027 al 31 de diciembre de 2029; el PCAP (p. 20) sitúa el comienzo de los trabajos el día siguiente al Acta de inicio o, si no la hay, a la formalización.",
+    "Presentación de facturas (afecta a la forma de pago): el CUADRO (p. 14) obliga a usar FACe o la Sede Electrónica, sin umbral; el PCAP (p. 21) solo obliga a usar FACe por encima de 5.000 € y, si no se supera, permite el Registro General.",
+    "Posible contradicción sobre acreditaciones: el CUADRO (p. 3) no exige acreditar la solvencia económica ni la técnica (art. 159.6 b LCSP); el PPT (p. 4) exige al adjudicatario acreditar ISO/IEC 27001 e ISO 9001 (o equivalentes) y ser partner oficial de DocuWare (nivel Gold o equivalente), con experiencia demostrable. El CUADRO (p. 8) pide además incluir en la oferta la documentación técnica de los bienes, con especial referencia al punto 13 del PPT, que regula requisitos del adjudicatario. Debe aclararse si son requisitos de solvencia o de ejecución, y cuándo se acreditan.",
+    "Discrepancia entre el CUADRO y los ANEXOS: el CUADRO (p. 9) puntúa entornos on premise «de complejidad equivalente»; el Anexo II (ANEXOS, p. 2) solo pide el número de entornos on premise, sin esa condición.",
+    "Plazo para aportar la documentación previa a la adjudicación: 5 días hábiles desde el envío del requerimiento (CUADRO, p. 12) frente a 10 días hábiles desde el día siguiente a su recepción (PCAP, p. 14).",
+    "Garantía definitiva: no procede según el CUADRO (p. 12); el PCAP (p. 17) incluye una del 5 % en la documentación que puede solicitarse según las circunstancias del licitador. Puede ser texto genérico del pliego tipo.",
+    "Regulación armonizada: el CUADRO dice que el contrato no está sujeto (p. 2) y que no se publica en el DOUE (p. 6); el PCAP (p. 19) dice «Al tratarse de un contrato sujeto a regulación armonizada» y exige publicar la formalización en el DOUE. Puede ser texto genérico del pliego tipo.",
+    "Anexos no incluidos en ANEXOS.pdf: el PCAP menciona modelos anexos de compromiso de UTE (p. 9), declaración sobre discapacidad (p. 15) y declaración de solvencia (p. 16), además de los medios de garantía (p. 17). ANEXOS.pdf solo contiene el Anexo I (p. 1) y el Anexo II (p. 2).",
+    "Discrepancia interna del PPT: la p. 1 destina la bolsa «exclusivamente» a actualización, adaptación o migración técnica; la p. 5 (cláusula 16) añade «mejora», y la p. 6 incluye soporte técnico puntual de integraciones.",
+    "Hueco interno del CUADRO, no contradicción entre documentos: la p. 9 no asigna puntos a 5 entornos on premise."
+  ],
+  "global": "dudoso"
+}

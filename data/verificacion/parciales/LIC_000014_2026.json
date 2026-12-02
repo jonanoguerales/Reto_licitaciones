@@ -1,0 +1,64 @@
+{
+  "expediente": "LIC_000014/2026",
+  "errores_deterministas": [],
+  "campos": {
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Comprobado lote a lote contra PCAP, PPT y ANUNCIO. Lote 1: 8 ordenadores portátiles de gama alta (PPT p.2 y p.6; PCAP p.4 tabla de unidades, confirmada en imagen). Lote 2: 2 ordenadores de sobremesa de gama media en formato torre o SFF (PPT p.6 y p.8; PCAP p.4). Lote 3: 1 monitor de clase 24 pulgadas (PPT p.8; PCAP p.4). Lote 4: 1 licencia de AutoCAD LT por 3 años (PPT p.8, «sería per 3 anys», con unidad 1 en PPT p.9 y PCAP p.4); la entrega exclusivamente digital consta en PCAP p.7 («exclusivament per mitjans digitals», sin soporte físico). Lote 5: 1 puntero inalámbrico para presentaciones (PPT p.9; PCAP p.4). Lote 6: 5 mochilas para portátiles (PPT p.10; PCAP p.4). Lote 7: 1 punto de acceso Wi-Fi interior compatible con la red H3C existente (PPT p.10: «subministrament d'un (1) punt d'accés Wi-Fi interior», compatible con H3C; unidad 1 y precio en PCAP p.5). Plazo: entrega máxima de 14 días naturales desde la formalización o aceptación, literal en ANUNCIO p.1 («Termini màxim: 14 dies naturals des de la formalització o acceptació del contracte») y en PCAP p.5 (apartado 4), que no está en las citas de la ficha pero sí respalda el dato. Las citas de la ficha cubren todos los lotes y el plazo. El texto no añade nada que no conste: sólo resume el objeto, el número de lotes (7, PCAP p.2 y ANUNCIO p.1) y la entrega digital del lote 4. Omisión menor, no añadido: el PCAP p.2 describe el objeto del lote 4 como suministro, actualización, mantenimiento y soporte de la licencia, y el resumen sólo menciona la licencia por 3 años. No hay contradicción entre documentos sobre los lotes, unidades, plazo ni entrega. Las citas sostienen el valor en conjunto.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        },
+        {
+          "doc": "PPT",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    }
+  },
+  "contradicciones": [],
+  "documentos_que_faltan": [
+    {
+      "documento": "LIC_000014_2026.xml",
+      "necesario_para": []
+    },
+    {
+      "documento": "ANNEXOS EDITABLES.docx",
+      "necesario_para": []
+    }
+  ],
+  "global": "ok"
+}

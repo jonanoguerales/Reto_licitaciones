@@ -1,0 +1,571 @@
+{
+ "643:20906315": {
+  "relevancia": "no"
+ },
+ "643:21009413": {
+  "relevancia": "no"
+ },
+ "643:20876875": {
+  "relevancia": "no",
+  "motivo": "Equipamiento informático para un aula CIS; no consta software."
+ },
+ "643:21009229": {
+  "relevancia": "no"
+ },
+ "643:21009713": {
+  "relevancia": "no"
+ },
+ "1044:20997799": {
+  "relevancia": "dudosa",
+  "motivo": "Soporte de segundo nivel de las aplicaciones informáticas del área sanitaria de Santiago y Barbanza: soporte de aplicaciones, no consta desarrollo ni evolutivo."
+ },
+ "1044:21014908": {
+  "relevancia": "no"
+ },
+ "643:21009518": {
+  "relevancia": "no"
+ },
+ "643:21009578": {
+  "relevancia": "no"
+ },
+ "643:20980192": {
+  "relevancia": "clara",
+  "motivo": "Mantenimiento, evolución y operación del sistema de mensajería corporativa MENSADEF del Ministerio de Defensa: evolución expresa de un sistema de software."
+ },
+ "643:21009856": {
+  "relevancia": "no"
+ },
+ "643:20934980": {
+  "relevancia": "no"
+ },
+ "643:21009366": {
+  "relevancia": "dudosa",
+  "motivo": "Soporte para evaluación de proveedores con CPV de apoyo y consultoría informática (72600000): el texto no aclara si incluye una herramienta o servicio informático."
+ },
+ "1044:20147329": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro de cobertura quirúrgica y puesta a disposición de un modelo de gestión logística «automat…»: el texto está cortado y no permite saber si ese modelo incluye un software relevante."
+ },
+ "643:21009833": {
+  "relevancia": "no"
+ },
+ "643:21009800": {
+  "relevancia": "no"
+ },
+ "643:21009575": {
+  "relevancia": "no"
+ },
+ "643:21009397": {
+  "relevancia": "no"
+ },
+ "643:20982936": {
+  "relevancia": "no"
+ },
+ "643:21009782": {
+  "relevancia": "no"
+ },
+ "643:21009345": {
+  "relevancia": "no"
+ },
+ "1044:20943827": {
+  "relevancia": "no"
+ },
+ "643:21009633": {
+  "relevancia": "no"
+ },
+ "643:21009660": {
+  "relevancia": "no"
+ },
+ "1044:20615591": {
+  "relevancia": "no"
+ },
+ "1044:20997782": {
+  "relevancia": "no"
+ },
+ "1044:20340946": {
+  "relevancia": "no"
+ },
+ "1044:20881466": {
+  "relevancia": "no"
+ },
+ "643:19918057": {
+  "relevancia": "clara",
+  "motivo": "Sistema dinámico de adquisición de servicios TI de Correos Express: consultoría, gobierno, desarrollo y mantenimiento de tecnologías de la información, con categorías de mantenimiento de software."
+ },
+ "643:21009512": {
+  "relevancia": "no"
+ },
+ "643:21009327": {
+  "relevancia": "no"
+ },
+ "643:20788346": {
+  "relevancia": "no"
+ },
+ "1044:20997670": {
+  "relevancia": "no"
+ },
+ "1044:20901039": {
+  "relevancia": "no"
+ },
+ "643:21009839": {
+  "relevancia": "no"
+ },
+ "643:21009810": {
+  "relevancia": "no"
+ },
+ "643:21009323": {
+  "relevancia": "no"
+ },
+ "643:21009688": {
+  "relevancia": "no"
+ },
+ "1044:20997778": {
+  "relevancia": "no"
+ },
+ "643:21009576": {
+  "relevancia": "no"
+ },
+ "1044:20972127": {
+  "relevancia": "no"
+ },
+ "643:21009590": {
+  "relevancia": "no"
+ },
+ "643:21009477": {
+  "relevancia": "no"
+ },
+ "1044:20751521": {
+  "relevancia": "no"
+ },
+ "643:21009631": {
+  "relevancia": "no"
+ },
+ "1044:20997808": {
+  "relevancia": "no"
+ },
+ "643:20824258": {
+  "relevancia": "no"
+ },
+ "643:21009425": {
+  "relevancia": "no"
+ },
+ "643:21009513": {
+  "relevancia": "no"
+ },
+ "643:20715944": {
+  "relevancia": "no"
+ },
+ "1044:20963533": {
+  "relevancia": "no"
+ },
+ "643:21009894": {
+  "relevancia": "no"
+ },
+ "643:21009263": {
+  "relevancia": "no"
+ },
+ "1044:20963125": {
+  "relevancia": "no"
+ },
+ "643:21009386": {
+  "relevancia": "no"
+ },
+ "1044:20997714": {
+  "relevancia": "no"
+ },
+ "1044:20997663": {
+  "relevancia": "no"
+ },
+ "643:21009794": {
+  "relevancia": "no"
+ },
+ "1044:20777545": {
+  "relevancia": "no"
+ },
+ "643:20967727": {
+  "relevancia": "no"
+ },
+ "643:21008585": {
+  "relevancia": "no"
+ },
+ "643:21009479": {
+  "relevancia": "no"
+ },
+ "1044:20486604": {
+  "relevancia": "no"
+ },
+ "643:21009671": {
+  "relevancia": "no"
+ },
+ "1044:20881531": {
+  "relevancia": "no",
+  "motivo": "Suministro de gases y mantenimiento de instalaciones; la telemetría es accesoria."
+ },
+ "643:21009658": {
+  "relevancia": "no"
+ },
+ "1044:20997798": {
+  "relevancia": "clara",
+  "motivo": "Evolución, mantenimiento y soporte técnico del sistema de gestión de toponimia: evolución expresa de un sistema informático (CPV 72000000)."
+ },
+ "1044:20997734": {
+  "relevancia": "no"
+ },
+ "643:20983165": {
+  "relevancia": "no"
+ },
+ "643:20957151": {
+  "relevancia": "no"
+ },
+ "1044:20751291": {
+  "relevancia": "no"
+ },
+ "1044:20004404": {
+  "relevancia": "no"
+ },
+ "643:21009795": {
+  "relevancia": "no"
+ },
+ "643:21009597": {
+  "relevancia": "no"
+ },
+ "1044:20777541": {
+  "relevancia": "no"
+ },
+ "1044:20733948": {
+  "relevancia": "dudosa",
+  "motivo": "Suministros y servicios para el funcionamiento y mantenimiento de un sistema integral de contabilidad, procesos electorales y patrimonio (CPV de software): no consta implantación, desarrollo ni mantenimiento evolutivo."
+ },
+ "643:21009615": {
+  "relevancia": "no"
+ },
+ "643:21009705": {
+  "relevancia": "no"
+ },
+ "1044:20777544": {
+  "relevancia": "clara",
+  "motivo": "Implantación, configuración y mantenimiento de una plataforma de administración electrónica para el Parlamento Vasco."
+ },
+ "1044:20997619": {
+  "relevancia": "no"
+ },
+ "643:21008556": {
+  "relevancia": "no"
+ },
+ "643:21009567": {
+  "relevancia": "no"
+ },
+ "1044:20858418": {
+  "relevancia": "no"
+ },
+ "643:21009451": {
+  "relevancia": "no"
+ },
+ "1044:20733861": {
+  "relevancia": "no"
+ },
+ "1044:20709154": {
+  "relevancia": "no"
+ },
+ "1044:20900926": {
+  "relevancia": "no"
+ },
+ "643:21009399": {
+  "relevancia": "no"
+ },
+ "1044:20997780": {
+  "relevancia": "no"
+ },
+ "1044:20810345": {
+  "relevancia": "no"
+ },
+ "1044:20621252": {
+  "relevancia": "no"
+ },
+ "643:21009467": {
+  "relevancia": "no"
+ },
+ "1044:20997645": {
+  "relevancia": "no"
+ },
+ "643:21009690": {
+  "relevancia": "no"
+ },
+ "643:21009667": {
+  "relevancia": "no"
+ },
+ "1044:20666713": {
+  "relevancia": "no"
+ },
+ "643:21009729": {
+  "relevancia": "no"
+ },
+ "643:20935042": {
+  "relevancia": "no"
+ },
+ "643:21009766": {
+  "relevancia": "no"
+ },
+ "1044:20673793": {
+  "relevancia": "no"
+ },
+ "643:21009486": {
+  "relevancia": "no"
+ },
+ "643:21009438": {
+  "relevancia": "no"
+ },
+ "643:21009587": {
+  "relevancia": "no"
+ },
+ "643:21009627": {
+  "relevancia": "no"
+ },
+ "643:21009582": {
+  "relevancia": "no"
+ },
+ "643:21009325": {
+  "relevancia": "no"
+ },
+ "643:21009394": {
+  "relevancia": "no"
+ },
+ "643:20807069": {
+  "relevancia": "no"
+ },
+ "643:21009377": {
+  "relevancia": "no"
+ },
+ "643:20816272": {
+  "relevancia": "no"
+ },
+ "1044:20943914": {
+  "relevancia": "no"
+ },
+ "643:3921382": {
+  "relevancia": "no"
+ },
+ "1044:20558441": {
+  "relevancia": "no"
+ },
+ "1044:20783665": {
+  "relevancia": "no"
+ },
+ "643:21009357": {
+  "relevancia": "dudosa",
+  "motivo": "Prueba de concepto de una plataforma de virtualización de tarjetas sin contacto (CPV 72611000): plataforma digital, pero no consta si hay desarrollo, integración o solo prueba y soporte."
+ },
+ "1044:20997658": {
+  "relevancia": "no"
+ },
+ "643:21008345": {
+  "relevancia": "no"
+ },
+ "1044:20997793": {
+  "relevancia": "no"
+ },
+ "643:21009712": {
+  "relevancia": "no"
+ },
+ "643:21009895": {
+  "relevancia": "no"
+ },
+ "1044:20004504": {
+  "relevancia": "no"
+ },
+ "1044:20558163": {
+  "relevancia": "no"
+ },
+ "643:21009546": {
+  "relevancia": "no"
+ },
+ "643:21009699": {
+  "relevancia": "no"
+ },
+ "643:21009648": {
+  "relevancia": "no"
+ },
+ "1044:20997635": {
+  "relevancia": "no"
+ },
+ "1044:20997579": {
+  "relevancia": "no"
+ },
+ "643:20836728": {
+  "relevancia": "no"
+ },
+ "643:21008927": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento de la firma electrónica biométrica VIDsigner y de la aplicación de control de presencia Evalos 8: mantenimiento de aplicaciones, no consta que sea evolutivo."
+ },
+ "1044:20997699": {
+  "relevancia": "no"
+ },
+ "643:21009435": {
+  "relevancia": "no"
+ },
+ "643:21009488": {
+  "relevancia": "no"
+ },
+ "1044:20783748": {
+  "relevancia": "no"
+ },
+ "643:21009364": {
+  "relevancia": "no"
+ },
+ "643:21009717": {
+  "relevancia": "no"
+ },
+ "1044:20772601": {
+  "relevancia": "no"
+ },
+ "643:21009359": {
+  "relevancia": "no"
+ },
+ "643:20957945": {
+  "relevancia": "no"
+ },
+ "643:20958013": {
+  "relevancia": "no"
+ },
+ "643:20787996": {
+  "relevancia": "dudosa",
+  "motivo": "Publicación de ofertas y búsqueda de candidatos en la base de datos de un portal de empleo (CPV 72400000): uso de un servicio digital, no consta desarrollo."
+ },
+ "643:21009778": {
+  "relevancia": "no"
+ },
+ "643:21009773": {
+  "relevancia": "no"
+ },
+ "643:21009439": {
+  "relevancia": "no"
+ },
+ "643:20958087": {
+  "relevancia": "no"
+ },
+ "643:20957600": {
+  "relevancia": "no"
+ },
+ "1044:20840769": {
+  "relevancia": "no"
+ },
+ "643:21009739": {
+  "relevancia": "no"
+ },
+ "643:21009817": {
+  "relevancia": "no"
+ },
+ "643:20816216": {
+  "relevancia": "no"
+ },
+ "643:21009622": {
+  "relevancia": "no"
+ },
+ "643:21009753": {
+  "relevancia": "no"
+ },
+ "1044:20997719": {
+  "relevancia": "no"
+ },
+ "1044:20997662": {
+  "relevancia": "no"
+ },
+ "643:14395215": {
+  "relevancia": "clara",
+  "motivo": "Desarrollo y mantenimiento de los sistemas operacionales del aeropuerto Adolfo Suárez Madrid-Barajas, con CPV de mantenimiento de software."
+ },
+ "643:21009334": {
+  "relevancia": "no"
+ },
+ "643:21009532": {
+  "relevancia": "no"
+ },
+ "643:21009175": {
+  "relevancia": "no"
+ },
+ "643:21009550": {
+  "relevancia": "no"
+ },
+ "643:20416348": {
+  "relevancia": "no"
+ },
+ "643:21008452": {
+  "relevancia": "no"
+ },
+ "643:21009657": {
+  "relevancia": "no"
+ },
+ "643:21009275": {
+  "relevancia": "no"
+ },
+ "643:21009273": {
+  "relevancia": "no"
+ },
+ "643:21009317": {
+  "relevancia": "no"
+ },
+ "643:20980188": {
+  "relevancia": "no"
+ },
+ "643:20935553": {
+  "relevancia": "no"
+ },
+ "643:21009596": {
+  "relevancia": "no"
+ },
+ "643:21009541": {
+  "relevancia": "no"
+ },
+ "1044:20997736": {
+  "relevancia": "dudosa",
+  "motivo": "Oficina técnica de los proyectos web del ICUB, con análisis y definición de soluciones tecnológicas: planificación, coordinación y seguimiento, no consta desarrollo."
+ },
+ "1044:20866668": {
+  "relevancia": "no"
+ },
+ "643:21009726": {
+  "relevancia": "no"
+ },
+ "643:21009349": {
+  "relevancia": "no"
+ },
+ "643:21009499": {
+  "relevancia": "no"
+ },
+ "643:21009784": {
+  "relevancia": "no"
+ },
+ "643:21009679": {
+  "relevancia": "no"
+ },
+ "643:21009406": {
+  "relevancia": "no"
+ },
+ "643:21009205": {
+  "relevancia": "no"
+ },
+ "643:21009598": {
+  "relevancia": "no"
+ },
+ "643:21009333": {
+  "relevancia": "no"
+ },
+ "643:21009580": {
+  "relevancia": "dudosa",
+  "motivo": "Gestión de las herramientas de comunicación y difusión de La Noria, con CPV de diseño de sitios web (72413000) entre otros de publicidad: los textos no concretan si hay trabajo web."
+ },
+ "643:21009511": {
+  "relevancia": "no"
+ },
+ "643:20983325": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento y soporte de licencias SAP on-premise y suscripción RISE para Enaire: licencias y servicio en la nube, no consta implantación ni evolutivo."
+ },
+ "643:21009896": {
+  "relevancia": "no"
+ },
+ "1044:20987207": {
+  "relevancia": "no"
+ }
+}

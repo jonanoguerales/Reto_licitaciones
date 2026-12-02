@@ -1,0 +1,289 @@
+{
+  "expediente": "LIC_000014/2026",
+  "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+  "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "30200000",
+    "30213100",
+    "30213300",
+    "30230000",
+    "30237400",
+    "32420000",
+    "32522000",
+    "48000000",
+    "72268000"
+  ],
+  "que_piden": {
+    "valor": "Suministro de equipamiento informático en 7 lotes para SILME, S.A.: 8 ordenadores portátiles de gama alta (lote 1), 2 ordenadores de sobremesa de gama media en formato torre o SFF (lote 2), 1 monitor de clase 24 pulgadas (lote 3), 1 licencia de software AutoCAD LT por 3 años (lote 4), 1 puntero inalámbrico para presentaciones (lote 5), 5 mochilas para portátiles (lote 6) y 1 punto de acceso Wi-Fi interior compatible con la red H3C existente (lote 7). Entrega en un máximo de 14 días naturales desde la formalización o aceptación del contrato; el lote 4 se entrega por medios exclusivamente digitales.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 4
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 8
+      },
+      {
+        "doc": "PPT",
+        "pagina": 9
+      },
+      {
+        "doc": "PPT",
+        "pagina": 10
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 15185.56,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 18374.53,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "Termini màxim: CATORZE (14) dies naturals des de la data de la formalització/acceptació del contracte (PCAP, apartados 4 y 4.1). PPT, lote 4: «L’adquisició de la llicència de AutoCAD LT sería per 3 anys.»",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Es preveu la possibilitat de pròrroga: SÍ ☐ NOX",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Termini màxim de trenta (30) dies naturals des de l’entrega del subministrament de cada lot. El pagament s'efectuarà contra presentació de la factura corresponent, que es presentarà a través del Punt General d'Entrada de Factures Electròniques a la web https://face.gob.es/#/es. El codi DIR3 de SILME, S.A. és el següent: I00002380. S'haurà d'informar de la presentació de qualsevol factura per FACE mitjançant una comunicació al correu electrònic següent: servei@silme.es",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Preu",
+        "puntos": 100,
+        "como_se_calcula": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa). Tots els preus que s’inclouran en l'equació han de ser amb tots els conceptes inclosos, excepte l’IVA.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 5
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Per a valorar les proposicions presentades es tindrà en compte el preu sense IVA ofert pels licitadors mitjançant la següent fórmula:\nPuntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa)\nTots els preus que s’inclouran en l'equació han de ser amb tots els conceptes inclosos, excepte l’IVA.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "anormalidad": {
+      "valor": "A l'efecte de qualificar les ofertes que continguin possibles valors anormals o desproporcionats, s’estarà expressament, en funció del nombre d’ofertes presentades, als criteris establerts a l’article 85 del Reial Decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de Contractes de les Administracions Públiques. En cas que alguna de les ofertes incorri en algun valor anormal o desproporcionat en atenció als criteris esmentats, es seguirà el procediment previst a l’article 149 de la LCSP.\nPCAP, apartat 11.3: «... L’empresa licitadora disposarà d’un termini de CINC (5) dies hàbils a comptar des de la data de recepció de la sol·licitud, per presentar les justificacions per escrit.»",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 5
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 16
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 4
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 5
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 6
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 7
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 8
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 9
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "La documentació a presentar es realitzarà a través de la PLACSP en el termini establert a l’Anunci de licitació mitjançant UN (1) SOBRE. Presentació electrònica a través de la Plataforma de Contractació del Sector Públic (PLACSP).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      }
+    ],
+    "enlace": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/link/@href"
+      }
+    ],
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "expediente": "55027/2026",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "dudoso",
+      "motivo": "ANUNCIO p.1 y ANUNCIO_ATOM dan 55027/2026, pero CUADRO p.1 y PPT p.1 (cabecera «Expedient núm.») dan 10816/2025, que CUADRO p.2 describe como número de actuaciones preparatorias (GESTIONA). Los documentos se contradicen y la ficha recoge uno de ellos: dudoso.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "ANUNCIO p.1 y ANUNCIO_ATOM indican «Concejalía Delegada del Ayuntamiento de Eivissa». CUADRO p.1 designa como órgano de contratación a la persona titular de esa concejalía delegada mediante Decreto de Alcaldía de 20/06/2023 (delegación, decreto no recibido). ANUNCIO p.4 nombra «Ajuntament d'Eivissa» para recursos. Hay delegación y denominaciones distintas: dudoso.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título coincide literalmente con ANUNCIO p.1 y con ANUNCIO_ATOM (title); PPT p.1 recoge el mismo objeto.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "ANUNCIO p.1 incluye el enlace de detalle de la licitación (texto e hipervínculo, idEvl=GSVdLbvLasidkQsA7ROvsg%3D%3D), igual que la ficha y ANUNCIO_ATOM. No es el perfil general.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "ANUNCIO p.1: «Publicado en la Plataforma de Contratación del Sector Público el 24-11-2026». ANUNCIO_ATOM tiene la misma fecha. No es la de aprobación ni la de firma.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "Los cinco códigos (50324200, 72230000, 72261000, 72267000, 72320000) coinciden con ANUNCIO p.1, ANUNCIO_ATOM, CUADRO p.2 y PCAP p.3. Las descripciones de algunos códigos difieren entre documentos (ver contradicciones), pero el campo recoge solo los códigos.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Mantenimiento, actualización, soporte e integración de EuroCop Cube, Mobile y Mobile ANPR, radar Tradesegur, app móvil, integraciones DGT, padrón, AS400, 112 y GESTIONA, y migración de datos (PPT p.1-2); soporte de 4 horas en incidencias críticas (CUADRO p.3; PPT p.2); formación (PPT p.6); sin división en lotes (CUADRO p.2 y 4); valor estimado 39.669,42 € sin IVA, 4 años y procedimiento abierto simplificado abreviado (ANUNCIO p.1 y 3). No añade contenido ajeno al objeto.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "39.669,42 € IVA excluido en CUADRO p.4 (A.1) y «total base imponible» en CUADRO p.6; ANUNCIO p.1 «Importe (sin impuestos) 39.669,42 EUR».",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "48.000,00 € con IVA en CUADRO p.4 (Total) y p.6 (total máximo del contrato); ANUNCIO p.1 «Importe 48.000 EUR». Coherente con 39.669,42 € + IVA 21 % (8.330,58 €).",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "La duración de 4 años coincide (CUADRO p.6 apartado C; ANUNCIO p.3; PPT p.10). Pero el inicio se contradice: CUADRO p.6 dice «desde recepción de decreto de adjudicación» y PPT p.10 dice «4 AÑOS, contados desde la formalización del contrato». La ficha recoge la versión del CUADRO: dudoso.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "CUADRO p.6 apartado D («NO») y ANUNCIO p.3 («No se permite») excluyen la prórroga. Pero PPT p.10 (apartado 9) fija un «preaviso mínimo de 2 meses para prórrogas o no renovación», y CUADRO p.2 menciona proponer «la prórroga del contrato según los plazos previstos en los pliegos». El pliego no lo aclara: dudoso.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        }
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Coinciden con CUADRO p.13 y PCAP p.23: pago contra factura conformada, periodicidad semestral, FACe o Registro General, códigos L01070260 / L01070260 / LA0004487, plazo del art. 198 sin número de días, y documentación de Seguridad Social y AEAT. Falta, sin embargo, una condición: CUADRO p.13 exige el órgano con competencias en contabilidad pública (Intervención de fondos), y PCAP p.23-24 exige también la identificación del órgano de contratación y del destinatario en la factura, y regula la cesión del derecho de cobro (PCAP p.24). Condición omitida: dudoso.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 23
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 24
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Oferta económica, 60 puntos, fórmula P = 60 X (OB/O) con sus variables. Coincide con CUADRO p.22 (texto e imagen de la página comprobada) y con ANUNCIO p.4 (ponderación 60).",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "Ampliación del horario de soporte, 10 puntos: 0 (horario mínimo), 3 (20:00), 6 (21:00), 10 (22:00). Coincide con CUADRO p.22 (imagen comprobada). El horario mínimo de referencia es el de soporte telefónico 08:00-19:00 de PPT p.5 y p.8.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "correcto",
+      "motivo": "Formación adicional, 10 puntos: 0 / 2 / 4 / 6 / 8 / 10 para +0 / +5 / +10 / +15 / +20 / +25 horas, aplicable en los escenarios 1 y 2 (100 h y 50 h, PPT p.6 y p.8). Coincide con CUADRO p.22-23. Nota: el CUADRO dice «de forma anual» y el PPT no fija formación anual (ver contradicciones).",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 23
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    "baremo.criterios[3]": {
+      "veredicto": "correcto",
+      "motivo": "Reducción del tiempo máximo de respuesta, 10 puntos: 4 h = 0, 3 h = 3, 2 h = 6, 1 h = 9, 30 min = 10, y memoria justificativa. Coincide con CUADRO p.23. La mención a «sobre núm. 1» contradice ANUNCIO p.3 («Sobre único») y se recoge en contradicciones; el criterio y su cálculo son los del pliego.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 23
+        }
+      ]
+    },
+    "baremo.criterios[4]": {
+      "veredicto": "dudoso",
+      "motivo": "Escala 0 / 2 / 4 / 6 / 8 / 10 puntos para 0 / +25 / +50 / +75 / +100 / +125 horas por año coincide con CUADRO p.23. Pero el 0 se define como «horas mínimas incluidas en el PPT», y el PPT (pp.1-13) no fija ninguna cifra de horas de mantenimiento evolutivo (PPT p.8, apartado 4.10, solo define la tipología). Tramo base sin cifra en el pliego: dudoso.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 23
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha tiene valor null. Los documentos dan ponderaciones de 60 % (precio) y 40 % (fórmula) (CUADRO p.22; ANUNCIO p.4), que suman 100, pero ningún documento declara un total de puntos. No encontrado: dudoso.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "Texto y fórmula P = 60 X (OB/O), con definiciones de P, OB, O y 60, coinciden con CUADRO p.22. La imagen de la página (P = 60 X (OB/O)) confirma la fórmula. Remisión a la letra K del QCC.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        }
+      ]
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Los parámetros objetivos (precio más de 25 / 20 / 10 unidades porcentuales según número de licitadores, puntuación de otros criterios superior al 30 % o a la media más la desviación, y audiencia de 5 días hábiles) coinciden con CUADRO p.9-10 (letra K) y con PCAP p.15 y p.18, que fijan el plazo de 5 días hábiles.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas existen y respaldan los valores del baremo (ANUNCIO p.4; CUADRO p.9, 10, 22, 23; PCAP p.15, 18). La validez de los criterios individuales se valora en sus campos propios (criterios[4] y total_puntos son dudosos).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 10
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 23
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "ANUNCIO p.2 da «26/11/2026 a las 23:59», ANUNCIO p.5 rectifica el «20/11/2026» original y ANUNCIO_ATOM da 2026-11-26 23:59:00. Pero CUADRO p.8 fija un plazo de «DIEZ (10) DÍAS HÁBILES» desde el día siguiente a la publicación, que no puede contrastarse sin calcular (no se calcula). Además, ANUNCIO_ATOM registra un «Decret d'esmena i ampliació termini» que no se ha recibido y es la base de la ampliación. Documento necesario no recibido: dudoso.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 8
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "dudoso",
+      "motivo": "Presentación electrónica obligatoria en PLACE y registro físico solo en caso de fallo del envío coinciden con CUADRO p.8-9, PCAP p.9 y ANUNCIO p.1-2. Pero ANUNCIO p.2 indica como recepción de ofertas la Concejalía en Plaza de España, 1, mientras que la ficha (y PCAP p.9) da el Registro de la Oficina de Atención Ciudadana en calle Canàries, 35. Los documentos se contradicen y la ficha recoge uno de ellos: dudoso.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 8
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Número de expediente: 55027/2026 en ANUNCIO y ANUNCIO_ATOM, pero 10816/2025 en la cabecera de CUADRO y PPT (CUADRO p.2 lo describe como actuaciones preparatorias GESTIONA).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Órgano de contratación: ANUNCIO indica la Concejalía Delegada; CUADRO p.1 designa a la persona titular de esa delegación según Decreto de Alcaldía de 20/06/2023; ANUNCIO p.4 nombra al Ajuntament d'Eivissa para recursos.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "Inicio de la duración: CUADRO dice «desde recepción de decreto de adjudicación»; PPT dice «contados desde la formalización del contrato».",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        }
+      ]
+    },
+    {
+      "descripcion": "Prórroga: CUADRO p.6 (NO) y ANUNCIO p.3 (no se permite) la excluyen; PPT p.10 fija un preaviso de 2 meses «para prórrogas o no renovación»; CUADRO p.2 menciona proponer la prórroga.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Plazo de presentación: CUADRO p.8 fija 10 días hábiles desde el día siguiente a la publicación, mientras ANUNCIO p.2 y ANUNCIO_ATOM fijan 26/11/2026 23:59 (rectificado desde 20/11/2026 según ANUNCIO p.5). La regla de días no se ha calculado; la fecha de ampliación está en un decreto no recibido.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Lugar de recepción física: ANUNCIO p.2 indica Plaza de España, 1 (Concejalía); PCAP p.9 y la ficha indican el Registro de la Oficina de Atención Ciudadana, calle Canàries, 35.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    },
+    {
+      "descripcion": "Sobres: ANUNCIO p.3 indica «Sobre único» (documentación administrativa y criterios evaluables por fórmula), mientras CUADRO p.23 y el apartado de anexos del PCAP p.2 hablan de «sobre núm. 1» y de un sobre separado para la memoria.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 23
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Descripciones CPV distintas: ANUNCIO p.1 describe 72230000 como desarrollo de software personalizado y 72320000 como bases de datos; CUADRO p.2 y PCAP p.3 los describen como bases de datos y procesamiento de datos, y 50324200 como mantenimiento de equipos informáticos (ANUNCIO: mantenimiento preventivo). Los códigos coinciden.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Formación: el criterio 2 del CUADRO dice «formación adicional de forma anual»; el PPT (4.4 y 4.9) organiza la formación por escenarios de 100 h o 50 h según modificaciones, sin periodicidad anual.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 22
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "Hora de publicación: ANUNCIO p.1 indica 14:02 horas; ANUNCIO_ATOM indica updated 2026-11-24T14:06:17 +01:00 (diferencia menor, no afecta a la fecha).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Dirección de FACe: CUADRO p.13 indica eivissa.face.gob.es; PCAP p.23 indica face.gob.es.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 23
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "Decreto de Alcaldía de 20 de junio de 2023 (BOIB núm. 88, 29/06/2023) de delegación del órgano de contratación, citado en CUADRO p.1",
+      "necesario_para": [
+        "organo_contratacion"
+      ]
+    },
+    {
+      "documento": "Decret d'esmena i ampliació termini (documento general de ANUNCIO_ATOM)",
+      "necesario_para": [
+        "cierre.fecha_hora"
+      ]
+    },
+    {
+      "documento": "Documento de aprobación del expediente (documento general de ANUNCIO_ATOM)",
+      "necesario_para": [
+        "organo_contratacion"
+      ]
+    },
+    {
+      "documento": "Acuerdo de iniciación del expediente (documento general de ANUNCIO_ATOM)",
+      "necesario_para": [
+        "expediente"
+      ]
+    },
+    {
+      "documento": "Memoria justificativa (documento general de ANUNCIO_ATOM)",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

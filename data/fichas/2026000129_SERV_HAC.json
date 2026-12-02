@@ -1,0 +1,402 @@
+{
+  "expediente": "2026000129/SERV/HAC",
+  "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72500000",
+    "72200000",
+    "72267000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    ],
+    "titulo": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "enlace": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  },
+  "que_piden": {
+    "valor": "Mantenimiento, soporte técnico y actualización de dos sistemas del Ayuntamiento de Burgos, divididos en dos lotes independientes (art. 99.3 LCSP): lote 1, firma electrónica biométrica VIDsigner (tabletas de firma de la oficina BAC y servicio de firma, con licencias); lote 2, aplicación de control de presencia Evalos 8 (Primion-Digitek) y su portal del empleado y módulo de servicios web, con una bolsa de 50 horas anuales de servicio técnico especializado. Duración de tres años con prórroga anual hasta un máximo de dos. El servicio es remoto de forma preferente y el adjudicatario actúa como encargado del tratamiento de datos personales.",
+    "cita": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 3
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 17
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 21
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 9
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 25200,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 30492,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "valor_estimado": {
+      "valor": 42000,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "iva": {
+      "valor": "21 %",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "duracion": {
+      "valor": "El contrato tendrá una duración de tres (3) años, a contar en ambos lotes en la fecha que se disponga en la adjudicación del contrato.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "En ambos lotes se contempla la posibilidad de prórroga anual hasta un máximo dos (2) años, en los términos del artículo 29.2 LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada. La factura se presenta en el registro administrativo para su remisión a la unidad tramitadora, con los códigos DIR3 Oficina Contable GE0003029, Órgano Gestor GE0003030 y Unidad Tramitadora GE0003042. El anuncio indica que se acepta factura electrónica y que se utilizará el pago electrónico.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    }
+  },
+  "lotes": [
+    {
+      "id": 1,
+      "titulo": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner",
+      "cpv": [
+        "72500000"
+      ],
+      "presupuesto_base": {
+        "sin_iva": 11925,
+        "con_iva": 14429.25
+      },
+      "valor_estimado": 19875,
+      "precio_anual_sin_iva": 3975,
+      "inicio_prestacion": "2026-11-01",
+      "duracion": "3 años",
+      "prorrogas": "2 anuales",
+      "citas": {
+        "titulo_cpv_presupuesto_valor_estimado": [
+          {
+            "doc": "ANUNCIO",
+            "pagina": 3
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 3
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 4
+          }
+        ],
+        "precio_anual": {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        "inicio_duracion_prorrogas": [
+          {
+            "doc": "PPT",
+            "pagina": 6
+          },
+          {
+            "doc": "PPT",
+            "pagina": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "titulo": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+      "cpv": [
+        "72200000",
+        "72267000"
+      ],
+      "presupuesto_base": {
+        "sin_iva": 13275,
+        "con_iva": 16062.75
+      },
+      "valor_estimado": 22125,
+      "precio_anual_sin_iva": 4425,
+      "inicio_prestacion": "2026-11-15",
+      "duracion": "3 años",
+      "prorrogas": "2 anuales",
+      "citas": {
+        "titulo_cpv_presupuesto_valor_estimado": [
+          {
+            "doc": "ANUNCIO",
+            "pagina": 3
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 4
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 3
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 4
+          }
+        ],
+        "precio_anual": {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        "inicio_duracion_prorrogas": [
+          {
+            "doc": "PPT",
+            "pagina": 6
+          },
+          {
+            "doc": "PPT",
+            "pagina": 9
+          }
+        ]
+      }
+    }
+  ],
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Proposición económica (precio por anualidad), criterio de cuantificación automática, aplicado en ambos lotes",
+        "puntos": 100,
+        "como_se_calcula": "Pi = Pmax (Ofx/Ofi). Siendo: Pi: puntuación de la oferta a valorar; Pmax: puntuación máxima del criterio (100 puntos); Ofx: mayor porcentaje de baja que no incurra en temeridad; Ofi: porcentaje de baja de la oferta a valorar.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 8
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 4
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Pi = Pmax (Ofx/Ofi). Siendo: Pi: puntuación de la oferta a valorar; Pmax: puntuación máxima del criterio (100 puntos); Ofx: mayor porcentaje de baja que no incurra en temeridad; Ofi: porcentaje de baja de la oferta a valorar. Se valorará en ambos lotes por la siguiente fórmula en función del precio por anualidad.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "Para la consideración de que una oferta incurre en presunta anormalidad o desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real Decreto 1098/2001, de 12 de octubre. En este caso, se tramitará el procedimiento previsto en el artículo 149.4 de la LCSP.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 9
+      }
+    },
+    "total_puntos": {
+      "valor": 100,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 9
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 4
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Electrónica a través de la Plataforma de Contratación del Sector Público (PLACSP). No se admitirán ofertas presentadas por el Registro electrónico del Ayuntamiento.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "El PCAP (p. 4) atribuye la competencia al Concejal Delegado de Modernización Administrativa y Digitalización, por delegación de la Junta de Gobierno Local (acuerdos de 26/06/2023 y 13/07/2023, modificados). El anuncio (p. 1) y el ATOM nombran la Concejalía Delegada. Se usa el nombre del anuncio y se anota la delegación."
+    },
+    {
+      "campo": "titulo",
+      "motivo": "El título del anuncio (p. 1) es el oficial. El PCAP (pp. 1 y 3) usa otra denominación: «Servicio de mantenimiento del sistema de firma electrónica biométrica y de control de presencia»."
+    },
+    {
+      "campo": "cuanto_pagan.importe_con_iva",
+      "motivo": "El PCAP (p. 4, apartado A) dice «30.942,00 Euros (IVA incluido)», pero su tabla de la misma página y el anuncio dan 30.492,00 €. Se usa 30.492 €, que cuadra con 25.200 € + 21 % IVA."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "Contradicción de fechas: el PCAP (p. 5) y el anuncio (p. 3) cuentan los tres años desde la fecha que se fije en la adjudicación; el PPT (p. 6) fija inicio el 1/11/2026 (lote 1) y el 15/11/2026 (lote 2). Ambos inicios son anteriores a la publicación (24/11/2026) y a la fecha de cierre, así que no se pueden verificar."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "Ningún documento consultado fija el plazo de pago a proveedores. El PCAP (p. 15) solo dice «abonos mensuales» previa factura conformada."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "La fórmula se ha comprobado en la imagen de la p. 8 y coincide con el texto. Pero el PCAP no contiene los umbrales de temeridad según el número de ofertas, ni las exclusiones al calcular medias, ni los plazos para justificar la oferta. Remite al art. 85 RGLCAP (p. 9) y no lo transcribe. No hay PPT ni CUADRO que lo complete."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "Se copia la remisión del PCAP (p. 9), sin añadir la norma. El texto no define los umbrales de anormalidad. Se remite al art. 85 RGLCAP, que no está en la documentación."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "Fecha y hora coinciden en el anuncio (p. 2, 10/12/2026 23:59) y en el PCAP (p. 9, «décimo día hábil», 23:59). El plazo en días hábiles no se ha recalculado, según la regla. El ATOM (EndDate/EndTime) no declara zona horaria y no se ha convertido."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "Añadida por el orquestador al revisar la ficha: la fórmula es literal (PCAP p. 8), pero parece invertida. Con Ofx = mayor porcentaje de baja y Ofi = baja de la oferta valorada, una oferta con menos baja obtendría más puntos, incluso más de 100, y con baja 0 no se puede calcular. No se corrige: conviene consultarlo con el órgano de contratación."
+    }
+  ],
+  "notas": [
+    "Lotes: los datos de cada lote están en «lotes». Los totales del expediente están en «cuanto_pagan»: presupuesto base sin IVA 25.200 € (= 11.925 + 13.275), con IVA 30.492 € (= 14.429,25 + 16.062,75), valor estimado 42.000 € (= 19.875 + 22.125 y prórrogas de 16.800 €). Los importes por lote están en el anuncio (p. 3-4) y en la tabla del PCAP (p. 4).",
+    "Documentos de documentos.json no descargados: «Dec Responsable.doc», «Anexo II.doc» y «Mod Proposicion.doc» (destino null). No son necesarios: el Anexo I (declaración responsable) consta en PCAP p. 24-25, el Anexo II (encargado del tratamiento) en PCAP p. 26-32 y el modelo de proposición en PCAP p. 23. La documentación figura como completa. No hay CUADRO, ANEXOS ni RECTIFICACION.",
+    "Notas del anuncio: ni ANUNCIO.pdf ni ANUNCIO_ATOM.xml contienen notas del tipo «Donde se decía… ahora se dice…». No hay ningún dato corregido.",
+    "ANUNCIO_ATOM.xml coincide con el PDF en título, órgano, importes, CPV, plazo de prórroga y cierre. Su campo updated es 2026-11-25T12:40:21 y no cambia ningún dato. No se ha usado como única cita de ningún campo.",
+    "Relación con software, web o IA: sí. Software: el lote 2 es el mantenimiento de «MS8NS01-9999 Mantenimiento - Evalos 8», un software de control horario (PPT p. 9). Web: el portal del empleado es una «Aplicación web accesible al personal» (PPT p. 29). IA: el contrato no contrata ninguna funcionalidad de IA. El PPT p. 16 prevé comunicarla si algún producto la incorporase, y el PPT p. 19 prohíbe usar los datos para entrenar modelos de IA.",
+    "Total de puntos: el PCAP (p. 8) declara «Criterio de cuantificación automática: Hasta 100 puntos» para el único criterio, y el anuncio (p. 4) indica ponderación 100. Se escribe 100 porque el documento lo declara.",
+    "Las fechas de inicio del PPT (p. 6, 1/11 y 15/11/2026) son anteriores a la publicación del anuncio (24/11/2026). Se registra como duda en cuanto_pagan.duracion."
+  ]
+}

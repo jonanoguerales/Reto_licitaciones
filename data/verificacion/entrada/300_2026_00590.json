@@ -1,0 +1,310 @@
+{
+  "expediente": "300/2026/00590",
+  "organo_contratacion": "Área de Gobierno de Cultura, Turismo y Deporte",
+  "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "30211300"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  },
+  "que_piden": {
+    "valor": "Arrendamiento de una plataforma web accesible por internet para gestionar clubes de lectura virtuales, con salas de lectura, chat, foro y perfiles de lector y administrador; debe permitir al menos 3 clubes simultáneos de 500 usuarios concurrentes cada uno. Incluye las licencias de ebooks necesarias (3 lecturas al mes, con demanda máxima de 900 usuarios al mes), su mantenimiento, copias de seguridad diarias y un servicio de asistencia técnica con tiempos máximos de respuesta según la gravedad de la incidencia. Incluye formación de 12 horas al año al personal bibliotecario. Duración de 24 meses desde el 01/12/2026.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 35
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 3
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 28820.96,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 34873.36,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 37
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "Plazo total de 24 meses, computables desde la fecha establecida en la notificación de la adjudicación, estando previsto su inicio el 1 de diciembre de 2026.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Prórroga: Podrá prorrogarse hasta 24 meses. La duración máxima del contrato, incluida la prórroga será 4 años. Según la cláusula 10 del PCAP, la prórroga la acuerda el órgano de contratación, es obligatoria para el empresario si el preaviso es de al menos dos meses antes de la finalización, y no puede producirse por consentimiento tácito. La posibilidad de prórroga está prevista en el apartado 8 del Anexo I.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Se formalizará una factura con periodicidad trimestral. El importe de cada factura será el resultado de dividir el importe adjudicado entre 8. Las facturas deberán cumplir los requisitos del artículo 6 del Real Decreto 1619/2012. El contratista deberá expedir factura electrónica y remitirla al Ayuntamiento a través de FACe mientras el importe sea superior a 5.000 euros. No proceden abonos a cuenta por operaciones preparatorias. La Administración abonará el precio dentro de los treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad con lo dispuesto en el contrato; si se demora, se devengan intereses de demora según la Ley 3/2004, y el devengo no se inicia si la factura se presenta fuera del plazo de treinta días desde la entrega efectiva. Canal: factura electrónica (FACe) y pago electrónico (ANUNCIO, apartado de condiciones de ejecución: «Se utilizará el pago electrónico: Sí»).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 38
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 39
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta económica (criterio de precio)",
+        "puntos": 35,
+        "como_se_calcula": "Se asignarán 35 puntos a la proposición que oferte el mayor porcentaje de descuento y cero puntos a la oferta que no realice ningún porcentaje de descuento. El resto de las ofertas se valorarán proporcionalmente con la fórmula de baremo.formula_precio. Descuento sobre el PBL sin IVA; IVA excluido en todos los casos.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 40
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 41
+          }
+        ]
+      },
+      {
+        "criterio": "2.1 Plazo de resolución de incidencias",
+        "puntos": 20,
+        "como_se_calcula": "Suma de las puntuaciones de tres subcriterios según el tiempo de respuesta. 2.1.1 Gravedad alta (plazo PPT 3 horas), máximo 12: menos de 1 hora, 12 puntos; igual o superior a 1 hora e inferior a 2, 10 puntos; igual o superior a 2 horas e inferior a 3, 8 puntos. 2.1.2 Gravedad media (plazo PPT 24 horas), máximo 6: menos de 8 horas, 6 puntos; igual o superior a 8 e inferior a 12, 4 puntos; igual o superior a 12 e inferior a 24, 3 puntos. 2.1.3 Gravedad baja (plazo PPT 72 horas), máximo 2: menos de 24 horas, 2 puntos; igual o superior a 24 e inferior a 72, 1 punto. Las ofertas que no reduzcan los tiempos máximos del PPT obtendrán 0 puntos.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 41
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 42
+          }
+        ]
+      },
+      {
+        "criterio": "2.2 Plazo de disponibilidad de libros electrónicos",
+        "puntos": 15,
+        "como_se_calcula": "Disponibilidad de la licencia para el usuario, una vez seleccionadas las obras por el bibliotecario: menos de 8 horas, 15 puntos; igual o superior a 8 horas e inferior a 12, 10 puntos; igual o superior a 12 e inferior a 16, 5 puntos; igual o superior a 16 e inferior a 20, 3 puntos; igual o superior a 20 e inferior a 24, 1 punto. Disponibilidad en 24 horas (plazo máximo del PPT): 0 puntos.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 42
+          }
+        ]
+      },
+      {
+        "criterio": "2.3 Contenidos adicionales de la plataforma",
+        "puntos": 30,
+        "como_se_calcula": "Se otorgan 7,5 puntos por cada uno de estos contenidos adicionales a los mínimos del PPT: alojamiento de contenidos audiovisuales (en particular mp3, mp4, AVI y MOV); disponibilidad de sala de conexión por videoconferencia; programación de contenidos de lecturas, actividades, chat y foros dentro de las salas; y disponibilidad de un foro permanente general, independiente de las salas. Las ofertas que no presenten ninguno de estos contenidos obtendrán 0 puntos en este apartado.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 42
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 43
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Se asignarán 35 puntos a la proposición que oferte el mayor porcentaje de descuento y cero puntos a la oferta que no realice ningún porcentaje de descuento. El resto de las ofertas se valorarán proporcionalmente entre ambas puntuaciones, atendiendo a la aplicación de la siguiente fórmula: Y = M x X/K. Siendo: Y: Puntuación resultante de la oferta a valorar. M = Máxima puntuación a otorgar (35 puntos). X: Descuento ofertado sobre el PBL sin IVA. K: Mayor descuento ofertado de las ofertas admitidas. En todos los casos se entiende IVA excluido.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 41
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    "anormalidad": {
+      "valor": "Procede: SI. Criterios y parámetros (PCAP Anexo I, apartado 15): Oferta económica: para identificar una baja anormal se considera la oferta en su conjunto, es decir, la baja en precio de la oferta económica más las bajas correspondientes al resto de criterios valorables en cifras o porcentajes, conforme a este baremo. Plazo de resolución de incidencias: a) gravedad alta: 1. un 0,40% de baja adicional para responder en menos de 1 hora desde su comunicación; 2. un 0,30% para responder en un tiempo igual o superior a 1 hora e inferior a 2; 3. un 0,20% para responder en un tiempo igual o superior a 2 horas e inferior a 3. b) gravedad media: 1. un 0,10% para responder en menos de 8 horas; 2. un 0,05% en un tiempo igual o superior a 8 horas e inferior a 12; 3. un 0,04% en un tiempo igual o superior a 12 horas e inferior a 24. c) gravedad baja: 1. un 0,03% para responder en menos de 24 horas; 2. un 0,02% en un tiempo igual o superior a 24 horas e inferior a 72. Plazo de disponibilidad de libros electrónicos (una vez seleccionadas las obras por el bibliotecario): a. un 0,50% de baja adicional para disponibilidad en menos de 8 horas; b. un 0,40% para un tiempo igual o superior a 8 horas e inferior a 12; c. un 0,30% para igual o superior a 12 e inferior a 16; d. un 0,20% para igual o superior a 16 e inferior a 20; e. un 0,10% de baja para igual o superior a 20 e inferior a 24. Contenidos adicionales de la plataforma: a. un 0,10% de baja adicional por el alojamiento de contenidos audiovisuales (mp3, mp4, AVI y MOV); b. un 0,10% por la sala de conexión por videoconferencia; c. un 0,10% por la programación de contenidos de lecturas, actividades, chat y foros dentro de las salas; d. un 0,10% por el foro permanente general, independiente de las salas. Se considerarán, en principio, anormalmente bajas desproporcionadas o temerarias las ofertas cuyas bajas se encuentren en los siguientes supuestos: cuando concurra un solo licitador, la baja total de su oferta sea superior a 25 unidades porcentuales; cuando concurran dos licitadores, la oferta cuya baja total supere en 20 unidades porcentuales a la baja total de la otra oferta; cuando concurran tres o más licitadores, las ofertas cuya baja total exceda al menos en 10 unidades porcentuales a la media aritmética de las bajas totales de todas las ofertas admitidas. Plazo para la justificación de la anormalidad: 5 días hábiles desde el envío del requerimiento de justificación de la viabilidad de la oferta. Remisión: de conformidad con lo dispuesto en el artículo 149.2 LCSP (PCAP cláusula 17).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 10
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 40
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 41
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 42
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 43
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 44
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": []
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-11T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndTime"
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Presentación electrónica a través de PLACSP. Si el envío se efectúa en dos fases, el dispositivo con el archivo de la oferta se presenta en el registro del órgano de contratación (Calle Montalbán, 1, 28014 Madrid), según la cláusula 18 y el apartado 13 del Anexo I del PCAP.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 40
+        }
+      ]
+    }
+  }
+}

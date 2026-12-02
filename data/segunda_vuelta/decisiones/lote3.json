@@ -1,0 +1,575 @@
+{
+ "643:21009731": {
+  "relevancia": "no"
+ },
+ "643:21009850": {
+  "relevancia": "no"
+ },
+ "643:20806550": {
+  "relevancia": "no"
+ },
+ "1044:20493893": {
+  "relevancia": "no"
+ },
+ "643:20780396": {
+  "relevancia": "dudosa",
+  "motivo": "Suscripción a la nube Oracle OCI: servicio en la nube, sin que conste desarrollo, implantación ni integración."
+ },
+ "643:21009455": {
+  "relevancia": "no"
+ },
+ "1044:20997597": {
+  "relevancia": "no"
+ },
+ "643:21009515": {
+  "relevancia": "no"
+ },
+ "643:21009909": {
+  "relevancia": "no"
+ },
+ "1044:20997810": {
+  "relevancia": "no"
+ },
+ "643:20854376": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento del software BeSport DIAPER: no consta si incluye evolutivo o solo soporte y correctivo."
+ },
+ "643:20983044": {
+  "relevancia": "no"
+ },
+ "643:21009048": {
+  "relevancia": "no"
+ },
+ "1044:20701550": {
+  "relevancia": "no"
+ },
+ "643:21009376": {
+  "relevancia": "no"
+ },
+ "643:21009428": {
+  "relevancia": "no"
+ },
+ "1044:20707870": {
+  "relevancia": "no",
+  "motivo": "Proyecto «Lotu Basauri»: el texto no explica en qué consiste; el CPV es de educación juvenil y no se indica software."
+ },
+ "1044:20881477": {
+  "relevancia": "no"
+ },
+ "643:21009271": {
+  "relevancia": "no"
+ },
+ "1044:20849745": {
+  "relevancia": "no"
+ },
+ "643:21009617": {
+  "relevancia": "no"
+ },
+ "643:21009881": {
+  "relevancia": "no"
+ },
+ "1044:20997590": {
+  "relevancia": "no"
+ },
+ "1044:20997578": {
+  "relevancia": "no"
+ },
+ "643:21009232": {
+  "relevancia": "clara",
+  "motivo": "Implantación y puesta en funcionamiento de un sistema de gestión integral de Servicios Sociales; los CPV son de software y servicios informáticos."
+ },
+ "1044:20972056": {
+  "relevancia": "no"
+ },
+ "643:21009456": {
+  "relevancia": "no"
+ },
+ "643:21009307": {
+  "relevancia": "no"
+ },
+ "643:20824288": {
+  "relevancia": "no"
+ },
+ "1044:19897054": {
+  "relevancia": "no"
+ },
+ "643:21009409": {
+  "relevancia": "no"
+ },
+ "643:21009440": {
+  "relevancia": "no"
+ },
+ "1044:20004453": {
+  "relevancia": "no"
+ },
+ "643:21009790": {
+  "relevancia": "no"
+ },
+ "1044:20294342": {
+  "relevancia": "dudosa",
+  "motivo": "Áreas de aportación de residuos con sistemas de identificación y control de usuarios: hay un componente digital, pero no se concreta si incluye software relevante."
+ },
+ "643:21009647": {
+  "relevancia": "no"
+ },
+ "643:21009360": {
+  "relevancia": "no"
+ },
+ "643:21009510": {
+  "relevancia": "no"
+ },
+ "1044:19767874": {
+  "relevancia": "no"
+ },
+ "643:21008227": {
+  "relevancia": "dudosa",
+  "motivo": "Actualización del sistema de control BMS de un edificio, con CPV de servicios informáticos: no consta si se actualiza software, hardware o ambos."
+ },
+ "1044:20805521": {
+  "relevancia": "no"
+ },
+ "643:20982975": {
+  "relevancia": "no"
+ },
+ "643:21009542": {
+  "relevancia": "no"
+ },
+ "1044:20997634": {
+  "relevancia": "no"
+ },
+ "643:21009702": {
+  "relevancia": "no"
+ },
+ "643:21009259": {
+  "relevancia": "no"
+ },
+ "1044:20558353": {
+  "relevancia": "no",
+  "motivo": "Título incompleto («auxiliares cada»); el CPV es de museos y no se indica un componente digital."
+ },
+ "1044:20997757": {
+  "relevancia": "no"
+ },
+ "643:21008261": {
+  "relevancia": "no"
+ },
+ "643:21009735": {
+  "relevancia": "no",
+  "motivo": "CPV de obras; no se indica software en la adaptación de embarques y llegadas al EES."
+ },
+ "643:21009358": {
+  "relevancia": "no"
+ },
+ "643:21009151": {
+  "relevancia": "no"
+ },
+ "643:20957550": {
+  "relevancia": "no"
+ },
+ "1044:20404737": {
+  "relevancia": "no"
+ },
+ "643:21009822": {
+  "relevancia": "no"
+ },
+ "1044:20783673": {
+  "relevancia": "no"
+ },
+ "1044:20997633": {
+  "relevancia": "no"
+ },
+ "643:21009789": {
+  "relevancia": "no"
+ },
+ "643:20906030": {
+  "relevancia": "no"
+ },
+ "643:21009879": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro de una plataforma de clubs de lectura virtuales y licencias de ebooks: plataforma digital, sin que conste desarrollo, implantación ni integración."
+ },
+ "643:20982945": {
+  "relevancia": "no"
+ },
+ "1044:20825497": {
+  "relevancia": "no"
+ },
+ "1044:20997610": {
+  "relevancia": "dudosa",
+  "motivo": "Suscripciones a productos Microsoft para 2027: licencias, sin que consten otros trabajos."
+ },
+ "643:21009501": {
+  "relevancia": "no"
+ },
+ "1044:20997471": {
+  "relevancia": "no"
+ },
+ "643:21009450": {
+  "relevancia": "no"
+ },
+ "1044:20997809": {
+  "relevancia": "no"
+ },
+ "643:21009673": {
+  "relevancia": "no"
+ },
+ "643:21009504": {
+  "relevancia": "no"
+ },
+ "1044:20820032": {
+  "relevancia": "dudosa",
+  "motivo": "Sensibilización y acompañamiento a entidades sociales en gestión documental con soluciones digitales: no consta si se implantan o desarrollan esas soluciones."
+ },
+ "643:21008674": {
+  "relevancia": "no"
+ },
+ "1044:20997753": {
+  "relevancia": "no"
+ },
+ "1044:20997715": {
+  "relevancia": "clara",
+  "motivo": "Evolución, renovación, mantenimiento y explotación de la plataforma multicanal de atención ciudadana (PMAC) de Barcelona."
+ },
+ "1044:20972124": {
+  "relevancia": "no"
+ },
+ "1044:20891410": {
+  "relevancia": "no"
+ },
+ "643:21009899": {
+  "relevancia": "no"
+ },
+ "1044:20997592": {
+  "relevancia": "no"
+ },
+ "643:21009720": {
+  "relevancia": "no"
+ },
+ "643:21009611": {
+  "relevancia": "no"
+ },
+ "1044:20450416": {
+  "relevancia": "no"
+ },
+ "1044:20963294": {
+  "relevancia": "no"
+ },
+ "643:21009775": {
+  "relevancia": "no"
+ },
+ "643:21009427": {
+  "relevancia": "no"
+ },
+ "1044:20777547": {
+  "relevancia": "no"
+ },
+ "643:21009743": {
+  "relevancia": "no"
+ },
+ "1044:20997800": {
+  "relevancia": "no"
+ },
+ "643:21009741": {
+  "relevancia": "no"
+ },
+ "643:21009669": {
+  "relevancia": "no"
+ },
+ "1044:20820026": {
+  "relevancia": "no"
+ },
+ "1044:20595778": {
+  "relevancia": "no"
+ },
+ "643:21009593": {
+  "relevancia": "no"
+ },
+ "643:21009421": {
+  "relevancia": "no"
+ },
+ "643:21009314": {
+  "relevancia": "no"
+ },
+ "1044:20997586": {
+  "relevancia": "no"
+ },
+ "1044:20985148": {
+  "relevancia": "no"
+ },
+ "1044:20831508": {
+  "relevancia": "clara",
+  "motivo": "Mantenimiento, evolución y asesoramiento de Microsoft Power BI."
+ },
+ "643:20982941": {
+  "relevancia": "no"
+ },
+ "1044:20997589": {
+  "relevancia": "no"
+ },
+ "1044:20751274": {
+  "relevancia": "no"
+ },
+ "643:20906226": {
+  "relevancia": "no"
+ },
+ "643:21009385": {
+  "relevancia": "no"
+ },
+ "643:20798368": {
+  "relevancia": "no"
+ },
+ "1044:20819952": {
+  "relevancia": "no"
+ },
+ "1044:20900868": {
+  "relevancia": "no"
+ },
+ "1044:20825432": {
+  "relevancia": "no"
+ },
+ "643:21009528": {
+  "relevancia": "no"
+ },
+ "1044:20840708": {
+  "relevancia": "no"
+ },
+ "643:21009474": {
+  "relevancia": "no"
+ },
+ "643:21009835": {
+  "relevancia": "no"
+ },
+ "1044:20997614": {
+  "relevancia": "no"
+ },
+ "643:21009857": {
+  "relevancia": "no"
+ },
+ "1044:20558086": {
+  "relevancia": "no"
+ },
+ "643:21009838": {
+  "relevancia": "no"
+ },
+ "643:21009551": {
+  "relevancia": "no"
+ },
+ "643:21009678": {
+  "relevancia": "no"
+ },
+ "1044:20265571": {
+  "relevancia": "no",
+  "motivo": "Soporte a proyectos técnicos sin detallar; el CPV es de arquitectura y no se indica un componente digital."
+ },
+ "1044:20997743": {
+  "relevancia": "no"
+ },
+ "1044:20831584": {
+  "relevancia": "no"
+ },
+ "1044:20711923": {
+  "relevancia": "clara",
+  "motivo": "Construcción y evolución de un sistema de series temporales de métricas, con CPV de desarrollo de software."
+ },
+ "643:21007912": {
+  "relevancia": "no"
+ },
+ "1044:20997647": {
+  "relevancia": "no"
+ },
+ "1044:20997587": {
+  "relevancia": "no"
+ },
+ "1044:20881484": {
+  "relevancia": "dudosa",
+  "motivo": "Licencia de software de copias de seguridad para servidores municipales: no consta implantación ni integración."
+ },
+ "643:21008367": {
+  "relevancia": "no"
+ },
+ "1044:20825532": {
+  "relevancia": "clara",
+  "motivo": "Mantenimiento, desarrollos evolutivos, actualizaciones y soporte de Microsoft Dynamics 365 Business Central."
+ },
+ "643:21009382": {
+  "relevancia": "no"
+ },
+ "1044:20773399": {
+  "relevancia": "no"
+ },
+ "1044:20709152": {
+  "relevancia": "no"
+ },
+ "1044:20997697": {
+  "relevancia": "no"
+ },
+ "1044:20997666": {
+  "relevancia": "no"
+ },
+ "1044:20997783": {
+  "relevancia": "no"
+ },
+ "1044:20997746": {
+  "relevancia": "no"
+ },
+ "643:20906179": {
+  "relevancia": "dudosa",
+  "motivo": "Renovación de 15 licencias de Toad for Oracle: licencias, sin que consten otros trabajos."
+ },
+ "1044:20997766": {
+  "relevancia": "no"
+ },
+ "643:21009610": {
+  "relevancia": "no"
+ },
+ "1044:20972005": {
+  "relevancia": "dudosa",
+  "motivo": "Asistencia técnica al departamento de informática: no se detallan las tareas ni si incluyen software."
+ },
+ "1044:20831588": {
+  "relevancia": "no"
+ },
+ "1044:20635829": {
+  "relevancia": "no"
+ },
+ "643:21008351": {
+  "relevancia": "no"
+ },
+ "643:21009454": {
+  "relevancia": "no"
+ },
+ "1044:20870896": {
+  "relevancia": "no"
+ },
+ "1044:20709205": {
+  "relevancia": "no"
+ },
+ "1044:20825526": {
+  "relevancia": "no"
+ },
+ "643:21009643": {
+  "relevancia": "no"
+ },
+ "1044:20997775": {
+  "relevancia": "no"
+ },
+ "1044:20997806": {
+  "relevancia": "dudosa",
+  "motivo": "Dinamización, mantenimiento informático y helpdesk de la Plataforma de Simbiosis Industrial: el CPV es de mantenimiento de software, pero no consta que haya evolutivo."
+ },
+ "1044:20997631": {
+  "relevancia": "no"
+ },
+ "643:21009786": {
+  "relevancia": "no"
+ },
+ "643:21009806": {
+  "relevancia": "no"
+ },
+ "643:21008489": {
+  "relevancia": "no"
+ },
+ "1044:20997640": {
+  "relevancia": "no"
+ },
+ "1044:20997638": {
+  "relevancia": "no"
+ },
+ "1044:20963032": {
+  "relevancia": "no"
+ },
+ "643:21008554": {
+  "relevancia": "no"
+ },
+ "643:21009392": {
+  "relevancia": "no"
+ },
+ "1044:19504545": {
+  "relevancia": "no"
+ },
+ "1044:20997759": {
+  "relevancia": "no"
+ },
+ "643:21009471": {
+  "relevancia": "no"
+ },
+ "643:21009825": {
+  "relevancia": "no"
+ },
+ "643:20967910": {
+  "relevancia": "no"
+ },
+ "643:21009418": {
+  "relevancia": "no"
+ },
+ "1044:20673746": {
+  "relevancia": "no"
+ },
+ "643:21009718": {
+  "relevancia": "no"
+ },
+ "1044:20849627": {
+  "relevancia": "no"
+ },
+ "1044:20997599": {
+  "relevancia": "no"
+ },
+ "643:21009493": {
+  "relevancia": "no"
+ },
+ "1044:20693241": {
+  "relevancia": "no"
+ },
+ "1044:20858382": {
+  "relevancia": "no"
+ },
+ "1044:20866605": {
+  "relevancia": "no"
+ },
+ "643:20934876": {
+  "relevancia": "no"
+ },
+ "643:21009612": {
+  "relevancia": "clara",
+  "motivo": "Suministro, integración y puesta en servicio de soluciones de territorio inteligente; el lote 5 es una plataforma municipal de gestión urbana y hay CPV de software y de su implementación."
+ },
+ "643:20935610": {
+  "relevancia": "no"
+ },
+ "1044:20714380": {
+  "relevancia": "no"
+ },
+ "1044:20801956": {
+  "relevancia": "no"
+ },
+ "1044:19490946": {
+  "relevancia": "no"
+ },
+ "643:21009873": {
+  "relevancia": "no"
+ },
+ "1044:20685304": {
+  "relevancia": "no"
+ },
+ "643:8106953": {
+  "relevancia": "no"
+ },
+ "643:21009326": {
+  "relevancia": "no"
+ },
+ "643:21008294": {
+  "relevancia": "no"
+ },
+ "1044:20997807": {
+  "relevancia": "no"
+ },
+ "1044:20761858": {
+  "relevancia": "no"
+ },
+ "643:21009745": {
+  "relevancia": "no"
+ },
+ "643:21009419": {
+  "relevancia": "no"
+ }
+}

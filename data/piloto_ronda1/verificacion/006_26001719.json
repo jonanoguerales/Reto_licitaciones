@@ -1,0 +1,206 @@
+{
+  "expediente": "006_26001719",
+  "errores_deterministas": [
+    {"campo": "cierre.fecha_hora", "error": "falta o no tiene el formato AAAA-MM-DDTHH:MM"}
+  ],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP indica literalmente 'Codi de contracte 006_26001719'. La portada del PPT lleva otro identificador, 'Codi de petició: 006_P2601048' (ver contradicciones).",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "El PCAP señala como órgano la 'Gerència de l’ICUB' (p. 1). La cláusula 4.1 (p. 7) precisa que es la Gerencia del Institut de Cultura de Barcelona, por delegación de la Presidencia. La ficha recoge la entidad, no el órgano concreto.",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    },
+    "titulo": {
+      "veredicto": "dudoso",
+      "motivo": "El texto es una frase literal de la cláusula 1.1.1 (p. 3), pero no es el título del contrato. La portada (p. 1) dice: 'Servei d’oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania, i suport a la definició de solucions tecnològiques en l’àmbit digital'. El título podría proceder del anuncio, que no forma parte de los documentos recibidos.",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "Pasa el bloque A, pero ni la URL ni sus identificadores aparecen en el texto extraído del PCAP o del PPT. El PCAP solo da el enlace general al perfil de contratante (p. 7).",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "Pasa el bloque A, pero la fecha de publicación no aparece en el texto extraído de los PDF. La cláusula 6 solo prevé publicar el anuncio en el DOUE y en el perfil, sin fecha.",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP indica el CPV 72220000-3. La ficha recoge el mismo código sin el dígito de control.",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Resume la cláusula 1.1.1 sin añadir nada: planificación, coordinación y seguimiento, proyectos complejos, análisis y apoyo técnico para definir y validar soluciones, seguimiento y control, coordinación con equipos internos y servicios municipales, y exclusión de desarrollos directos. Es coherente con los apartados 1 y 3 del PPT.",
+      "cita": {"doc": "PCAP", "pagina": 3}
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "'57.953,80 euros, pressupost net'. Coincide con la portada y el desglose de la p. 5.",
+      "cita": {"doc": "PCAP", "pagina": 4}
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "'70.124,10 euros (IVA inclòs)'. Cuadra: 57.953,80 + 12.170,30 de IVA al 21%.",
+      "cita": {"doc": "PCAP", "pagina": 4}
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 3.1. La cláusula 16.1 (p. 28) confirma el plazo de 1 año.",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con las cláusulas 3.1 (segundo párrafo), 3.2 y 3.3: hasta 3 años adicionales, preaviso mínimo de dos meses y prórroga excepcional de hasta 9 meses.",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con las cláusulas 17.2, 17.3 y 17.4. La ficha no incluye la 17.1 (IVA como partida independiente) ni la 17.5 (datos de la factura), pero eso no contradice lo recogido. La cláusula 2.1.2 (p. 4) precisa que la cuantía se determina por precios unitarios.",
+      "cita": {"doc": "PCAP", "pagina": 28}
+    },
+    "baremo.criterios[0].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio B1 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[0].puntos": {
+      "veredicto": "correcto",
+      "motivo": "B1: hasta 15 puntos. Los subcriterios suman 6 + 5 + 4 = 15 (p. 19).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[0].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Los subcriterios de B1 coinciden literalmente con la p. 19, y la escala 100/80/60/40/0%, con la p. 18. La ficha no incluye la definición de cada nivel de la escala.",
+      "cita": {"doc": "PCAP", "pagina": 19}
+    },
+    "baremo.criterios[1].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio B2 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[1].puntos": {
+      "veredicto": "correcto",
+      "motivo": "B2: hasta 15 puntos. Los subcriterios suman 5 + 5 + 5 = 15 (p. 20).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[1].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Los subcriterios de B2 coinciden literalmente con la p. 20, y la escala 100/80/60/40/0%, con la p. 18. La ficha no incluye la definición de cada nivel de la escala.",
+      "cita": {"doc": "PCAP", "pagina": 20}
+    },
+    "baremo.criterios[2].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio B3 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[2].puntos": {
+      "veredicto": "correcto",
+      "motivo": "B3: hasta 15 puntos. Los subcriterios suman 5 + 6 + 4 = 15 (p. 20).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[2].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Los subcriterios de B3 coinciden literalmente con la p. 20, y la escala 100/80/60/40/0%, con la p. 18. La ficha no incluye la definición de cada nivel de la escala.",
+      "cita": {"doc": "PCAP", "pagina": 20}
+    },
+    "baremo.criterios[3].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con 'Criteri C1. Oferta econòmica' de la cláusula 10.1. La cláusula 10.4.1 (p. 21) lo titula 'Mesura social. L’oferta econòmica'.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[3].puntos": {
+      "veredicto": "correcto",
+      "motivo": "C1: hasta 25 puntos, repartidos en 15 (sénior/coordinador) y 10 (júnior) (p. 21).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[3].como_se_calcula": {
+      "veredicto": "dudoso",
+      "motivo": "El texto, el reparto 15/10 y los precios máximos de 66,44 y 27,18 €/h coinciden con la p. 21. Falta la fórmula, que en el PDF es una imagen. El aviso '[fórmula en imagen: no transcrita, ver notas]' no es texto del PCAP. No he recibido ni usado notas. El cálculo está incompleto.",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "baremo.criterios[4].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio C2 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[4].puntos": {
+      "veredicto": "correcto",
+      "motivo": "C2: hasta 10 puntos (5 + 5, p. 21).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[4].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 10.4.2. Los compromisos y puntos están en la p. 21, y la forma de acreditación, en la p. 22. Es coherente con el anexo V (pp. 49-50).",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "baremo.criterios[5].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio C3 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[5].puntos": {
+      "veredicto": "correcto",
+      "motivo": "C3: hasta 10 puntos. Son hasta 5 por frecuencia (3 quincenal o 5 semanal) y 5 por informes ejecutivos (p. 22).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[5].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 10.4.3. El anexo V (p. 50) confirma que se marca una sola opción por tabla, de modo que los 3 y 5 puntos de frecuencia no se suman.",
+      "cita": {"doc": "PCAP", "pagina": 22}
+    },
+    "baremo.criterios[6].criterio": {
+      "veredicto": "correcto",
+      "motivo": "Coincide con el nombre del criterio C4 en la cláusula 10.1.",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[6].puntos": {
+      "veredicto": "correcto",
+      "motivo": "C4: hasta 10 puntos (3 + 3 + 4, p. 22).",
+      "cita": {"doc": "PCAP", "pagina": 17}
+    },
+    "baremo.criterios[6].como_se_calcula": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 10.4.4 y es coherente con el anexo V (pp. 50-51).",
+      "cita": {"doc": "PCAP", "pagina": 22}
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "La cláusula 10.5 fija 100 puntos (B+C). Cuadra: B = 45, C = 55.",
+      "cita": {"doc": "PCAP", "pagina": 23}
+    },
+    "baremo.formula_precio": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null, pero el PCAP sí contiene una fórmula: es una imagen en la cláusula 10.4.1, sin texto extraíble. La herramienta de lectura visual falló porque falta pdftoppm. La miré en memoria con pdfplumber, convertida a caracteres. Parece una fracción multiplicada por los puntos máximos, igual a la puntuación resultante. La fracción parece usar diferencias respecto al precio unitario máximo. La lectura no es lo bastante nítida para transcribir literalmente sus términos. Hay que revisar la imagen y completar el campo.",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la cláusula 10.6: 10% por debajo de la media aritmética o, si hay un único licitador, baja superior al 20% del presupuesto neto.",
+      "cita": {"doc": "PCAP", "pagina": 23}
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null y el validador da error. La cláusula 9.7 fija las 12:00 del último día, pero remite al anuncio para la fecha. La 9.6 solo establece un mínimo de 30 días naturales desde el envío del anuncio a la Oficina de Publicaciones de la UE, así que los pliegos no permiten calcular el cierre. Hay que obtenerlo del anuncio. Si las fechas del DOUE y del perfil no coinciden, prevalece el DOUE (cláusulas 6 y 9.3).",
+      "cita": {"doc": "PCAP", "pagina": 14}
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "El texto y la URL coinciden literalmente con la cláusula 9.8.",
+      "cita": {"doc": "PCAP", "pagina": 14}
+    }
+  },
+  "contradicciones_pcap_ppt": [
+    "Nivel ENS: el PPT (p. 14, apartado 5.6) exige nivel bajo. El anexo de seguridad del PCAP exige nivel BAIX en la p. 58 y nivel MIG en la p. 59. El PCAP se contradice a sí mismo, y su p. 59 contradice el PPT.",
+    "Experiencia de los perfiles: el PCAP pide 5 años (sénior, p. 9) y 2 años (júnior, p. 10) en el ámbito de la informática. El PPT (p. 9) pide los mismos años, pero en coordinación de proyectos tecnológicos (sénior) y en apoyo a la gestión de proyectos tecnológicos o digitales (júnior). Los requisitos no son idénticos. Podrían ser acumulativos, porque el PCAP regula la solvencia y el PPT el equipo: hay que aclararlo.",
+    "Drupal: el PCAP exige formación acreditable de al menos 40 horas a ambos perfiles (pp. 9-10). El PPT (p. 9) pide al sénior conocimiento acreditable y al júnior formación acreditable, sin mínimo de horas. Es una diferencia de alcance que puede ser acumulativa, no una incompatibilidad segura.",
+    "Posible solapamiento entre mejoras y mínimos: C2 y C4 puntúan elementos parecidos a otros que el PPT ya exige. C2 (PCAP p. 21) valora indicadores avanzados y cuadros de mando, y el PPT p. 12 ya pide indicadores y cuadros de mando permanentemente actualizados. C4 (PCAP p. 22) valora la clasificación y priorización de incidencias y un registro trazable integrado, y el PPT pp. 13-14 ya exige clasificación, priorización y un registro integrado con trazabilidad. No queda claro qué parte es adicional.",
+    "Identificador: el PCAP (p. 1) usa 'Codi de contracte 006_26001719' y el PPT (p. 1) 'Codi de petició: 006_P2601048'. Las etiquetas son distintas y el objeto coincide, así que pueden ser identificadores diferentes. No prueba que los documentos sean de expedientes distintos."
+  ],
+  "global": "dudoso"
+}

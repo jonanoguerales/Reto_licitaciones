@@ -1,0 +1,5 @@
+httpx
+lxml
+pdfplumber
+openpyxl
+pytest

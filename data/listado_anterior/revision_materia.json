@@ -1,0 +1,467 @@
+{
+  "1044:20558200": {
+    "titulo": "Subministrament d’equips informàtics per a la transformació digital dels llocs de treball i serveis de suport tècnic especialitzat per al desplegament de noves eines i la capacitació dels usuaris",
+    "relevancia": "dudosa",
+    "motivo": "Equipos informáticos (lote 1) y soporte para migrar a la nube, desplegar herramientas ofimáticas y formar (lote 2); no consta desarrollo de software"
+  },
+  "1044:20651315": {
+    "titulo": "Gestió del Pla de Desenvolupament Comunitari Implica’t per Sant Josep.",
+    "relevancia": "no",
+    "motivo": "\"Desenvolupament\" se refiere a un plan de desarrollo comunitario (servicio social)"
+  },
+  "1044:20673841": {
+    "titulo": "Contratación de la prestación del servicio de soporte para el diseño, parametrización y configuración del registro de entrada de los datos de cada modelo tributario",
+    "relevancia": "dudosa",
+    "motivo": "Soporte para parametrizar y configurar la entrada de datos de modelos tributarios; el título no aclara si hay trabajo de software"
+  },
+  "1044:20707870": {
+    "titulo": "Servicio de desarrollo, implantación y dinamización del proyecto “Lotu Basauri” para el Ayuntamiento de Basauri.",
+    "relevancia": "dudosa",
+    "motivo": "\"Desarrollo e implantación\" del proyecto Lotu Basauri; el título no explica en qué consiste y el CPV es de enseñanza para jóvenes"
+  },
+  "1044:20711923": {
+    "titulo": "Servicios para la construcción y evolución del sistema de series temporales de métricas para el periodo 2026-2028",
+    "relevancia": "clara",
+    "motivo": "Construcción y evolución de un sistema de información de series temporales de métricas"
+  },
+  "1044:20733948": {
+    "titulo": "Suministros y servicios para el funcionamiento y mantenimiento de un sistema integral de contabilidad pública, de gestión de procesos electorales y de gestión del patrimonio del Ayuntamiento de Sant Joan Despí",
+    "relevancia": "dudosa",
+    "motivo": "Suministros y servicios para mantener un sistema de contabilidad, procesos electorales y patrimonio; no se distingue licencia, soporte o evolución"
+  },
+  "1044:20734005": {
+    "titulo": "sistema integral longitudinal de base empresarial (silbe)",
+    "relevancia": "dudosa",
+    "motivo": "El título solo nombra un sistema estadístico (SILBE); el CPV es 72 genérico y no se describe el trabajo"
+  },
+  "1044:20761853": {
+    "titulo": "Provisión de contenidos web en Lanbide.euskadi.eus",
+    "relevancia": "dudosa",
+    "motivo": "Provisión de contenidos para una web; no consta desarrollo web"
+  },
+  "1044:20773447": {
+    "titulo": "Contratación de suscripciones de Liferay utilizadas en la EHU tanto en el entorno productivo como en el no productivo",
+    "relevancia": "dudosa",
+    "motivo": "Suscripciones de Liferay; no consta desarrollo"
+  },
+  "1044:20777544": {
+    "titulo": "Implantación, configuración y mantenimiento de una plataforma de administración electrónica para el Parlamento Vasco",
+    "relevancia": "clara",
+    "motivo": "Implantación, configuración y mantenimiento de una plataforma de administración electrónica (solo CPV 48)"
+  },
+  "1044:20800319": {
+    "titulo": "Licencias Dynatrace, soporte y mantenimiento",
+    "relevancia": "dudosa",
+    "motivo": "Licencias Dynatrace con soporte y mantenimiento; no consta desarrollo"
+  },
+  "1044:20805523": {
+    "titulo": "Asistencia técnica para el desarrollo, seguimiento y evaluación del VIII Plan de Igualdad 2027-2030.",
+    "relevancia": "no",
+    "motivo": "\"Desarrollo\" se refiere a un plan de igualdad (asistencia técnica)"
+  },
+  "1044:20810345": {
+    "titulo": "Servicio de Secretaría Técnica para la atención, dinamización y gestión técnica y de apoyo para el desarrollo del Proyecto de la Casa de las Mujeres.",
+    "relevancia": "no",
+    "motivo": "\"Desarrollo\" se refiere al proyecto social de la Casa de las Mujeres"
+  },
+  "1044:20825462": {
+    "titulo": "Suministro para la suscripción anual de los productos software AUTODESK del Ayuntamiento de San Sebastián y demás entidades municipales",
+    "relevancia": "dudosa",
+    "motivo": "Suscripción anual de productos Autodesk; no consta desarrollo"
+  },
+  "1044:20825532": {
+    "titulo": "Servicio de mantenimiento, desarrollos evolutivos, actualizaciones y soporte y acompañamiento al usuario para Microsoft Dynamics 365 Business Central",
+    "relevancia": "clara",
+    "motivo": "Mantenimiento con desarrollos evolutivos y soporte de Microsoft Dynamics 365 Business Central"
+  },
+  "1044:20831508": {
+    "titulo": "Licitación para la adjudicación del contrato de servicio de mantenimiento, evolución y asesoramiento MS POWER BI",
+    "relevancia": "clara",
+    "motivo": "Mantenimiento y evolución de Microsoft Power BI"
+  },
+  "1044:20849582": {
+    "titulo": "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)",
+    "relevancia": "dudosa",
+    "motivo": "Analítica de rendimiento de webs, aplicaciones y tiendas en línea; es medición o marketing, sin desarrollo claro"
+  },
+  "1044:20858411": {
+    "titulo": "implantación del erp microsoft dynamics 365 business central",
+    "relevancia": "clara",
+    "motivo": "Implantación de un ERP (Microsoft Dynamics 365 Business Central)"
+  },
+  "1044:20858459": {
+    "titulo": "Desarrollo del Programa Talleres Educativos de Prevención de Adicciones en los centros educativos de Bilbao",
+    "relevancia": "no",
+    "motivo": "\"Desarrollo\" se refiere a talleres educativos de prevención de adicciones"
+  },
+  "1044:20881484": {
+    "titulo": "Suministro de la licencia del software para la realización y gestión de las copias de seguridad de los servidores municipales.",
+    "relevancia": "dudosa",
+    "motivo": "Licencia de software de copias de seguridad; no consta desarrollo"
+  },
+  "1044:20881531": {
+    "titulo": "El objeto de este acuerdo marco es establecer las características técnicas que deben regir la contratación del suministro de gases (puros, industriales, mezcla de gases) a presión, líquidos y sólidos criogénicos de alta pureza, incluidos los recipientes e instalaciones necesarios para el desarrollo de las actividades de investigación, análisis y docencia propias de la Universidad de Barcelona. En el suministro se incluye también la asistencia técnica correspondiente a la prestación del servicio y el mantenimiento periódico, preventivo y correctivo de las instalaciones, depósitos criogénicos y centrales de gases, así como la aportación de un sistema de telemedida y televigilancia (telemetría), sin ningún coste adicional en concepto de licencias o equivalentes. Los sistemas de control y seguridad por una empresa cualificada que garantice la calidad de los gases y líquidos y sólidos criogénicos, la seguridad y el correcto funcionamiento y control de las instalaciones, las centralitas y los elementos de seguridad asociados a estas instalaciones, de los diferentes centros y unidades de la Universidad de Barcelona, en las condiciones y con los criterios que se establecen en este pliego y en el pliego de prescripciones técnicas (PPT). El contrato de mantenimiento preventivo es obligatorio para cada una de las unidades e instalaciones que conforman el ámbito subjetivo del acuerdo marco y cada unidad lo firmará con uno de los proveedores homologados.",
+    "relevancia": "no",
+    "motivo": "Suministro de gases y líquidos criogénicos; \"desarrollo\" es de actividades de investigación"
+  },
+  "1044:20891246": {
+    "titulo": "Servicios de soporte y mantenimiento Forticare premium y otros servicios de suscripción para el hardware y software de los equipos de comunicaciones y seguridad Fortinet propiedad de AMVISA",
+    "relevancia": "dudosa",
+    "motivo": "Soporte y suscripciones de hardware y software de equipos Fortinet; es soporte TIC sin desarrollo"
+  },
+  "1044:20928171": {
+    "titulo": "Expedient 067-26 · Servei d’allotjament al núvol del servidor SALTO\nRelatiu a la contractació del servei d’allotjament al núvol del servidor SALTO de Reactivació Badalona, SA (REBASA), amb domicili al carrer Marcus Porcius, 1, polígon Les Guixeres, 08915 Badalona.",
+    "relevancia": "dudosa",
+    "motivo": "Alojamiento en la nube del servidor SALTO; no consta desarrollo"
+  },
+  "1044:20972005": {
+    "titulo": "Contrato de asistencia técnica al departamento de informática",
+    "relevancia": "dudosa",
+    "motivo": "Asistencia técnica al departamento de informática; no se describen las tareas"
+  },
+  "1044:20987032": {
+    "titulo": "Implantación y mantenimiento de herramientas informáticas de gestión de nóminas y personal de la institución del Ararteko",
+    "relevancia": "clara",
+    "motivo": "Implantación y mantenimiento de herramientas informáticas de nóminas y personal"
+  },
+  "1044:20997551": {
+    "titulo": "Servicios de Mantenimiento Evolutivo del Sistema Registro General de Aguas de la Agencia Vasca del Agua para el periodo 2026-2028",
+    "relevancia": "clara",
+    "motivo": "Mantenimiento evolutivo del sistema del Registro General de Aguas"
+  },
+  "1044:20997563": {
+    "titulo": "Se necesita comprar para la ampliación de la actual infraestructura de virtualitzación de ATL 4 unidades del servidor modelo DELL VSAN Ready Node R670",
+    "relevancia": "no",
+    "motivo": "Compra de cuatro servidores físicos Dell: hardware"
+  },
+  "1044:20997610": {
+    "titulo": "Suministro suscripciones para Productos Microsoft 2027.",
+    "relevancia": "dudosa",
+    "motivo": "Suscripciones de productos Microsoft; no consta desarrollo"
+  },
+  "1044:20997611": {
+    "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "relevancia": "dudosa",
+    "motivo": "Mantenimiento de equipos y aplicaciones; los lotes parecen de infraestructura, pero el título incluye aplicaciones"
+  },
+  "1044:20997613": {
+    "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+    "relevancia": "dudosa",
+    "motivo": "Soporte y mantenimiento de licencias CA-PLEX; no consta desarrollo"
+  },
+  "1044:20997632": {
+    "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+    "relevancia": "dudosa",
+    "motivo": "Suscripciones de software comercial de dictado (Invox); no consta desarrollo"
+  },
+  "1044:20997638": {
+    "titulo": "Execució de les obres del Projecte Constructiu més l’annex d’actualització de la Supressió del pas a nivell PN08 i la integració urbana i ampliació de l’estació d’Igualada de la línia Llobregat-Anoia. Obra civil, via, catenària i integració urbana. Clau: PC- FIB-22012.F1-L2 i AA-FIB-22012.F1-L2",
+    "relevancia": "no",
+    "motivo": "\"AA\" forma parte de la clave de un proyecto de obras ferroviarias, no es la sigla de IA"
+  },
+  "1044:20997641": {
+    "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+    "relevancia": "dudosa",
+    "motivo": "Plataforma GLPI en modalidad SaaS con licencias y soporte; no consta desarrollo"
+  },
+  "1044:20997661": {
+    "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+    "relevancia": "dudosa",
+    "motivo": "Suscripción de licencias de BIMcollab; no consta desarrollo"
+  },
+  "1044:20997668": {
+    "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+    "relevancia": "clara",
+    "motivo": "Sistema de clasificación documental con IA y chatbot web con IA generativa"
+  },
+  "1044:20997669": {
+    "titulo": "L’objecte del contracte és el lloguer de material d’infraestructura, equips d’il·luminació, així com el transport, muntatge, assistència tècnica i desmuntatge dels mateixos per al desenvolupament dels diferents actes que organitza el Reial Monestir de Santa Maria de Pedralbes.",
+    "relevancia": "no",
+    "motivo": "Alquiler de material y equipos para actos culturales; \"desenvolupament\" es de los actos"
+  },
+  "1044:20997672": {
+    "titulo": "L'objecte d'aquest Plec consisteix en establir els pactes i condicions definidors dels drets i obligacions que regeixen la preparació, adjudicació, desenvolupament, efectes i extinció del contracte del servei analític de suport al laboratori d'Aigües de Mataró SA, laboratori municipal.",
+    "relevancia": "no",
+    "motivo": "Servicio analítico de laboratorio; \"desenvolupament\" es del contrato"
+  },
+  "1044:20997673": {
+    "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+    "relevancia": "no",
+    "motivo": "Trabajos documentales de anonimización de resoluciones; el objeto no incluye software"
+  },
+  "1044:20997703": {
+    "titulo": "Suministro de alimentos no perecederos para el programa de desayunos saludables e higiene bucodental en población infantil. Expediente 44/2026 (A/SUM-042476/2026).",
+    "relevancia": "no",
+    "motivo": "Suministro de alimentos; \"desarrollo\" es de un programa de desayunos"
+  },
+  "1044:20997715": {
+    "titulo": "Evolució i renovació i manteniment i explotació de l’actual plataforma multicanal d’atenció ciutadana (PMAC) de l’Ajuntament de Barcelona, amb mesures de contractació pública sostenible",
+    "relevancia": "clara",
+    "motivo": "Evolución, renovación y mantenimiento de la plataforma multicanal de atención ciudadana"
+  },
+  "1044:20997733": {
+    "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+    "relevancia": "dudosa",
+    "motivo": "Renovación de suscripciones Red Hat; no consta desarrollo"
+  },
+  "1044:20997736": {
+    "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+    "relevancia": "dudosa",
+    "motivo": "Oficina técnica para planificar y seguir proyectos web; no consta desarrollo propio"
+  },
+  "1044:20997780": {
+    "titulo": "Contracte de serveis per a la direcció de les obres del conjunt format pel projecte base i l’annex d’actualització de la millora integral. Eixamplament i afermat. Camí de Térmens a Bellvís. PK 0+000 al 6+480. Térmens – Bellvís. Clau: PC-CAL-18031 i AA-CAL-18031",
+    "relevancia": "no",
+    "motivo": "\"AA\" forma parte de la clave de un proyecto de carreteras, no es la sigla de IA"
+  },
+  "1044:20997797": {
+    "titulo": "Contrato de servicios para gestión, creación de contenidos y dinamización digital de las webs y redes sociales de la Dirección de Cohesión Social.",
+    "relevancia": "dudosa",
+    "motivo": "Gestión, contenidos y dinamización de webs y redes sociales; no consta desarrollo web"
+  },
+  "1044:20997798": {
+    "titulo": "AMT-2027-0017: Servicio de evolución, mantenimiento y soporte técnico especializado del sistema de gestión de toponímia.",
+    "relevancia": "clara",
+    "motivo": "Evolución, mantenimiento y soporte del sistema de gestión de toponimia"
+  },
+  "1044:20997799": {
+    "titulo": "AB-ASS1-26-071. Servicio de soporte de segundo nivel de las aplicaciones informáticas gestionadas en él Área Sanitario de Santiago de Compostela y Barbanza",
+    "relevancia": "dudosa",
+    "motivo": "Soporte de segundo nivel de aplicaciones informáticas; no consta desarrollo"
+  },
+  "1044:20997806": {
+    "titulo": "Contratación de los servicios de dinamización, mantenimiento informático y servicio de helpdesk de la Plataforma de Simbiosis Industrial de Cataluña.",
+    "relevancia": "dudosa",
+    "motivo": "Dinamización, mantenimiento informático y helpdesk de una plataforma; no consta si el mantenimiento es evolutivo"
+  },
+  "643:20715790": {
+    "titulo": "Servicios para la definición, implementación e implantación de un sistema de gestión de la demanda TIC centralizado único para toda la Conselleria de Sanidad, basado en JIRA SERVICE MANAGEMENT, incluyendo el suministro de\r\nlicencias",
+    "relevancia": "clara",
+    "motivo": "Definición, implementación e implantación de un sistema de gestión de la demanda TIC sobre Jira Service Management"
+  },
+  "643:20780396": {
+    "titulo": "S.E.O. Suscripción en Cloud de Oracle OCI",
+    "relevancia": "dudosa",
+    "motivo": "Suscripción a servicios en la nube de Oracle (OCI); no consta desarrollo"
+  },
+  "643:20787996": {
+    "titulo": "Servicio de publicación de ofertas de trabajo y búsqueda en base de datos de candidatos a través de portal de empleo para ASEPEYO",
+    "relevancia": "no",
+    "motivo": "Publicación de ofertas y búsqueda de candidatos en un portal de empleo: servicio de selección, no de software"
+  },
+  "643:20807020": {
+    "titulo": "Renovación del sistema de seguridad perimetral (firewall)",
+    "relevancia": "dudosa",
+    "motivo": "Renovación de un firewall con CPV de software de seguridad; no se distingue equipo de licencia"
+  },
+  "643:20815627": {
+    "titulo": "Suministro de electricidad para el Centro de Desarrollo de Tecnologías de Cubillos del Sil de la Fundación Ciudad de la Energía-CIUDEN, F.S.P.",
+    "relevancia": "no",
+    "motivo": "Suministro eléctrico; \"Desarrollo\" forma parte del nombre del centro"
+  },
+  "643:20867653": {
+    "titulo": "Servicios mantenimiento, actualización y soporte de los sistemas EUROCOP y subsistemas de la policía local de Eivissa.",
+    "relevancia": "dudosa",
+    "motivo": "Mantenimiento, actualización y soporte de los sistemas EUROCOP; no consta si hay desarrollo evolutivo"
+  },
+  "643:20906179": {
+    "titulo": "Renovación de 15 Licencias Toad For Oracle Xpert Edition",
+    "relevancia": "dudosa",
+    "motivo": "Renovación de licencias Toad for Oracle; no consta desarrollo"
+  },
+  "643:20906309": {
+    "titulo": "Suministro de una herramienta software para el sistema de facturación del Hospital Central de la Defensa (HCD), en el marco del Sistema de Información de Sanidad del Ministerio de Defensa (SISANDEF).",
+    "relevancia": "dudosa",
+    "motivo": "Suministro de una herramienta software de facturación; no se distingue licencia de implantación o desarrollo"
+  },
+  "643:20935265": {
+    "titulo": "Herramienta Para Automatización De Soporte Técnico Tic En Puestos De Trabajo",
+    "relevancia": "dudosa",
+    "motivo": "Herramienta para automatizar el soporte TIC; no se distingue licencia de implantación o desarrollo"
+  },
+  "643:20957105": {
+    "titulo": "Servicio de evaluación y mejora de los procesos TI corporativos para la Administración Judicial",
+    "relevancia": "dudosa",
+    "motivo": "Evaluación y mejora de procesos de TI: consultoría TIC, no consta desarrollo"
+  },
+  "643:20983325": {
+    "titulo": "Mantenimiento y Soporte Licencias SAP on PREM y Suscripción RISE para Enaire",
+    "relevancia": "dudosa",
+    "motivo": "Mantenimiento y soporte de licencias SAP y suscripción RISE; no consta desarrollo"
+  },
+  "643:21008227": {
+    "titulo": "Servicio de actualización del sistema de control  BMS existente en las instalaciones del edificio Marie Curie en el campus de Sant Joan d'Alacant de la Universidad Miguel Hernández de Elche",
+    "relevancia": "dudosa",
+    "motivo": "Actualización del sistema de control BMS de un edificio, con CPV 72; no se distingue software de instalación"
+  },
+  "643:21008597": {
+    "titulo": "Servicio de gestión y ordenación documental",
+    "relevancia": "no",
+    "motivo": "Gestión y ordenación documental; el objeto no incluye software"
+  },
+  "643:21008927": {
+    "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "relevancia": "dudosa",
+    "motivo": "Mantenimiento de VIDsigner y de la aplicación Evalos 8; no consta si es evolutivo"
+  },
+  "643:21009348": {
+    "titulo": "Contrato de suministro de Gasóleo C para la calefacción de la sede principal de la Agencia Española de Cooperación Internacional para el Desarrollo (AECID).",
+    "relevancia": "no",
+    "motivo": "Suministro de gasóleo; \"Desarrollo\" forma parte del nombre de la AECID"
+  },
+  "643:21009357": {
+    "titulo": "Servicio prueba de concepto de la plataforma virtualizacion tarjetas sin contacto (tsc)",
+    "relevancia": "dudosa",
+    "motivo": "Prueba de concepto de una plataforma de virtualización de tarjetas; no se aclara si incluye desarrollo"
+  },
+  "643:21009359": {
+    "titulo": "[UT4] Servicio sanitario y de ambulancias necesario para la realización de las pruebas de capacidad aeróbica del personal adscrito al servicio de extinción de incendios forestales, prevención y otras labores complementarias de bomberos forestales de la CAM. 2026-2029, cofinanciable con el Fondo Europeo Agrícola de Desarrollo Rural (FEADER)",
+    "relevancia": "no",
+    "motivo": "Servicio sanitario y de ambulancias; \"Desarrollo\" es del fondo FEADER"
+  },
+  "643:21009366": {
+    "titulo": "Servicios de Soporte para evaluación de proveedores",
+    "relevancia": "dudosa",
+    "motivo": "Soporte para evaluar proveedores con CPV 72600000; el título no aclara si es un servicio informático"
+  },
+  "643:21009380": {
+    "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "relevancia": "dudosa",
+    "motivo": "Sobre todo equipos informáticos, pero el lote 4 es una licencia de AutoCAD LT; no consta desarrollo"
+  },
+  "643:21009388": {
+    "titulo": "Suministro de carpintería exterior del Centro Cívico de Costa Teguise, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER) en el marco del Programa Plurirregional de España 2021-2027 dentro de la Estrategia de Desarrollo Integrado Local (Plan Edil). Tramitación anticipada.",
+    "relevancia": "no",
+    "motivo": "Suministro de carpintería; \"Desarrollo\" es del fondo FEDER y de su estrategia"
+  },
+  "643:21009401": {
+    "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+    "relevancia": "dudosa",
+    "motivo": "Aplicación de recursos humanos y nóminas A3NNUVA en SaaS con mantenimiento; no consta desarrollo"
+  },
+  "643:21009456": {
+    "titulo": "El objeto del presente contrato es la contratación del espectáculo itinirante \"ANGEL MICE\" de la compañía CARDINALI EVENTI, que se llevará a cabo en el desarrollo de la Cabalgata de Reyes el día 5 de enero de 2027desde las 18:30 horas por las calles del Distrito 1 - Centro - de Valladolid que se determine por la FMC.",
+    "relevancia": "no",
+    "motivo": "Espectáculo itinerante; \"desarrollo\" es de la cabalgata"
+  },
+  "643:21009461": {
+    "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+    "relevancia": "dudosa",
+    "motivo": "Tres licencias de Autodesk con soporte; no consta desarrollo"
+  },
+  "643:21009488": {
+    "titulo": "Suministro, instalación y puesta en funcionamiento de un equipo quirúrgico robotizado para el Hospital Medina del Campo, financiado con Fondos Europeos de Desarrollo Regional en el marco del \"Programa Castilla y León FEDER 2021-2027\"",
+    "relevancia": "no",
+    "motivo": "Equipo quirúrgico robotizado; \"Desarrollo\" es del fondo FEDER"
+  },
+  "643:21009495": {
+    "titulo": "Suministro de Licencia de Usuario Final Campus con cobertura de servicios de mantenimiento y\r\nsoporte del Software Científico MathWorks Campus-Wide Full Suite y MATLAB Academic Online Training Suite.",
+    "relevancia": "dudosa",
+    "motivo": "Licencia Campus de MathWorks con soporte; no consta desarrollo"
+  },
+  "643:21009534": {
+    "titulo": "OC-B-26003; 51.848/26 Sustitución de los sistemas de contención existentes para adaptarlos a la O.C. 35/2014 sobre criterios de aplicación de los sistemas de contención de vehículos, en la carretera B-20, entre los PP.KK. 17+051 y 21+342. Provincia de Barcelona. 33-B-50205.",
+    "relevancia": "no",
+    "motivo": "Obra de carreteras; \"aplicación\" es de criterios técnicos de contención"
+  },
+  "643:21009543": {
+    "titulo": "Servicio informático para la gestión del espacio de datos BIFAP (Base de Datos para la Investigación Farmacoepidemiológica en el Ámbito Público) para la Agencia Española de Medicamentos y Productos Sanitarios.",
+    "relevancia": "dudosa",
+    "motivo": "Explotación de la base de datos BIFAP, tareas de ETL y soporte al entorno OMOP; el título no aclara si hay desarrollo de software"
+  },
+  "643:21009551": {
+    "titulo": "Organización y desarrollo integral de la Media Maratón Cáceres Patrimonio de la Humanidad, ejercicios 2027",
+    "relevancia": "no",
+    "motivo": "Organización de una carrera; \"desarrollo\" es del evento"
+  },
+  "643:21009579": {
+    "titulo": "Contratación del suministro, instalación, integración, configuración, y puesta en marcha, para pruebas y demostración de funcionamiento, de un sistema de seguimiento y monitorización marítima destinado a la reserva marina y de interés pesquero de las Islas Columbretes (Castellón), financiado con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA),",
+    "relevancia": "dudosa",
+    "motivo": "Suministro e integración de un sistema de monitorización marítima con CPV 48; no se distingue software de equipos"
+  },
+  "643:21009580": {
+    "titulo": "Contrato de servicio de desarrollo y ejecución del programa de gestión de las herramientas de comunicación y difusión para el centro de Innovación Social, La Noria, que abarca las unidades organizativas de Innovación Social: Atención al Despoblamiento, la Oficina de Atención Social y el propio Centro de Innovación Social -La Noria-.",
+    "relevancia": "dudosa",
+    "motivo": "Gestión de herramientas de comunicación, con CPV 72413000 (diseño de sitios web); el título no concreta la parte web"
+  },
+  "643:21009589": {
+    "titulo": "Subministrament d'una aplicació informàtica per a la gestió tributària, recaptació voluntària i inspecció de l'Impost sobre l'Increment de Valor dels Terrenys de Naturalesa Urbana, l'Impost sobre Construccions, Instal·lacions i Obres, sancions de trànsit i taxes i preus públics.",
+    "relevancia": "dudosa",
+    "motivo": "Suministro de una aplicación de gestión tributaria, con CPV 48 y 72; no se distingue licencia de implantación o desarrollo"
+  },
+  "643:21009612": {
+    "titulo": "Suministro, instalación, integración y puesta en servicio de las soluciones de territorio inteligente, proactivo y saludable (TIPS)- PLAN TIPS \"CORIA DEL RIO AVANZA\" PAI EDIL, en cinco lotes, a adjudicar por procedimiento abierto sujeto a regulación armonizada.",
+    "relevancia": "dudosa",
+    "motivo": "Contrato mixto de territorio inteligente; el lote 5 es una plataforma de gestión urbana y hay CPV 72263000, pero otros lotes son equipos"
+  },
+  "643:21009614": {
+    "titulo": "Contrato de servicios para el desarrollo de un programa de consultoría y asesoramiento especializado en segunda oportunidad empresarial",
+    "relevancia": "no",
+    "motivo": "Consultoría sobre segunda oportunidad empresarial; \"desarrollo\" es del programa"
+  },
+  "643:21009622": {
+    "titulo": "Organización y realización de un programa intensivo de inmersión lingüística en inglés en España para 2.400 alumnos seleccionados por el Ministerio de Educación, Formación Profesional y Deportes durante el verano de 2027",
+    "relevancia": "no",
+    "motivo": "Programa de inmersión en inglés; \"desarrollo\" es del programa"
+  },
+  "643:21009623": {
+    "titulo": "Suministro e instalación de paneles fonoabsorbentes en el Salón 2  del Centro Cívico de Costa Teguise, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER) en el marco del Programa Plurirregional de España 2021-2027 dentro de la Estrategia de Desarrollo Integrado Local (Plan Edil)",
+    "relevancia": "no",
+    "motivo": "Suministro de paneles fonoabsorbentes; \"Desarrollo\" es del fondo FEDER y de su estrategia"
+  },
+  "643:21009630": {
+    "titulo": "Londres - Linea Internet Fibra y Firewall Protección de Red",
+    "relevancia": "no",
+    "motivo": "Línea de internet por fibra y firewall de red: conectividad y protección de red"
+  },
+  "643:21009671": {
+    "titulo": "Servicio de inteligencia comercial para la búsqueda activa de inversores y captación de proyectos de inversión chinos, a través del establecimiento de una antena de representación en destino, así como la organización de misiones directas e inversas hacia y desde el país.",
+    "relevancia": "no",
+    "motivo": "Captación de inversores y misiones comerciales; el CPV 72221000 no se corresponde con un objeto de software"
+  },
+  "643:21009694": {
+    "titulo": "Establecimiento de un Sistema de Clasificación Propio para la homologación de proveedores de servicios de ingeniería, arquitectura, consultoría, asistencia técnica e inspección, enfocados a la cobertura de las necesidades que puedan surgir para el desarrollo de las actividades de planificación, diseño de la Empresa Malagueña de Transportes, S.A.M.",
+    "relevancia": "no",
+    "motivo": "Homologación de proveedores de ingeniería y arquitectura; \"desarrollo\" es de actividades de planificación"
+  },
+  "643:21009714": {
+    "titulo": "Adquisición de un Sistema de Inteligencia Artificial Generativa.",
+    "relevancia": "dudosa",
+    "motivo": "El título dice sistema de IA generativa, pero los CPV son de equipos; puede ser hardware, software o ambos"
+  },
+  "643:21009769": {
+    "titulo": "SRA - Contratación de un Sistema EDR y trazabilidad del dato para el Ayto. de Algeciras",
+    "relevancia": "dudosa",
+    "motivo": "Sistema EDR y trazabilidad del dato, con CPV de implantación de software; no se distingue licencia de servicio"
+  },
+  "643:21009773": {
+    "titulo": "Suministro e instalación del sistema de megafonía.",
+    "relevancia": "no",
+    "motivo": "Suministro e instalación de megafonía: equipos, aunque el CPV sea 48952000"
+  },
+  "643:21009788": {
+    "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+    "relevancia": "dudosa",
+    "motivo": "Licencia de Signals ChemDraw con soporte; no consta desarrollo"
+  },
+  "643:21009807": {
+    "titulo": "El objeto del presente contrato es la contratación del espectáculo itinerante \"Cortejos Reales\" de Carrozas Álvarez, S.L., que se llevará a cabo en el desarrollo de la Cabalgata de Reyes el día 5 de enero de 2027, desde las 18:30 horas por las calles del Distrito 1 - Centro - de Valladolid, que se determine por la FMC.",
+    "relevancia": "no",
+    "motivo": "Espectáculo de carrozas; \"desarrollo\" es de la cabalgata"
+  },
+  "643:21009809": {
+    "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+    "relevancia": "dudosa",
+    "motivo": "Licencias DocuWare y bolsa de horas técnicas; no se aclara si las horas incluyen desarrollo"
+  },
+  "643:21009873": {
+    "titulo": "Contrato mixto relativo a los servicios y a los suministros necesarios de apoyo logístico a la organización y desarrollo de actividades de la Delegación de Cultura",
+    "relevancia": "no",
+    "motivo": "Apoyo logístico a actividades culturales; \"desarrollo\" es de las actividades"
+  },
+  "643:21009879": {
+    "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+    "relevancia": "dudosa",
+    "motivo": "Plataforma para clubs de lectura virtuales y licencias de ebooks; no se distingue suscripción de implantación o desarrollo"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "expediente": "0098-26",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [
+    "Pliego de cláusulas administrativas del SDA, citado por cláusulas en la invitación (no es el fichero PCAP.pdf). Hace falta para la forma de pago (plazo de pago, cláusula 32), las penalidades (cláusula 33) y la anormalidad de ofertas (cláusula 17.5).",
+    "Cuadro de características, apartado F (citado en la invitación, punto 12, para los criterios de adjudicación). Hace falta para comprobar el baremo y el total de puntos.",
+    "Documentación del SDA TIC2/21-CC / SDA de la GV (citada en la invitación, puntos 12 y 16, y en el ANUNCIO, página 1). Hace falta para el procedimiento de la oferta (características del procedimiento, documentación de subcontratación) y para confirmar la anormalidad."
+  ],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Pliego de Cláusulas Administrativas Particulares (PCAP general) del SDA TIC2/21-CC. La invitación remite a sus cláusulas 11.2, 17.2, 17.3, 17.4, 17.5, 19.1, 19.2, 23, 26, 27, 31, 32, 33 y 34.",
+        "necesario_para": [
+          "cuanto_pagan.forma_pago",
+          "cuanto_pagan.duracion",
+          "baremo.anormalidad",
+          "baremo.total_puntos"
+        ]
+      },
+      {
+        "documento": "Cuadro de Características (apartado F), citado en la invitación para los criterios de adjudicación (PCAP p.3).",
+        "necesario_para": [
+          "baremo.anormalidad",
+          "baremo.total_puntos"
+        ]
+      },
+      {
+        "documento": "Sistema Dinámico de Adquisición TIC2/21-CC (Lote 4) y su documentación, citado en PCAP p.2 y ANUNCIO p.3, que es el marco de la contratación.",
+        "necesario_para": [
+          "organo_contratacion",
+          "cpv"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": []
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): La invitación (PCAP p.1) identifica como órgano de contratación a CACSA. El Documento de Pliegos (ANUNCIO p.1) indica como «Entidad Adjudicadora» a la Conselleria de Economía, Hacienda y Administración Pública - Central de Compras de la Generalitat Valenciana, y solo cita a CACSA como «Organismo destinatario». El ATOM nombra como órgano a la Dirección General de la CACSA. Los documentos nombran órganos distintos y no hay documento que aclare la delegación; el SDA TIC2/21-CC no se ha recibido.",
+      "extractor: La invitación (PCAP p. 1) y la firma (PCAP p. 5) señalan a CACSA como órgano de contratación. El ANUNCIO (p. 1-2) indica como «Entidad Adjudicadora» la Conselleria de Economía, Hacienda y Administración Pública - Central de Compras de la Generalitat Valenciana, con «Tipo de Entidad Adjudicadora: Órgano de Contratación». No consta una delegación expresa. Se toma el valor de la invitación."
+    ],
+    "cpv": [
+      "verificador (dudoso): ANUNCIO p.1 y el ATOM (ItemClassificationCode) listan 30200000 y 48000000, como recoge la ficha. Sin embargo, la invitación (PCAP p.2, apartado 3.2) dice «El código de CPV es el 48000000-8», sin mencionar el 30200000. Los documentos se contradicen y la ficha recoge la versión del Documento de Pliegos."
+    ],
+    "que_piden": [
+      "verificador (dudoso): El objeto (Veeam: renovación de soporte y suscripción; 5 licencias Microsoft VDA; Lote 4 del SDA TIC2/21-CC) coincide con PCAP pp.1-2, 6-8. Pero la invitación se contradice sobre el VDA: en la tabla de objeto (p.1) y en 2.1.2 (p.8, «Se renovarán 5 suscripciones», «Tipo de contrato: Renovación») figura como renovación, mientras que el texto de 3.1 (p.1), el 2.1.2 (encabezado de p.8) y el PPT (p.6) lo llaman «adquisición». La ficha recoge «adquisición» y a la vez dice «Se contrata el producto ya existente», con lo que es internamente incoherente."
+    ],
+    "cuanto_pagan.duracion": [
+      "verificador (dudoso): Las fechas de cada suscripción coinciden con PCAP p.3 (Veeam Enterprise 1/1/2027-31/12/2027; Production Support 22/1/2027-21/1/2028; VDA 1/4/2027-31/3/2028), con PCAP p.8 y con ANUNCIO p.1 (1 año). Pero PCAP p.8 (2.1.2) indica también «Duración del contrato de tres años» para el nuevo contrato Open Value de Microsoft. La ficha no lo recoge y no queda claro si la duración del contrato es 1 año o 3. La cláusula 17.4 del PCAP general no se ha recibido.",
+      "extractor: Se toma 1 año (PCAP p. 3 y ANUNCIO p. 1). Pero el PCAP p. 8 indica para la licencia Microsoft VDA un «Duración del contrato de tres años» con nuevo Open Value y facturación anual. No queda claro si el objeto es de 1 año o de 3."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Lo que recoge la ficha coincide con PCAP p.4 (facturación mensual parcial tras recepción conforme; transferencia; facturación electrónica en la Sede de CACSA, trámite «Entrada y Registro de Facturas») y con PCAP p.9 (documentación digital al responsable del departamento de sistemas). Pero falta una condición de pago: el plazo de pago no figura en la invitación. El régimen de facturación remite a la cláusula 32 del PCAP general, que no se ha recibido. Además, PCAP p.9 remite a «el apartado» sin indicar cuál (referencia vacía).",
+      "extractor: Plazo de pago no consta en la invitación. La cláusula 32 del PCAP del SDA no está en la carpeta (documentacion.faltan)."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): La ficha tiene null. Los documentos sí indican 100 (PCAP p.4, X=100; ANUNCIO p.3, ponderación 100; ATOM WeightNumeric 100), pero el valor no está en la ficha, y un null no puede ser correcto. El Cuadro de Características (apartado F) no se ha recibido.",
+      "extractor: El documento no declara un total de puntos. Solo fija X=100 como máximo de puntos para la oferta más baja (PCAP p. 4) y la ponderación 100 del criterio (ANUNCIO p. 3). Se deja en null."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): La ficha tiene null. Ninguna de las páginas recibidas (PCAP pp.1-11, ANUNCIO pp.1-3, ATOM) menciona criterios de anormalidad, ofertas desproporcionadas o temerarias. El dato debería estar en la cláusula 17.5 del PCAP general y en el apartado F del Cuadro de Características, que no se han recibido.",
+      "extractor: La invitación no contiene régimen de ofertas anormalmente bajas. Remite a la cláusula 17.5 del PCAP del SDA, que no está en la carpeta."
+    ],
+    "baremo.formula_precio": [
+      "extractor: La fórmula se transcribe del texto del PCAP p. 4 y se compara con la imagen de la página: en la imagen aparecen guiones entre PL y OVE/OME (PL – OVE / PL – OME). No queda claro el agrupamiento de la fracción (si es (PL – OVE)/(PL – OME) o PL – (OVE/PL) – OME). Se transcribe literal. No aparecen umbrales por número de ofertas, exclusiones de medias ni plazos de justificación de ofertas anormales en la invitación; tampoco constan en el ANUNCIO. Puede que estén en la cláusula 17.5 del PCAP del SDA, que no está en la carpeta."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: La hora 14:00 aparece en el ANUNCIO p. 2 («Hasta el 09/12/2026 a las 14:00») y en el registro ATOM (EndDate 2026-12-09, EndTime 14:00:00), sin zona horaria declarada. La invitación (punto 5) solo dice «El indicado en la invitación», sin fecha. Se toma la hora peninsular del ANUNCIO sin convertir."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Órgano de contratación: la invitación (PCAP p.1) y el ATOM dan como órgano a CACSA (Dirección General de la Ciudad de las Artes y de las Ciencias S.A.), mientras que el Documento de Pliegos (ANUNCIO p.1) da como entidad adjudicadora a la Conselleria de Economía, Hacienda y Administración Pública - Central de Compras de la Generalitat Valenciana.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "CPV: la invitación (3.2) dice que el CPV es 48000000-8, mientras que el Documento de Pliegos y el ATOM listan además 30200000 (Equipo y material informático).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Microsoft VDA: el objeto se llama «adquisición» en PCAP p.1 (3.1), p.6 (objeto del PPT) y p.8 (encabezado 2.1.2), pero se describe como «renovación» en la tabla de objeto (p.1, Tipo de contrato: Renovación) y en el propio 2.1.2 (p.8: «Se renovarán 5 suscripciones», «Tipo de contrato: Renovación»).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "Duración: el PCAP p.8 indica «Duración del contrato de tres años» para el nuevo contrato Open Value de Microsoft, mientras que el resto del expediente (PCAP p.1 y p.3, ANUNCIO p.1, ATOM) fija 1 año.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Redondeo en la tabla económica: las líneas de IVA suman 1.768,30 € (265,65 + 236,77 + 1.265,88), frente al total declarado de 1.768,31 €; las líneas con IVA suman 10.188,80 €, frente al total declarado de 10.188,81 €. Diferencia de 0,01 €.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Referencia vacía: el PCAP p.9 (4. Condiciones de entrega) dice «tal como se indica en el apartado» y no indica cuál.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    }
+  ]
+}

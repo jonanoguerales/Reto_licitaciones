@@ -1,0 +1,137 @@
+{
+  "expediente": "PcPG/2026/829652",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "ANUNCIO en PDF (publicación en el perfil del contratante)",
+        "necesario_para": [
+          "expediente",
+          "enlace",
+          "fecha_publicacion",
+          "cierre.fecha_hora"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "Informe justificativo de necesidad e idoneidad (citado en PCAP p.3 apartado 2.5 y en PCAP p.13 apartado 31.3)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "expediente": [
+      "verificador (dudoso): El identificador PcPG/2026/829652 solo consta en ANUNCIO_ATOM (ContractFolderID). Los PDF usan la referencia «Ref. Expediente: AMT-2027-0009» (PCAP p.1; ANEXOS p.15 y p.17). Como el dato solo aparece en el registro, no puede ser correcto. Documentos no contradicen el dato, pero no lo respaldan."
+    ],
+    "organo_contratacion": [
+      "verificador (dudoso): El nombre coincide en PCAP p.1 y ANEXOS p.19 (AMTEGA como órgano). Sin embargo, el PCAP (apartado 34.2, p.13) identifica como órgano de contratación a «la persona titular de la dirección» de la Agencia, y la RECTIFICACION firma la resolución con la fórmula «P.D.» (por delegación). La ficha no aclara ni la delegación ni la persona titular, por lo que el dato es ambiguo.",
+      "extractor: El PCAP (p. 1) y el ATOM dan el mismo órgano con distinto nombre (ATOM: AMTEGA). Las firmas del PPT (p. 7) y de la RECTIFICACION (p. 1) van «P.D.» (Resolución del 21/10/2022); los documentos no identifican el órgano delegante. Se anota aquí; no hay delegación de órgano de contratación expresa."
+    ],
+    "enlace": [
+      "verificador (dudoso): La URL https://www.contratosdegalicia.gal/licitacion?N=829652 solo consta en ANUNCIO_ATOM (/entry/link/@href) y en documentos.json (inventario). Ningún PDF la contiene: el PCAP p.2 solo cita la plataforma general (contratosdegalicia.gal/) y los hipervínculos de los PDF son códigos CSV. Sin respaldo de PDF no puede ser correcto, y el anuncio en PDF no se ha recibido.",
+      "extractor: Solo lo respalda el ANUNCIO_ATOM (link/@href). El PCAP (p. 2, apartado 1.7) da solo la raíz de la plataforma, sin el identificador N=829652."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): 2026-11-24 consta solo en ANUNCIO_ATOM (IssueDate del perfil del contratante). Ningún PDF recoge la fecha de publicación. La fecha de la RECTIFICACION (24-11-2026) es la de la corrección de la resolución, no la de publicación del anuncio, por lo que no sirve de respaldo. El anuncio en PDF no se ha recibido.",
+      "extractor: Solo lo respalda el ANUNCIO_ATOM (IssueDate 2026-11-24, también updated). Los pliegos no declaran fecha de publicación; la fecha de firma de la RECTIFICACION (24-11-2026) no es la de publicación."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "verificador (dudoso): Los documentos PDF dan 24.000,00 € sin IVA: PCAP p.1, p.2 (apartado 2.1), p.3 (valor estimado 2.4 y desglose 2.5) y RECTIFICACION p.1. El IVA 5.040 € (21 %) cuadra. Sin embargo, ANUNCIO_ATOM declara TaxExclusiveAmount = 29040, que es la cifra con IVA, y su resumen indica «Importe: 29040.00». Los documentos se contradicen entre sí y la ficha recoge el valor de los PDF, por lo que es dudoso. El EstimatedOverallContractAmount del ATOM (24000) sí coincide. La RECTIFICACION solo corrige el párrafo de recursos de la resolución; no cambia importes.",
+      "extractor: Conflicto de registros: los pliegos dan 24.000,00 € sin IVA (PCAP pp. 1-3, RECTIFICACION p. 1). El ATOM (TaxExclusiveAmount) y el listado (pbl_sin_iva) dan 29.040 €, que es el importe con IVA según los pliegos. Se usa el valor de los pliegos, con más apoyo."
+    ],
+    "cuanto_pagan.importe_con_iva": [
+      "verificador (dudoso): Los PDF dan 29.040,00 € con IVA (PCAP p.1, p.3 apartado 2.3; RECTIFICACION p.1), y 24.000 × 1,21 = 29.040 €. Pero ANUNCIO_ATOM asigna la cifra 29040 al campo sin IVA (TaxExclusiveAmount) y su resumen dice «Importe: 29040.00» sin precisar IVA. Hay una contradicción documental sobre esa misma cifra, así que el dato es dudoso.",
+      "extractor: Los pliegos dan 29.040,00 € con IVA (PCAP pp. 1, 3). El ATOM no lo declara como con IVA (su resumen indica «Importe: 29040.00» y el listado tiene pbl_con_iva null). Además, el reparto por anualidades del PCAP (p. 4, apartado 3) es 3 × 9.680 € = 29.040 €, es decir, con IVA, mientras el precio unitario es 8.000 € anuales sin IVA (PCAP p. 3)."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Lo que la ficha recoge es correcto: 3 facturas por anualidad, importe = unidades × precio unitario sin IVA (PCAP p.9-10, apartado 21.2), SEF tras conformidad, pago en 30 días desde la aprobación de la conformidad con intereses de demora, factura en 30 días desde la entrega, y memoria del apartado 22.1 con la última factura (PCAP p.53-54, ANEXOS p.19). Pero omite condiciones: (1) la adjudicación queda sometida a la condición suspensiva de existencia de crédito adecuado y suficiente en cada ejercicio (Hoja apartado 5.1, PCAP p.4), que condiciona el pago de las anualidades; (2) el apartado 26.1 (PCAP p.12) prevé retener la última factura si no se presenta la memoria, y penalizar en 1 mes con el importe de esa factura (tope del 10 % del precio inicial sin IVA), mientras la ficha solo dice «conlleva penalidades». Además, el reparto por anualidades del apartado 3 (PCAP p.4: 9.680 € por año, 29.040 € en total) es con IVA y no se indica, frente a la factura sin IVA de 8.000 € anuales (PCAP p.3).",
+      "extractor: Hay dos plazos de 30 días distintos que cuentan desde hechos diferentes: el de pago (desde la aprobación de la conformidad, PCAP p. 53, 9.14) y el de presentación de la factura (desde la entrega, PCAP p. 53; o desde la conformidad, PCAP p. 54). El apartado «Pago del precio» de la Hoja de especificaciones (p. 9) solo fija las tres facturas."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): La ficha tiene valor null, así que el dato no está recogido. El PCAP p.5 (apartado 8.1.1) indica una puntuación de 100 para el único criterio, pero el campo no se ha rellenado y no puedo confirmarlo como valor de la ficha.",
+      "extractor: El PCAP (p. 5, 8.1.1) da 100 puntos para el único criterio, pero no declara un total. Se deja null; el validador usa 100 solo para comprobar la suma."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): PCAP p.7 (apartado 13.1) fija las 14:00 horas, pero remite «al día indicado en la publicación oficial». Ningún PDF da la fecha 2026-12-11; solo ANUNCIO_ATOM (EndDate y EndTime). El anuncio en PDF no se ha recibido, así que la fecha es dudosa. El ATOM no declara zona horaria, y no se ha calculado la fecha a partir de plazos.",
+      "extractor: La hora (14:00) figura en el PCAP (p. 7, apartado 13.1), que remite al «día indicado en la publicación oficial»; el día (11/12/2026) solo consta en el ANUNCIO_ATOM, y no hay anuncio en PDF. El ATOM no declara zona horaria: no se ha convertido. El listado repite los mismos datos y no es una comprobación independiente."
+    ],
+    "titulo": [
+      "extractor: No hay anuncio en PDF; se usa la denominación de la portada del PCAP (p. 1). El ANUNCIO_ATOM antepone a ese título el código «AMT-2027-0009:», que los pliegos solo usan como referencia interna del expediente."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: La vigencia de 3 años corre desde la activación (PCAP p. 7, 16.1), no desde el 1 de enero de 2027. Las anualidades se citan como 2027, 2028 y 2029 (PCAP p. 4; PPT p. 4). El término exacto de la última anualidad no consta."
+    ],
+    "baremo.anormalidad": [
+      "extractor: El pliego no fija plazo en días para que el licitador justifique una oferta anormalmente baja: solo remite a la audiencia y al procedimiento del art. 149.4 LCSP (PCAP p. 32, 7.3). El plazo de 7 días hábiles (PCAP p. 33) es para la documentación previa a la adjudicación, no para justificar la oferta."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "ANUNCIO_ATOM asigna 29040 a TaxExclusiveAmount (sin IVA), mientras los PDF dan 24.000 € sin IVA y 29.040 € con IVA. El resumen del ATOM indica «Importe: 29040.00» sin precisar IVA. El EstimatedOverallContractAmount del ATOM (24000) sí coincide con el valor estimado de los pliegos.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cac:BudgetAmount/cbc:TaxExclusiveAmount"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/summary"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "El reparto por anualidades del PCAP (9.680 € por año, 29.040 € en total, repetido en la partida presupuestaria) es con IVA y no lo indica, mientras la factura se calcula sin IVA (8.000 € anuales por unidad, 24.000 € en total).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "Órgano de contratación: los PDF nombran a la Agencia (PCAP p.1, ANEXOS p.19), pero el PCAP apartado 34.2 identifica al órgano como la persona titular de la dirección, y la RECTIFICACION firma la resolución «P.D.» (por delegación). Hay una posible delegación no aclarada.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Identificadores distintos: la ficha usa PcPG/2026/829652 (solo en ANUNCIO_ATOM), mientras los PDF usan «Ref. Expediente: AMT-2027-0009».",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cbc:ContractFolderID"
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}

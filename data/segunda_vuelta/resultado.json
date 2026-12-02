@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-11-28",
+  "revisadas": 922,
+  "universo_primera_vuelta": 858,
+  "casos_especiales_de_fecha": 64,
+  "nota": "Propuestas pendientes de confirmación. listado.json no se ha modificado.",
+  "cobertura": {
+    "Euskadi": "36 licitaciones abiertas del 24/11 en la fuente oficial, no menores: son las mismas 36 cuya primera fecha DOC_CN en el ZIP es el 24/11. Las otras 161 figuran en la fuente oficial con otra fecha.",
+    "Navarra": "Los 4 anuncios oficiales del 24/11 coinciden por CPV e importe con los 4 del ZIP que solo tienen esa fecha.",
+    "Cataluña": "Ya se contrastó con su API en la primera vuelta; siguen sin resolver las diferencias de fecha.",
+    "Madrid": "Contrastada el 29/11/2026: las 8 licitaciones con DOC_CN del 24/11 de su feed oficial (actualizado el 28/11/2026) son las mismas 8 del ZIP.",
+    "Resto": "Publican en PLACSP; su cobertura depende del feed 643. No se han contrastado con otras fuentes.",
+    "Galicia": "Sin contrastar: su RSS redirige a una ruta que robots.txt no permite a los scripts; el usuario puede guardarlo con su navegador.",
+    "Andalucía y La Rioja": "Sin contrastar: no se ha encontrado una fuente automática verificada con los anuncios de 2026."
+  },
+  "propuesta_apartar_por_fecha_oficial": {
+    "33/2026": "11/11/2026",
+    "1223/2026": "20/11/2026",
+    "1952": "02/11/2026",
+    "80/26": "16/10/2026",
+    "10/2026": "02/11/2026",
+    "50/2026-8044F": "10/11/2026"
+  },
+  "propuesta_anadir_como_dudosas": {
+    "0098-26": "CACSA: licencias de software, 8.420,50 EUR; sin DOC_CN, pliegos (DOC_CD) del 24/11 y estado EV desde la única versión del ZIP",
+    "2026-02": "Mobility Lab: gestión del entorno digital, 42.000 EUR"
+  },
+  "otras_dudosas_que_no_se_recomienda_anadir": {
+    "PA-SS-LIC/2027/000003": "auditoría ISO 9001 y ENS",
+    "CP00155/2026": "uso de un portal de empleo; también tiene un DOC_CN del 27/10",
+    "S-04790-2026": "línea de internet y firewall",
+    "PR-2027-50": "anonimización documental"
+  },
+  "descartadas_por_fecha_o_fase": {
+    "2026/ETSAE0921/00001827E": "anuncios del 6, 12 y 20/11; los pliegos se actualizaron el 24/11",
+    "2026SE00027": "anuncio del 23/11; pliegos del 24/11",
+    "GEST-PPT-SERCOM-11.26": "anuncio previo, no licitación"
+  }
+}

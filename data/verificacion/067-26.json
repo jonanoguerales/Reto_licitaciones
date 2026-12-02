@@ -1,0 +1,201 @@
+{
+  "expediente": "067-26",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El expediente 067-26 figura en el anuncio, el PCAP, el PPT y el Annex A, y coincide con /codiExpedient.",
+      "cita": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 1}, {"doc": "PPT", "pagina": 1}, {"doc": "CUADRO", "pagina": 1}]
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio señala como organismo de la entidad adjudicadora a Reactivació Badalona, SA (REBASA). El PCAP la identifica como entidad contratante y /organ/nom da el mismo nombre, con un punto final. Los documentos recibidos no nombran otro órgano ni mencionan delegación. Tampoco indican qué cargo u órgano interno de la sociedad ejerce la competencia.",
+      "cita": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 3}, {"doc": "ANUNCIO_JSON", "campo": "/organ/nom"}]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el título del anuncio. Las portadas del PCAP y del PPT recogen la misma denominación en mayúsculas, dentro del título de cada pliego.",
+      "cita": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 1}, {"doc": "PPT", "pagina": 1}]
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "Ningún documento contiene la URL completa y citas_basicas.enlace es null. El JSON solo respalda sus dos identificadores: 79a43024-f3e6-4629-8257-c5cf7a019766 y 300948335. El anuncio solo da la URL del perfil general y los cuatro PDF no tienen hipervínculos. No se ha usado la red para comprobarla.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/idExpedient"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/publicacioExpedientId"}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "Coincide con /dataPublicacioReal (2026-11-24T08:50:07.019Z), pero ningún PDF indica la fecha de publicación. Además, el registro está marcado como 'Esmena' por ampliación de plazo. Con lo recibido no se puede saber si esa fecha es la del anuncio inicial o la de la enmienda.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/dataPublicacioReal"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/tipusEsmena/ca"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/motiuEsmena/ca"}]
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El único CPV es 72410000-7 (Serveis de proveïdor). La ficha omite solo el dígito de control. El JSON no incluye CPV secundarios.",
+      "cita": [{"doc": "CUADRO", "pagina": 1}, {"doc": "PCAP", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas respaldan todo el resumen: características mínimas, instalación, monitorización, alertas, informes, seguridad, incidencias, copias, ubicación en la UE, migración si es necesaria y reversibilidad. No añade prestaciones.",
+      "cita": [{"doc": "PPT", "pagina": 3}, {"doc": "PPT", "pagina": 4}, {"doc": "PPT", "pagina": 5}]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "El presupuesto base sin IVA es de 10.500,00 € para los cinco años en las tres fuentes citadas. No se confunde con el valor estimado, de 12.600,00 €.",
+      "cita": [{"doc": "CUADRO", "pagina": 1}, {"doc": "PCAP", "pagina": 4}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "El presupuesto base es de 12.705,00 € con un IVA del 21 % (2.205,00 €) en las tres fuentes citadas.",
+      "cita": [{"doc": "CUADRO", "pagina": 1}, {"doc": "PCAP", "pagina": 4}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el Annex A. El PCAP y el anuncio también fijan cinco años desde el inicio efectivo de la prestación.",
+      "cita": [{"doc": "CUADRO", "pagina": 1}, {"doc": "PCAP", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "Es una frase literal del PCAP. El Annex A, el anuncio y el PPT también excluyen expresamente las prórrogas. El JSON indica prorroguesPrevistes=false.",
+      "cita": [{"doc": "PCAP", "pagina": 4}, {"doc": "CUADRO", "pagina": 1}, {"doc": "ANUNCIO", "pagina": 1}, {"doc": "PPT", "pagina": 6}]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Todas las frases son literales y las páginas citadas las respaldan. Sin embargo, la ficha recoge el precio a tanto alzado de los PDF, mientras que el JSON indica preuUnitari=true. Además, los pliegos hablan del período facturado sin fijar la periodicidad de las facturas.",
+      "cita": [{"doc": "CUADRO", "pagina": 1}, {"doc": "CUADRO", "pagina": 7}, {"doc": "PCAP", "pagina": 4}, {"doc": "PCAP", "pagina": 11}, {"doc": "ANUNCIO", "pagina": 3}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/preuUnitari"}]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre, los 80 puntos y el cálculo coinciden. El cálculo es literal en el PCAP. He visto en imagen las dos páginas con la fórmula: la del PCAP y la del Annex A, que es una imagen, son equivalentes. También coinciden VP=1 y la exclusión por encima de 10.500,00 € sin IVA.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "CUADRO", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre, los 8 puntos y el cálculo coinciden. El texto del cálculo es literal y he visto la fórmula en las imágenes del PCAP y del Annex A. El paréntesis, aislado, admitiría dos lecturas, pero los pliegos aclaran que se puntúa el incremento sobre 6 vCPU, en proporción hasta 8, y que el mínimo no es una mejora. Por tanto, se resta 6 al menor valor entre las vCPU ofertadas y 8.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "PCAP", "pagina": 7}, {"doc": "CUADRO", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre, los 6 puntos y el cálculo coinciden. El texto del cálculo es literal y he visto la fórmula en las imágenes del PCAP y del Annex A. La puntuación proporcional sobre 8 GB, hasta 16 GB, y la exclusión del mínimo como mejora aclaran el paréntesis: se resta 8 al menor valor entre los GB ofertados y 16.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "PCAP", "pagina": 7}, {"doc": "CUADRO", "pagina": 3}, {"doc": "CUADRO", "pagina": 4}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "baremo.criterios[3]": {
+      "veredicto": "correcto",
+      "motivo": "El nombre, los 6 puntos y el cálculo coinciden. El texto del cálculo es literal y he visto la fórmula en las imágenes del PCAP y del Annex A. La puntuación proporcional sobre 300 GB, hasta 500 GB, y la exclusión del mínimo como mejora aclaran el paréntesis: se resta 300 al menor valor entre los GB ofertados y 500.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "PCAP", "pagina": 7}, {"doc": "CUADRO", "pagina": 4}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "Las tres fuentes declaran expresamente 100 puntos, que coinciden con la suma 80 + 8 + 6 + 6.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "CUADRO", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula, las variables y la exclusión son literales en el PCAP. Las imágenes del PCAP y del Annex A se leen enteras y sus fórmulas son equivalentes: Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P, con VP=1. El PCAP concreta IL=10.500,00 € y P=80.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "CUADRO", "pagina": 3}]
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "La transcripción es completa y literal, pero la letra c es ambigua. Exige que se den a la vez 'les dues circumstàncies següents' y enumera cuatro apartados (i-iv). Los apartados i y iii parecen las condiciones, y ii y iv las reglas de cálculo, pero el pliego no lo dice. Tampoco indica expresamente que la nueva media de ii sustituya a la de i.",
+      "cita": [{"doc": "CUADRO", "pagina": 4}, {"doc": "CUADRO", "pagina": 5}]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas respaldan en conjunto los criterios, los puntos, las fórmulas, las reglas generales, el total y el texto sobre anormalidad. La ambigüedad de ese texto se valora en baremo.anormalidad.",
+      "cita": [{"doc": "PCAP", "pagina": 6}, {"doc": "PCAP", "pagina": 7}, {"doc": "PCAP", "pagina": 8}, {"doc": "CUADRO", "pagina": 3}, {"doc": "CUADRO", "pagina": 4}, {"doc": "CUADRO", "pagina": 5}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El JSON indica 2026-12-15T10:00:00.000Z, que son las 11:00:00 en hora peninsular. El día y la hora de la ficha coinciden, pero faltan los segundos que da la fuente. El motivo de la enmienda solo confirma el día 15/12/2026. Ningún PDF da la fecha ni la hora: indican diez días hábiles, el PCAP remite al anuncio y el anuncio a la plataforma. Ningún PDF recoge la ampliación. No se ha calculado la fecha a partir del plazo.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/motiuEsmena/ca"}, {"doc": "ANUNCIO", "pagina": 3}, {"doc": "PCAP", "pagina": 5}, {"doc": "CUADRO", "pagina": 2}]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Las dos frases son literales: la primera procede del anuncio y la segunda del Annex A. El PCAP confirma el sobre único electrónico y remite a la herramienta indicada en el anuncio. El JSON también indica 'Sobre digital'.",
+      "cita": [{"doc": "ANUNCIO", "pagina": 3}, {"doc": "CUADRO", "pagina": 5}, {"doc": "PCAP", "pagina": 5}]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El Annex A y el PCAP fijan un precio a tanto alzado, pero el JSON indica preuUnitari=true.",
+      "citas": [{"doc": "CUADRO", "pagina": 1}, {"doc": "CUADRO", "pagina": 2}, {"doc": "PCAP", "pagina": 4}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/preuUnitari"}]
+    },
+    {
+      "descripcion": "Los PDF prevén una modificación de hasta el 20 %, pero el JSON indica dos veces que no hay modificaciones previstas, aunque su valor estimado de 12.600 € coincide con el de los PDF, que incluye los 2.100 € de la modificación.",
+      "citas": [{"doc": "CUADRO", "pagina": 2}, {"doc": "CUADRO", "pagina": 7}, {"doc": "PCAP", "pagina": 4}, {"doc": "PCAP", "pagina": 10}, {"doc": "ANUNCIO", "pagina": 2}, {"doc": "PPT", "pagina": 6}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/preveuenModificacionsAlsPlecs"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/modificacioPrevista"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/valorEstimatContracte"}]
+    },
+    {
+      "descripcion": "El JSON es una enmienda que amplía el plazo hasta el 15/12/2026. Los PDF mantienen los diez días hábiles desde el día siguiente a la publicación y no mencionan la ampliación.",
+      "citas": [{"doc": "ANUNCIO_JSON", "campo": "/publicacio/tipusEsmena/ca"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/motiuEsmena/ca"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"}, {"doc": "CUADRO", "pagina": 2}, {"doc": "PCAP", "pagina": 5}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    {
+      "descripcion": "El PCAP dice que la fecha y la hora límite constarán en el anuncio. El anuncio en PDF no las incluye y remite a la plataforma.",
+      "citas": [{"doc": "PCAP", "pagina": 5}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    {
+      "descripcion": "El PCAP dice que el anuncio incluirá el enlace directo al expediente. El anuncio en PDF solo incluye la URL del perfil general y no tiene hipervínculos.",
+      "citas": [{"doc": "PCAP", "pagina": 4}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    {
+      "descripcion": "En la letra c de las ofertas anormales, el Annex A exige que se den a la vez dos circunstancias, pero enumera cuatro apartados (i-iv) y no distingue expresamente las condiciones de las reglas de cálculo.",
+      "citas": [{"doc": "CUADRO", "pagina": 5}]
+    },
+    {
+      "descripcion": "El anuncio en PDF deja pendiente de determinar la financiación con fondos de la UE, pero el JSON indica que no la hay.",
+      "citas": [{"doc": "ANUNCIO", "pagina": 3}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/contracteRelacionatFinanciatFonsUnioEuropea"}]
+    },
+    {
+      "descripcion": "Para justificar que no haya lotes, el Annex A alega la unidad técnica y funcional y las dificultades de gestión. El JSON alega otro motivo: el riesgo de restringir la competencia (art. 99.3 a).",
+      "citas": [{"doc": "CUADRO", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/justificacioNoExistenciaLots/ca"}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre las modificaciones: se exige aplicar los precios contractuales sin crear precios unitarios nuevos, pero el Annex A deja pendientes de determinar los precios de las ampliaciones.",
+      "citas": [{"doc": "CUADRO", "pagina": 7}, {"doc": "PCAP", "pagina": 11}]
+    },
+    {
+      "descripcion": "Los PDF solo admiten ofertas en catalán o castellano, pero el JSON también marca como admitidos el inglés (en) y el occitano (oc).",
+      "citas": [{"doc": "PCAP", "pagina": 5}, {"doc": "ANUNCIO", "pagina": 3}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/seleccioLlenguesRedactarOfertes"}]
+    },
+    {
+      "descripcion": "Posible diferencia en el lugar de ejecución: los PDF indican la nube, con alojamiento físico en la UE, y el JSON indica Badalona.",
+      "citas": [{"doc": "CUADRO", "pagina": 7}, {"doc": "PCAP", "pagina": 13}, {"doc": "ANUNCIO", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/llocExecucio/ca"}]
+    },
+    {
+      "descripcion": "Los datos de contacto no coinciden. El anuncio en PDF indica 08915 Badalona y un correo de reactivaciobadalona.cat. El JSON indica el código postal 99999, 'Altres/Diversos, No Consta' como localidad y un correo de bcin.cat.",
+      "citas": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/organ/codiPostal"}, {"doc": "ANUNCIO_JSON", "campo": "/organ/localitat"}, {"doc": "ANUNCIO_JSON", "campo": "/organ/email"}]
+    },
+    {
+      "descripcion": "Los PDF citan la Ley 9/2017 como ley de contratos aplicable, pero el JSON indica 'Llei 2017/2019' como ley asociada.",
+      "citas": [{"doc": "PCAP", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 1}, {"doc": "ANUNCIO_JSON", "campo": "/dadesExpedient/lleiAssociada"}]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "Anuncio inicial de la plataforma, anterior a la enmienda (no figura en documentos.json), para saber si la fecha del JSON es la del anuncio inicial o la de la enmienda",
+      "necesario_para": ["fecha_publicacion"]
+    },
+    {
+      "documento": "PDF del anuncio o de la enmienda generado por la plataforma (/pathPdf en ANUNCIO_JSON; no figura en documentos.json)",
+      "necesario_para": ["fecha_publicacion", "cierre.fecha_hora"]
+    },
+    {
+      "documento": "067-26_Informe_necessitat_servidor.pdf (informe de necesidad)",
+      "necesario_para": []
+    },
+    {
+      "documento": "067-26_Resolucio_aprovacio_expedient_servidor_SALTO.pdf (resolución de aprobación)",
+      "necesario_para": []
+    },
+    {
+      "documento": "ANNEX B_PCAP_Declaracio Respon.docx (Annex B, modelo de declaración responsable)",
+      "necesario_para": []
+    },
+    {
+      "documento": "067-26_Annex_C_Model_oferta_economica_i_tecnica_SALTO.docx (Annex C, modelo de oferta)",
+      "necesario_para": []
+    },
+    {
+      "documento": "Directriu 1/2020, de 24 de julio, de la Direcció General de Contractació Pública (externa; el PCAP y el Annex A reproducen la fórmula completa)",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

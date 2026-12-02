@@ -1,0 +1,63 @@
+{
+  "expediente": "310/26",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El Cuadro señala al Concejal de Economía, Contratación, Compras y Fondos Europeos, «por Delegación de la Junta de Gobierno Local de fecha 20 de junio de 2023». El Atom señala a la «Junta de Gobierno del Ayuntamiento de Santander». La delegación puede explicar la diferencia, pero las fuentes nombran órganos distintos. La ficha recoge solo el del Cuadro y omite la delegación. El PCAP remite al Cuadro."
+    ],
+    "enlace": [
+      "verificador (dudoso): Coincide exactamente con el enlace del Atom a esta licitación, pero ningún PDF lo respalda. He revisado los textos y los hipervínculos. El Cuadro p. 5 solo enlaza al perfil del contratante, y el PCAP p. 8, al portal general.",
+      "extractor: Solo lo respalda el registro ANUNCIO_ATOM, de donde sale también el listado. El CUADRO (p. 5) enlaza al perfil del contratante, no a este expediente."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): Coincide con el IssueDate del anuncio DOC_CN en el Atom (2026-11-24), pero ningún PDF lo respalda. Las fechas de los PDF (14/10/2026 y 12/11/2026) son de firma.",
+      "extractor: Solo la respalda el registro ANUNCIO_ATOM (aviso DOC_CN), de donde sale también el listado. Ningún PDF indica la fecha de publicación: solo constan fechas de firma (PCAP y CUADRO, 12/11/2026; PPT, 14/10/2026)."
+    ],
+    "que_piden": [
+      "verificador (dudoso): Las páginas citadas respaldan el suministro, el entorno on-premise, las integraciones, las 50 horas y los requisitos del adjudicatario. La duda es el alcance de la bolsa. La ficha recoge «actualización, adaptación o migración técnica», como el Cuadro p. 1 y las cláusulas 1 y 15 del PPT, que la limitan a esos fines con «exclusivamente». La cláusula 16 del PPT añade «mejora» (p. 5) e incluye soporte técnico puntual relacionado con integraciones (p. 6). El PPT no es coherente en este punto y la ficha solo recoge una versión.",
+      "extractor: El PPT no es uniforme sobre la bolsa de horas. Las p. 1 y 5 (apartados 1 y 15) la limitan «exclusivamente» a la actualización, adaptación o migración, igual que el objeto del CUADRO (p. 1). El apartado 16 (p. 5) añade «mejora» y la p. 6 incluye también soporte técnico puntual sobre integraciones. El resumen usa la versión común."
+    ],
+    "cuanto_pagan.duracion": [
+      "verificador (dudoso): Todas las fuentes que fijan la duración indican 36 meses, pero no coinciden en el inicio. La ficha recoge el del Cuadro pp. 5 y 13: la aceptación de la adjudicación. El PPT p. 1 fija la ejecución del 1 de enero de 2027 al 31 de diciembre de 2029. El PCAP p. 20 sitúa el comienzo al día siguiente del Acta de inicio o, en su defecto, de la formalización. El Cuadro p. 17 también menciona un Acta de Inicio.",
+      "extractor: Los documentos coinciden en 36 meses, pero no en el inicio. CUADRO (p. 5 y 13): desde la aceptación de la adjudicación. PPT (p. 1): «1 de enero de 2027-31 de diciembre de 2029». PCAP, cláusula 25 (p. 20): el día siguiente a la firma del acta de inicio o, si no la hay, a la formalización; el CUADRO (p. 17) también menciona un acta de inicio. Se conserva el CUADRO porque la cláusula 7 del PCAP (p. 3) remite a él para el plazo. La regla de prevalencia del PCAP (p. 2) solo compara «el presente Pliego» con el PPT: no menciona el CUADRO, así que no se aplica para descartar las otras versiones."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "verificador (dudoso): Las frases citadas son literales, pero no aclaran si hay prórrogas. El Cuadro solo dice «Ampliación de plazo: no procede», que no equivale a excluirlas. El PCAP permite la prórroga ordinaria si el Cuadro la prevé, y el Cuadro no usa ese término. Aparte, el PCAP regula la prórroga excepcional de hasta nueve meses del artículo 29.4 LCSP.",
+      "extractor: El CUADRO (p. 5) solo dice «Ampliación de plazo: no procede», que no equivale a prórroga. No prevé ni excluye expresamente las prórrogas. El PCAP (p. 4) las condiciona a que las prevea el CUADRO y regula aparte una prórroga excepcional de hasta nueve meses. Se copian ambos textos sin interpretarlos."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Las páginas citadas contienen los datos de la ficha, pero hay contradicciones. 1) Canal: la ficha recoge el Cuadro p. 14, que exige FACe o la Sede Electrónica. El PCAP p. 21 solo obliga a usar FACe si la factura supera 5.000 € y, si no, permite el Registro General. 2) Condiciones especiales: la ficha recoge el PCAP p. 32, que pide adjuntar la prueba a la factura. El Cuadro p. 17 pide una declaración jurada cuando se requiera. Además, el PCAP p. 22 limita el cobro a cada anualidad, pero el apartado 6 del Cuadro (p. 4) no fija las anualidades y solo indica tramitación anticipada.",
+      "extractor: Canal contradictorio: el CUADRO (p. 14) obliga a usar FACe o la Sede Electrónica, sin distinguir importes; el PCAP (p. 21) exige FACe si la factura supera 5.000 € y, si no, permite el Registro General. Se conserva el CUADRO, que es específico de este contrato; el PCAP (p. 21) le remite «la perioricidad de la facturación y otras consideraciones», sin citar el canal. La frase sobre facturar las horas es ambigua: no aclara si van en la factura anual o aparte. El plazo de pago (PCAP, p. 22) tampoco aclara de qué es la «fecha de expedición». El PCAP (p. 32) pide adjuntar a la factura la prueba de las condiciones especiales, pero el CUADRO (p. 17) pide la declaración sobre residuos «al ser requerido para ello». El CUADRO (p. 4) no detalla las anualidades a las que alude el PCAP (p. 22): solo indica «Tramitación anticipada: SI»."
+    ],
+    "baremo.criterios[1]": [
+      "verificador (dudoso): El nombre, los 25 puntos y los tramos coinciden con el Cuadro, y los máximos suman 25 (10 + 10 + 5). Sin embargo, el pliego pasa de «3 o 4» entornos a «6 o 7» y no asigna puntos a 5. También lo he comprobado en la imagen de la página 9. El rótulo «Años de partner» no figura en las páginas citadas. El Anexo II usa «Años de partner acreditada».",
+      "extractor: Hueco en el CUADRO (p. 9), comprobado en la imagen: la escala pasa de «3 o 4» a «6 o 7» entornos y no asigna puntos a 5. Se copia sin completarlo. Además, el título solo habla de años, pero incluye también entornos y técnicos certificados. No se concreta cómo acreditar cada apartado, qué es «complejidad equivalente» ni qué certificación deben tener los técnicos; el Anexo II (ANEXOS, p. 2) solo pide las cantidades."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El valor es null. No he encontrado un total declarado en los documentos. Los máximos suman 100 (75 + 25), pero esa suma no confirma un total declarado.",
+      "extractor: Ningún documento declara el total de puntos. Constan los máximos de cada criterio (75 y 25; CUADRO, p. 8 y 9), pero no se suman para rellenar el campo."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El Atom indica 2026-12-10 y 23:59:00, sin zona horaria. El Cuadro p. 6 respalda las 23:59, pero para la fecha solo da un plazo de 10 días hábiles desde la publicación. No he calculado la fecha a partir de ese plazo y ningún PDF indica el 10 de diciembre de 2026.",
+      "extractor: La fecha (10/12/2026) solo consta en el ANUNCIO_ATOM, de donde sale también el listado. El CUADRO (p. 6) confirma que el plazo termina a las 23:59, pero para la fecha solo indica 10 días hábiles desde la publicación; no se ha calculado. El Atom no declara zona horaria y la hora no se ha convertido."
+    ]
+  },
+  "contradicciones": [
+    "Órgano de contratación: el CUADRO p. 3 señala al Concejal, por delegación de la Junta de Gobierno Local; el ANUNCIO_ATOM (LocatedContractingParty/Party/PartyName/Name) señala a la Junta de Gobierno. La delegación puede explicar la diferencia.",
+    "Inicio del contrato: aceptación de la adjudicación (CUADRO pp. 5 y 13); del 1 de enero de 2027 al 31 de diciembre de 2029 (PPT p. 1); día siguiente al Acta de inicio o, en su defecto, a la formalización (PCAP p. 20). El CUADRO p. 17 también menciona un Acta de Inicio.",
+    "Alcance de la bolsa de horas: el PPT p. 1 (cláusula 1) y p. 5 (cláusula 15) la limitan exclusivamente a actualización, adaptación o migración, y el CUADRO p. 1 recoge esos mismos fines. La cláusula 16 del PPT añade «mejora» (p. 5) y soporte técnico puntual relacionado con integraciones (p. 6).",
+    "Canal de facturación: FACe o Sede Electrónica, con carácter obligatorio y sin umbral (CUADRO p. 14); FACe obligatorio solo por encima de 5.000 € y, si no se supera, posibilidad de usar el Registro General (PCAP p. 21).",
+    "Posible diferencia en la acreditación de las condiciones especiales de ejecución: declaración jurada cuando se requiera (CUADRO p. 17); prueba documental adjunta a la factura (PCAP p. 32).",
+    "Posible incoherencia en el baremo: el CUADRO p. 9 asigna puntos a 3 o 4 entornos y a 6 o 7, pero no a 5.",
+    "Plazo para aportar la documentación previa a la adjudicación: 5 días hábiles desde el envío del requerimiento (CUADRO p. 12); 10 días hábiles desde el día siguiente a su recepción (PCAP p. 14).",
+    "Posible diferencia en la garantía definitiva: no procede (CUADRO p. 12); el PCAP p. 17 incluye una del 5 %, aunque el PCAP p. 15 indica que la documentación depende de las circunstancias del licitador.",
+    "Regulación armonizada: el CUADRO p. 2 dice que no está sujeto y el CUADRO p. 6 excluye la publicación en el DOUE; el PCAP p. 19 dice «Al tratarse de un contrato sujeto a regulación armonizada» y exige publicar allí la formalización.",
+    "Posible diferencia en la solvencia técnica: el CUADRO p. 3 la basa en suministros similares y no exige acreditarla; el ANUNCIO_ATOM (TendererQualificationRequest/TechnicalEvaluationCriteria/Description) indica «Características técnicas del producto».",
+    "Posible incoherencia en los requisitos: el CUADRO p. 3 no exige acreditar la solvencia, pero el PPT p. 4 (cláusula 13) exige certificaciones, ser partner y experiencia demostrable. El CUADRO p. 8 pide documentación sobre los bienes ofertados con especial referencia al punto 13 del PPT, aunque ese punto regula los requisitos del adjudicatario.",
+    "Posible incoherencia en la presentación: la licitación es electrónica (CUADRO p. 7 y PCAP p. 8), pero el PCAP p. 11 da prioridad a la oferta «en formato papel». El mismo texto la describe como Anexo II con firma digital adjunto en la plataforma.",
+    "Remisión interna sin completar: el PCAP p. 32 remite a la «cláusula XX» para las penalidades, que se regulan en el PCAP pp. 20-21 y en el CUADRO p. 15.",
+    "Pruebas de recepción: el PCAP p. 32 dice que se especifican en el PPT, pero el PPT (pp. 1-6) no incluye un apartado de pruebas de recepción. Solo menciona verificaciones tras la actualización o migración (p. 6)."
+  ]
+}

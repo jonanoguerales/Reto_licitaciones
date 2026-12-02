@@ -1,0 +1,23 @@
+{
+  "fecha_consulta": "2026-12-01",
+  "zip": "PlataformasAgregadasSinMenores_202611.zip (descargado el 28/11)",
+  "del_24_11_en_el_zip": {"Junta de Andalucía": 24, "Xunta de Galicia": 8, "Gobierno de la Rioja": 2},
+  "andalucia": {
+    "fuente": "Buscador público de licitaciones de la Junta de Andalucía (robots.txt lo permite)",
+    "revisadas": "244 en estado Publicada y las 100 más recientes en Evaluación",
+    "informatica_menos_70000_fuera_del_zip_del_24": [
+      {"expediente": "CONTR 2026 0000145749", "titulo": "Soporte y mantenimiento plataforma Moodle", "publicada": "2026-12-01 (ficha del portal)"},
+      {"expediente": "2026/121", "titulo": "Licencias Microsoft Dynamics NAV 2017", "publicada": "2026-11-25 (ficha del portal)"},
+      {"expediente": "CONTR 2026 0000248137", "titulo": "Plataforma tecnológica de gestión de eventos", "publicada": "2026-11-13 y 2026-11-25 (ZIP)"},
+      {"expediente": "CONTR 2026 0000195062", "titulo": "Estudios de vigilancia y tendencias tecnológicas", "publicada": "2026-11-26 (ZIP)"},
+      {"expediente": "CONTR 2026 0000233220", "titulo": "Desarrollo y mantenimiento ERP PeopleSoft AMAYA", "publicada": "2026-11-23 (ZIP)"},
+      {"expediente": "CONTR 2026 0000361357", "titulo": "Licencias de software (Encinas Reales)", "publicada": "2026-11-23 (ZIP)"},
+      {"expediente": "CONTR 2026 0000093196", "titulo": "Asistencia técnica oficina S4Andalucía", "publicada": "2026-11-16 (ZIP)"},
+      {"expediente": "CONTR 2026 0000339786", "titulo": "Soporte 160 licencias Solaris Cluster", "publicada": "2026-11-17 (ZIP)"},
+      {"expediente": "EXP. 1039_2026", "titulo": "Base de datos de farmacovigilancia", "publicada": "2026-11-13 (ZIP)"}
+    ],
+    "conclusion": "No falta ninguna licitación de informática de menos de 70.000 € publicada el 24/11."
+  },
+  "galicia": {"estado": "pendiente de comprobación manual", "motivo": "robots.txt de contratosdegalicia.gal no permite scripts en listados ni RSS"},
+  "la_rioja": {"estado": "pendiente de comprobación manual", "motivo": "larioja.org/contratacion-publica responde 403 a peticiones automáticas"}
+}

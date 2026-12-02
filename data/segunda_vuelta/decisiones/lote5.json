@@ -1,0 +1,567 @@
+{
+ "643:21009339": {
+  "relevancia": "no"
+ },
+ "1044:20997720": {
+  "relevancia": "no"
+ },
+ "1044:20881489": {
+  "relevancia": "no"
+ },
+ "643:21009379": {
+  "relevancia": "no"
+ },
+ "643:20815627": {
+  "relevancia": "no"
+ },
+ "643:21009446": {
+  "relevancia": "no"
+ },
+ "1044:20943907": {
+  "relevancia": "no"
+ },
+ "1044:20943829": {
+  "relevancia": "no"
+ },
+ "643:20983060": {
+  "relevancia": "no"
+ },
+ "643:21009534": {
+  "relevancia": "no"
+ },
+ "643:21009568": {
+  "relevancia": "no"
+ },
+ "643:21009316": {
+  "relevancia": "no"
+ },
+ "1044:20605390": {
+  "relevancia": "no"
+ },
+ "1044:20997731": {
+  "relevancia": "no"
+ },
+ "643:21009560": {
+  "relevancia": "no"
+ },
+ "1044:20997727": {
+  "relevancia": "no"
+ },
+ "643:21009628": {
+  "relevancia": "no"
+ },
+ "643:20906657": {
+  "relevancia": "no"
+ },
+ "643:21007949": {
+  "relevancia": "no"
+ },
+ "1044:20997563": {
+  "relevancia": "no"
+ },
+ "1044:20985066": {
+  "relevancia": "no"
+ },
+ "1044:20997549": {
+  "relevancia": "no"
+ },
+ "1044:20997550": {
+  "relevancia": "no"
+ },
+ "643:21009723": {
+  "relevancia": "no"
+ },
+ "643:21009829": {
+  "relevancia": "no"
+ },
+ "643:21009221": {
+  "relevancia": "no"
+ },
+ "1044:20589164": {
+  "relevancia": "no"
+ },
+ "643:21009487": {
+  "relevancia": "no"
+ },
+ "643:21009309": {
+  "relevancia": "no"
+ },
+ "643:20777835": {
+  "relevancia": "no"
+ },
+ "643:20905988": {
+  "relevancia": "no"
+ },
+ "1044:19600955": {
+  "relevancia": "no"
+ },
+ "1044:20997622": {
+  "relevancia": "no"
+ },
+ "643:21009868": {
+  "relevancia": "no"
+ },
+ "1044:20997625": {
+  "relevancia": "no"
+ },
+ "643:21009798": {
+  "relevancia": "no"
+ },
+ "643:21009257": {
+  "relevancia": "no"
+ },
+ "643:21009492": {
+  "relevancia": "no"
+ },
+ "643:21008753": {
+  "relevancia": "no"
+ },
+ "643:21009813": {
+  "relevancia": "no"
+ },
+ "643:21009630": {
+  "relevancia": "dudosa",
+  "motivo": "Línea de internet y firewall de protección de red; el CPV es de software de seguridad de datos, pero el texto no aclara si el firewall es hardware, software o servicio"
+ },
+ "643:13450877": {
+  "relevancia": "no"
+ },
+ "643:21009828": {
+  "relevancia": "no"
+ },
+ "1044:20997669": {
+  "relevancia": "no"
+ },
+ "643:21009889": {
+  "relevancia": "no"
+ },
+ "643:21009760": {
+  "relevancia": "no"
+ },
+ "643:21009677": {
+  "relevancia": "no"
+ },
+ "1044:20997741": {
+  "relevancia": "no"
+ },
+ "1044:20529232": {
+  "relevancia": "no"
+ },
+ "643:21009460": {
+  "relevancia": "no"
+ },
+ "1044:20997717": {
+  "relevancia": "no"
+ },
+ "1044:20831374": {
+  "relevancia": "no"
+ },
+ "643:21009328": {
+  "relevancia": "no"
+ },
+ "643:21009476": {
+  "relevancia": "no"
+ },
+ "643:21009398": {
+  "relevancia": "no"
+ },
+ "1044:20792325": {
+  "relevancia": "no"
+ },
+ "1044:20997672": {
+  "relevancia": "no"
+ },
+ "1044:20761853": {
+  "relevancia": "dudosa",
+  "motivo": "Provisión de contenidos para la web de Lanbide; gestión de contenidos web, sin que conste desarrollo"
+ },
+ "643:21009529": {
+  "relevancia": "no"
+ },
+ "1044:20783724": {
+  "relevancia": "no"
+ },
+ "1044:20997796": {
+  "relevancia": "no"
+ },
+ "643:21009764": {
+  "relevancia": "no"
+ },
+ "1044:20963293": {
+  "relevancia": "no"
+ },
+ "1044:20529445": {
+  "relevancia": "no"
+ },
+ "1044:20997710": {
+  "relevancia": "no"
+ },
+ "1044:20881351": {
+  "relevancia": "no"
+ },
+ "643:20935529": {
+  "relevancia": "no"
+ },
+ "643:20480586": {
+  "relevancia": "no"
+ },
+ "643:21009716": {
+  "relevancia": "no"
+ },
+ "1044:20997598": {
+  "relevancia": "no"
+ },
+ "643:21009818": {
+  "relevancia": "no"
+ },
+ "643:21009662": {
+  "relevancia": "no"
+ },
+ "643:21009310": {
+  "relevancia": "no"
+ },
+ "643:21009858": {
+  "relevancia": "no"
+ },
+ "643:21009569": {
+  "relevancia": "no"
+ },
+ "1044:20805501": {
+  "relevancia": "no"
+ },
+ "1044:20858417": {
+  "relevancia": "no"
+ },
+ "643:21009697": {
+  "relevancia": "no"
+ },
+ "643:21009403": {
+  "relevancia": "no"
+ },
+ "1044:20987032": {
+  "relevancia": "clara",
+  "motivo": "Implantación y mantenimiento de herramientas informáticas de gestión de nóminas y personal del Ararteko"
+ },
+ "643:21009799": {
+  "relevancia": "no"
+ },
+ "643:21009533": {
+  "relevancia": "no"
+ },
+ "1044:20783853": {
+  "relevancia": "no"
+ },
+ "643:21008794": {
+  "relevancia": "no"
+ },
+ "643:21009863": {
+  "relevancia": "no"
+ },
+ "643:20906071": {
+  "relevancia": "no"
+ },
+ "1044:20997784": {
+  "relevancia": "no"
+ },
+ "1044:19212138": {
+  "relevancia": "no"
+ },
+ "643:21009369": {
+  "relevancia": "no"
+ },
+ "1044:20802041": {
+  "relevancia": "no"
+ },
+ "1044:20858275": {
+  "relevancia": "no"
+ },
+ "643:21009224": {
+  "relevancia": "no"
+ },
+ "643:20845972": {
+  "relevancia": "no"
+ },
+ "1044:20943784": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro, configuración e integración de los elementos del nuevo puesto de mando del CITRAM, con CPV de equipos informáticos; no consta si incluye software o solo equipamiento"
+ },
+ "1044:20866680": {
+  "relevancia": "no"
+ },
+ "1044:20849786": {
+  "relevancia": "no"
+ },
+ "1044:20805513": {
+  "relevancia": "no"
+ },
+ "1044:20733966": {
+  "relevancia": "no"
+ },
+ "1044:20018833": {
+  "relevancia": "no"
+ },
+ "643:21008485": {
+  "relevancia": "no"
+ },
+ "643:21009329": {
+  "relevancia": "no"
+ },
+ "643:21009536": {
+  "relevancia": "no"
+ },
+ "643:21009641": {
+  "relevancia": "no"
+ },
+ "643:20983340": {
+  "relevancia": "no"
+ },
+ "1044:20997673": {
+  "relevancia": "dudosa",
+  "motivo": "Anonimización de documentos para publicarlos en el Portal de la Transparencia; tratamiento de datos y contenidos digitales, sin que conste desarrollo ni uso de software"
+ },
+ "643:21009548": {
+  "relevancia": "no"
+ },
+ "643:21009448": {
+  "relevancia": "no"
+ },
+ "643:20446988": {
+  "relevancia": "no"
+ },
+ "1044:20997733": {
+  "relevancia": "dudosa",
+  "motivo": "Renovación de suscripciones de Red Hat Enterprise Linux y JBoss; solo licencias, sin desarrollo"
+ },
+ "643:21009388": {
+  "relevancia": "no"
+ },
+ "643:21008246": {
+  "relevancia": "no"
+ },
+ "643:21009689": {
+  "relevancia": "no"
+ },
+ "643:21009694": {
+  "relevancia": "no"
+ },
+ "1044:20849648": {
+  "relevancia": "no"
+ },
+ "643:21009915": {
+  "relevancia": "no"
+ },
+ "1044:20997621": {
+  "relevancia": "no"
+ },
+ "1044:20340945": {
+  "relevancia": "no"
+ },
+ "1044:20997655": {
+  "relevancia": "no"
+ },
+ "1044:20792151": {
+  "relevancia": "no"
+ },
+ "1044:20823988": {
+  "relevancia": "no"
+ },
+ "643:21009344": {
+  "relevancia": "no"
+ },
+ "1044:20761854": {
+  "relevancia": "no"
+ },
+ "643:11667591": {
+  "relevancia": "no"
+ },
+ "1044:20450587": {
+  "relevancia": "no"
+ },
+ "643:21009524": {
+  "relevancia": "no"
+ },
+ "643:21009416": {
+  "relevancia": "no"
+ },
+ "1044:20997777": {
+  "relevancia": "no"
+ },
+ "643:21009402": {
+  "relevancia": "no"
+ },
+ "643:21009809": {
+  "relevancia": "dudosa",
+  "motivo": "Licencias DocuWare y bolsa de horas para actuaciones técnicas en la plataforma; no consta si las horas incluyen implantación, integración o evolución"
+ },
+ "1044:20987030": {
+  "relevancia": "no"
+ },
+ "643:20827929": {
+  "relevancia": "no"
+ },
+ "643:21009082": {
+  "relevancia": "no"
+ },
+ "1044:20997595": {
+  "relevancia": "no"
+ },
+ "1044:20881333": {
+  "relevancia": "no"
+ },
+ "643:21009788": {
+  "relevancia": "dudosa",
+  "motivo": "Licencia Signals ChemDraw con mantenimiento y soporte; no consta desarrollo"
+ },
+ "643:20906409": {
+  "relevancia": "no"
+ },
+ "643:21009805": {
+  "relevancia": "no"
+ },
+ "643:20867653": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento, actualización y soporte de los sistemas EUROCOP de la policía local; los CPV incluyen desarrollo y mantenimiento de software, pero el texto no precisa si hay mantenimiento evolutivo"
+ },
+ "1044:20997577": {
+  "relevancia": "no"
+ },
+ "643:21009579": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro, integración, configuración y puesta en marcha de un sistema de seguimiento y monitorización marítima, con CPV de sistemas de información; no consta qué parte es software y cuál equipamiento"
+ },
+ "643:21009566": {
+  "relevancia": "no"
+ },
+ "643:21009709": {
+  "relevancia": "no"
+ },
+ "1044:20831594": {
+  "relevancia": "no"
+ },
+ "1044:20792140": {
+  "relevancia": "no"
+ },
+ "643:21009270": {
+  "relevancia": "no"
+ },
+ "1044:20783820": {
+  "relevancia": "no"
+ },
+ "643:21009600": {
+  "relevancia": "no"
+ },
+ "1044:20997616": {
+  "relevancia": "no"
+ },
+ "643:20887150": {
+  "relevancia": "no"
+ },
+ "643:21009624": {
+  "relevancia": "no"
+ },
+ "643:20824316": {
+  "relevancia": "no"
+ },
+ "643:21009426": {
+  "relevancia": "no"
+ },
+ "1044:20772636": {
+  "relevancia": "no"
+ },
+ "1044:20997703": {
+  "relevancia": "no"
+ },
+ "1044:20997702": {
+  "relevancia": "no"
+ },
+ "643:21009676": {
+  "relevancia": "no"
+ },
+ "1044:20997602": {
+  "relevancia": "no"
+ },
+ "643:21009733": {
+  "relevancia": "no"
+ },
+ "1044:20840749": {
+  "relevancia": "no"
+ },
+ "1044:20904458": {
+  "relevancia": "no"
+ },
+ "643:21009401": {
+  "relevancia": "dudosa",
+  "motivo": "Suministro en SaaS de la aplicación de recursos humanos y nóminas A3NNUVA y su mantenimiento; no consta implantación ni desarrollo"
+ },
+ "643:19861627": {
+  "relevancia": "no"
+ },
+ "1044:20987088": {
+  "relevancia": "no"
+ },
+ "1044:20997551": {
+  "relevancia": "clara",
+  "motivo": "Mantenimiento evolutivo del sistema informático Registro General de Aguas de la Agencia Vasca del Agua"
+ },
+ "643:21009384": {
+  "relevancia": "no"
+ },
+ "643:21009785": {
+  "relevancia": "no"
+ },
+ "1044:20997675": {
+  "relevancia": "no"
+ },
+ "1044:20997683": {
+  "relevancia": "no"
+ },
+ "643:20877276": {
+  "relevancia": "no"
+ },
+ "643:20957443": {
+  "relevancia": "no"
+ },
+ "643:21009837": {
+  "relevancia": "no"
+ },
+ "1044:20438382": {
+  "relevancia": "no"
+ },
+ "643:20983028": {
+  "relevancia": "dudosa",
+  "motivo": "Mantenimiento del sistema de servidores de la CECT; no aclara si es solo hardware o incluye sistemas, software o datos"
+ },
+ "1044:20997612": {
+  "relevancia": "no"
+ },
+ "1044:20635740": {
+  "relevancia": "no"
+ },
+ "1044:20870899": {
+  "relevancia": "no"
+ },
+ "643:21009608": {
+  "relevancia": "no"
+ },
+ "643:21009570": {
+  "relevancia": "no"
+ },
+ "1044:20283735": {
+  "relevancia": "no"
+ },
+ "1044:20997691": {
+  "relevancia": "no"
+ },
+ "643:21009235": {
+  "relevancia": "no"
+ },
+ "1044:20792321": {
+  "relevancia": "no"
+ },
+ "1044:20783627": {
+  "relevancia": "no"
+ },
+ "1044:20997657": {
+  "relevancia": "no"
+ }
+}

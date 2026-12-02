@@ -1,0 +1,106 @@
+{
+  "expediente": "2026CONTRA000112",
+  "organo_contratacion": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+  "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["48321000"],
+  "citas_basicas": {
+    "organo_contratacion": {"doc": "ANUNCIO", "pagina": 1},
+    "titulo": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 1}],
+    "enlace": {"doc": "ANUNCIO", "pagina": 1},
+    "fecha_publicacion": {"doc": "ANUNCIO", "pagina": 1}
+  },
+  "que_piden": {
+    "valor": "Suministro por suscripción de tres licencias de software Autodesk (Architecture, Engineering and Construction Collection) para tres puestos del departamento de Urbanismo, para la implantación de la metodología BIM, durante tres años, con el servicio de soporte técnico necesario para su instalación y mantenimiento. Contrato mixto cuya prestación principal es el suministro; el precio es el único criterio de adjudicación. Procedimiento abierto simplificado, con presentación electrónica a través de PLACSP.",
+    "cita": [
+      {"doc": "ANUNCIO", "pagina": 1},
+      {"doc": "ANUNCIO", "pagina": 3},
+      {"doc": "PCAP", "pagina": 1},
+      {"doc": "PCAP", "pagina": 2},
+      {"doc": "PCAP", "pagina": 3},
+      {"doc": "PCAP", "pagina": 10},
+      {"doc": "PPT", "pagina": 1},
+      {"doc": "PPT", "pagina": 2}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 33600.0,
+      "cita": [{"doc": "PCAP", "pagina": 4}, {"doc": "PPT", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "importe_con_iva": {
+      "valor": 40656.0,
+      "cita": [{"doc": "PCAP", "pagina": 4}, {"doc": "PPT", "pagina": 3}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "duracion": {
+      "valor": "La duración será de 36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga. (PCAP, cláusula séptima). El PPT indica: «La duración estimada del contrato es de TRES (3) AÑOS, y comprenderá el periodo del 1 de Febrero de 2027 al 31 de enero de 2030, ambos incluidos.»",
+      "cita": [{"doc": "PCAP", "pagina": 5}, {"doc": "PPT", "pagina": 4}]
+    },
+    "prorrogas": {
+      "valor": "Sin posibilidad de prórroga. Cláusula séptima: «La duración será de 36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga.»",
+      "cita": {"doc": "PCAP", "pagina": 5}
+    },
+    "forma_pago": {
+      "valor": "PPT, apartado 4: «La facturación del suministro se podrá realizar en cuatro fases: - Suministro e instalación de las 3 licencias AEC Collection de Autodesk: 30.000,00 €, IVA no incluido, tras la instalación y puesta en funcionamiento en los tres equipos informáticos. - Servicio de Soporte Técnico del 1º Año: 1.200,00 €, IVA no incluido, al término del periodo. - Servicio de Soporte Técnico del 2º Año: 1.200,00 €, IVA no incluido, al término del periodo. - Servicio de Soporte Técnico del 3º Año: 1.200,00 €, IVA no incluido, al término del periodo.» PCAP, cláusula 21.1: «El pago de los suministros efectivamente entregados y formalmente recibidos por el Ayuntamiento se efectuará previa presentación de factura debidamente conformada, y Acta de Recepción cuando proceda. El pago del precio correspondiente al servicio de soporte y mantenimiento anual se abonará al término de cada período.» Factura: «El contratista deberá presentar la factura en un registro administrativo en el plazo de 30 días desde la fecha de la prestación. La factura deberá presentarse en formato electrónico en los supuestos que fija la Ley 25/2013 ... en estos casos la presentación de la factura en el Punto General de Acceso equivale a la presentación en un registro administrativo.» Datos de la factura: órgano de contratación, Intervención, destinatario Ayuntamiento de Antequera, oficina contable LA 0002816, órgano gestor LA 0002220 y unidad tramitadora LA 0002220. Plazo de pago: «la Administración tendrá obligación de abonar el precio dentro de los treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad de los bienes entregados». Canal: pedido electrónico, factura electrónica y pago electrónico (ANUNCIO, «Se utilizará pedido electrónico: Sí; Se aceptará factura electrónica: Sí; Se utilizará el pago electrónico: Sí»).",
+      "cita": [{"doc": "PPT", "pagina": 3}, {"doc": "PCAP", "pagina": 20}, {"doc": "PCAP", "pagina": 21}, {"doc": "ANUNCIO", "pagina": 3}]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Menor oferta económica sobre el presupuesto base de licitación",
+        "puntos": 100,
+        "como_se_calcula": "100 Puntos a la oferta más baja de las admitidas. El resto, se puntuará de manera proporcional entre ambos valores. Sólo se considerarán dos decimales. Pt=(Ofx/Oft) x Pmax. Pt= Puntuación de la oferta a valorar. Ofx= Oferta más baja. Oft= Oferta que se valora. Pmax= Puntuación máxima (100 puntos).",
+        "cita": [{"doc": "PCAP", "pagina": 10}, {"doc": "PCAP", "pagina": 11}]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Pt=(Ofx/Oft) x Pmax. Pt= Puntuación de la oferta a valorar. Ofx= Oferta más baja. Oft= Oferta que se valora. Pmax= Puntuación máxima (100 puntos).",
+      "cita": {"doc": "PCAP", "pagina": 11}
+    },
+    "anormalidad": {
+      "valor": "Cuando en aplicación de los parámetros establecidos en los criterios de valoración de las ofertas, alguna de ellas esté incursa en presunción de anormalidad, se concederá a los licitadores afectados un plazo de cinco días hábiles para que puedan presentar una justificación adecuada de las circunstancias que les permiten ejecutar dicha oferta en esas condiciones, con los criterios que se señalan al respecto en el artículo 149.4 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. El carácter anormal de las ofertas se apreciará en función de los siguientes parámetros únicamente respecto al criterio precio: Precio ofertado: De acuerdo con los parámetros establecidos en el artículo 85 del RGLCAP.",
+      "cita": {"doc": "PCAP", "pagina": 12}
+    },
+    "cita": [
+      {"doc": "PCAP", "pagina": 10},
+      {"doc": "PCAP", "pagina": 11},
+      {"doc": "PCAP", "pagina": 12},
+      {"doc": "ANUNCIO", "pagina": 4}
+    ],
+    "total_puntos": {"valor": null, "cita": {}}
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59",
+      "cita": {"doc": "ANUNCIO", "pagina": 2}
+    },
+    "lugar_presentacion": {
+      "valor": "Electrónica, obligatoriamente, a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público (https://contrataciondelestado.es). No se admitirá la presentación electrónica de plicas a través de otros medios o portales.",
+      "cita": [{"doc": "PCAP", "pagina": 8}, {"doc": "ANUNCIO", "pagina": 1}]
+    }
+  },
+  "documentacion": {"completa": true, "faltan": []},
+  "dudas_extractor": [
+    {"campo": "organo_contratacion", "motivo": "El ANUNCIO (p. 1) y el listado dan «Teniente de Alcalde de Contratación». El PCAP (pp. 14, 21 y 32) habla de «Teniente de Alcalde de Deportes y Contratación» como órgano de contratación y firmante. No consta delegación expresa. Se usa el nombre del ANUNCIO."},
+    {"campo": "titulo", "motivo": "El título del anuncio (p. 1) es el usado. La portada del PCAP (p. 1) y el anexo I (p. 33) usan otra redacción («Contrato mixto de suministro y servicios... licencias de software Autodesk... soporte técnico»; «Suministro e instalación de licencias de sofware Autodesk»), y el PPT (p. 1) dice «Suministro por suscripción de licencias de software CAD»."},
+    {"campo": "que_piden", "motivo": "El producto no es el mismo en todos los documentos: el PCAP (p. 1, cl. 1.1; p. 3) y el PPT (pp. 1-2) hablan de Autodesk AEC Collection, pero el PCAP (p. 1, p. 2 y p. 11) y el ANUNCIO (p. 3) hablan de «AutoCAD» o «Licencias de software Autocad»."},
+    {"campo": "cuanto_pagan.duracion", "motivo": "Hay tres contradicciones: (a) PCAP cl. séptima (p. 5): 36 meses desde la formalización; PPT (p. 4): periodo fijo del 1/2/2027 al 31/1/2030; (b) PPT (p. 3) dice «tres suscripciones por tres meses» y el PCAP (p. 4) «por tres años»; (c) el PPT (p. 2) fija el suministro en un plazo de un mes desde la firma, sin relación clara con la duración."},
+    {"campo": "cuanto_pagan.forma_pago", "motivo": "El PPT (p. 3) paga las licencias tras la instalación y puesta en funcionamiento, mientras que el PCAP (p. 20) las paga tras la entrega y la recepción formal («Acta de Recepción cuando proceda»). Además, la lista de la cl. 21.1 del PCAP (p. 21) salta de c) a e); no se ha completado la letra d)."},
+    {"campo": "baremo.anormalidad", "motivo": "El PCAP (p. 12) remite al artículo 85 del RGLCAP y no escribe umbrales por número de ofertas ni exclusiones para calcular medias. Solo consta el plazo de cinco días hábiles para justificar la oferta."},
+    {"campo": "baremo.total_puntos", "motivo": "El único criterio tiene «Ponderación: 100 puntos» (PCAP p. 11; ANUNCIO p. 4), pero ningún documento declara un total de puntos. Queda en null."},
+    {"campo": "cierre.fecha_hora", "motivo": "El PDF (p. 2) da «09/12/2026 a las 23:59» sin segundos. El ANUNCIO_ATOM (EndTime) y el listado dan 23:59:00 sin zona horaria. Se conserva el formato del PDF y no se convierte nada."},
+    {"campo": "cierre.lugar_presentacion", "motivo": "El ANUNCIO (p. 2) indica como «Recepción de Ofertas» una dirección postal del Ayuntamiento, pero el PCAP (p. 8, cl. 9.2) admite solo la presentación electrónica en PLACSP."}
+  ],
+  "notas": [
+    "Documentos: PCAP (36 páginas, leídas las que afectan a los campos), PPT (4 páginas, completo), ANUNCIO (PDF, 5 páginas, completo) y ANUNCIO_ATOM. documentos.json no lista CUADRO, ANEXOS ni RECTIFICACION, y ningún documento los remite. Los anexos I y II están dentro del PCAP (pp. 33 y 36). No se ha encontrado ninguna rectificación.",
+    "El ANUNCIO (pp. 1-5) y el ANUNCIO_ATOM no contienen notas del tipo «Donde se decía… ahora se dice…». Se ha comprobado en el texto completo de ambos.",
+    "IVA: 21 % = 7.056 € (PCAP p. 4; PPT p. 3); total con IVA 40.656 €. Valor estimado: 33.600 € sin IVA (PCAP p. 5, cl. cuarta; ANUNCIO pp. 1 y 3), igual al presupuesto base sin IVA. Anualidades del PCAP (p. 5): 2027: 31.200 €; 2028: 1.200 €; 2029: 1.200 €.",
+    "Plazo para presentar ofertas: quince días naturales desde el día siguiente a la publicación (PCAP p. 8, cl. 9.2). Coincide con la fecha del ANUNCIO (p. 2). Procedimiento: abierto simplificado; contrato mixto con prestación principal de suministro (PCAP p. 2; ANUNCIO p. 1). Sin lotes (PCAP p. 3, cl. 1.2). Sin variantes (PCAP p. 12, cl. undécima).",
+    "Código CPV 48321000 (ANUNCIO p. 1; PCAP p. 3). Garantía definitiva del 5 % del precio final sin IVA (PCAP p. 18, cl. decimoséptima). Sin revisión de precios (PCAP p. 5, cl. sexta).",
+    "Relación con software, web o IA: el contrato es de software. «la adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection» (ANUNCIO p. 1) y «suministro por suscripción de 3 licencias de Autodesk» (PPT p. 1). Hay componentes de nube y web: «Gestión documental en la nube» (PPT p. 2) y los productos «Autodesk Docs» y «Autodesk Drive» (PPT p. 2). El PCAP (p. 22, cl. 21.3 E) pide declarar dónde están los servidores y desde dónde se prestan los servicios asociados. No se menciona inteligencia artificial en ninguno de los documentos.",
+    "La formula del criterio se ha comprobado en la imagen de la página 11 del PCAP y coincide con el texto. No se ha transcrito de la imagen.",
+    "El texto por páginas no se ha podido guardar en data/texto/2026CONTRA000112/: la escritura de esa carpeta fue denegada por el sistema de permisos. La lectura se hizo con scripts/leer_pdf.py en modo texto."
+  ]
+}

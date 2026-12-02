@@ -1,0 +1,187 @@
+{
+  "expediente": "0098-26",
+  "organo_contratacion": "CIUDAD DE LAS ARTES Y DE LAS CIENCIAS, S.A.U. (CACSA)",
+  "titulo": "Contratación de las licencias de software de servidor para el backup y explotación de la plataforma de virtualización de CACSA en 2027",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "30200000",
+    "48000000"
+  ],
+  "que_piden": {
+    "valor": "Renovación, para 2027, del mantenimiento y la suscripción anual de Veeam Data Platform Foundation (10 sockets de Enterprise con Basic Support para licencias perpetuas y 1 suscripción de Production Support) para el backup de la plataforma de virtualización de CACSA, y adquisición de la suscripción anual de 5 licencias de Microsoft Virtual Desktop Access (VDA). Es el Lote 4 (paquetes de software y sistemas de información, pequeño suministro) del SDA TIC2/21-CC. Se contrata el producto ya existente y se entrega digitalmente la documentación de cada suscripción.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 8420.5,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 10188.81,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "1 año. Las suscripciones se renuevan por un año: Veeam Enterprise (periodo 1/1/2027 a 31/12/2027), Veeam Production Support (22/1/2027 a 21/1/2028) y Microsoft VDA (1/4/2027 a 31/3/2028).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "No están previstas prórrogas ni modificaciones.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 2
+      }
+    },
+    "forma_pago": {
+      "valor": "Facturación mensual parcial tras la recepción conforme de los suministros entregados, según la disponibilidad del adjudicatario (entrega parcial permitida). Pago por transferencia bancaria a la cuenta indicada en el alta de proveedor de CACSA, tramitada en la Sede Electrónica (https://sede.cac.es). Facturación exclusivamente electrónica a través de la Sede Electrónica de CACSA, trámite «Entrada y Registro de Facturas». Documentación a entregar con el material: documentación acreditativa de la suscripción o el mantenimiento (claves, números de serie, identificativo del contrato y datos que acrediten la propiedad de la licencia por CACSA), en formato digital, al responsable del departamento de sistemas. Plazo de pago: no consta en la invitación.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "01. Oferta económica (Subtipo: Precio; ponderación 100)",
+        "puntos": 100,
+        "como_se_calcula": "Única puntuación. Se otorga la mejor puntuación a la oferta de menor precio y, proporcionalmente, al resto en forma decreciente según la fórmula de precio. El precio unitario de cada elemento es un precio máximo que no puede ser superado.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 4
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 3
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "P = X · ( PL – OVE / PL – OME ). Donde: P: puntuación. X: máximo de puntos a otorgar a la oferta más baja que se reciba. X=100. OME: oferta más económica. OVE: oferta que se evalúa. PL: precio de licitación. Aunque se valore la oferta global de la empresa licitadora, el precio unitario de cada uno de los elementos a adquirir supone un precio máximo que no puede ser superado. (En este caso, se entiende como precio unitario de cada elemento el de cada licencia unitaria de producto, para el periodo de suscripción indicado en la licitación).",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "anormalidad": {
+      "valor": null,
+      "cita": {}
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 4
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 3
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T14:00",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "Presentación electrónica a través de PLACSP. Recepción de ofertas: Dirección General de la Ciudad de las Artes y de las Ciencias S.A., Avda. del Profesor López Piñero, 7 (46013) Valencia.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    }
+  },
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "PCAP",
+      "pagina": 1
+    },
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  }
+}

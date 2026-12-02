@@ -1,0 +1,177 @@
+{
+  "expediente": "LIC_000014/2026",
+  "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+  "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["30200000", "30213100", "30213300", "30230000", "30237400", "32420000", "32522000", "48000000", "72268000"],
+  "que_piden": {
+    "valor": "Suministro de equipamiento informático en 7 lotes para SILME, S.A.: portátiles de gama alta (8 uds.) y de gama media (2 uds.), un monitor, una licencia de AutoCAD LT por 3 años (lote 4, software), un puntero inalámbrico para presentaciones, 5 mochilas para portátiles y un punto de acceso Wi-Fi compatible con la red H3C existente. Entrega en un máximo de 14 días naturales desde la formalización o aceptación del contrato; el lote 4 se entrega por medios exclusivamente digitales.",
+    "cita": [
+      {"doc": "PCAP", "pagina": 2},
+      {"doc": "PPT", "pagina": 2},
+      {"doc": "PPT", "pagina": 6},
+      {"doc": "PPT", "pagina": 8},
+      {"doc": "PPT", "pagina": 9},
+      {"doc": "PPT", "pagina": 10},
+      {"doc": "PCAP", "pagina": 7},
+      {"doc": "ANUNCIO", "pagina": 1}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 15185.56,
+      "cita": [
+        {"doc": "PCAP", "pagina": 3},
+        {"doc": "PCAP", "pagina": 4},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 18374.53,
+      "cita": [
+        {"doc": "PCAP", "pagina": 3},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "duracion": {
+      "valor": "Termini màxim: CATORZE (14) dies naturals des de la data de la formalització/acceptació del contracte (PCAP, apartados 4 y 4.1). PPT, lote 4: «L’adquisició de la llicència de AutoCAD LT sería per 3 anys.»",
+      "cita": [
+        {"doc": "PCAP", "pagina": 5},
+        {"doc": "ANUNCIO", "pagina": 1},
+        {"doc": "PPT", "pagina": 8}
+      ]
+    },
+    "prorrogas": {
+      "valor": "Es preveu la possibilitat de pròrroga: SÍ ☐ NOX",
+      "cita": [
+        {"doc": "PCAP", "pagina": 5},
+        {"doc": "PCAP", "pagina": 4}
+      ]
+    },
+    "forma_pago": {
+      "valor": "Termini màxim de trenta (30) dies naturals des de l’entrega del subministrament de cada lot. El pagament s'efectuarà contra presentació de la factura corresponent, que es presentarà a través del Punt General d'Entrada de Factures Electròniques a la web https://face.gob.es/#/es. El codi DIR3 de SILME, S.A. és el següent: I00002380. S'haurà d'informar de la presentació de qualsevol factura per FACE mitjançant una comunicació al correu electrònic següent: servei@silme.es",
+      "cita": [
+        {"doc": "PCAP", "pagina": 8},
+        {"doc": "ANUNCIO", "pagina": 3}
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Preu",
+        "puntos": 100,
+        "como_se_calcula": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa). Tots els preus que s’inclouran en l'equació han de ser amb tots els conceptes inclosos, excepte l’IVA.",
+        "cita": [
+          {"doc": "PCAP", "pagina": 5},
+          {"doc": "PCAP", "pagina": 6}
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Per a valorar les proposicions presentades es tindrà en compte el preu sense IVA ofert pels licitadors mitjançant la següent fórmula:\nPuntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa)\nTots els preus que s’inclouran en l'equació han de ser amb tots els conceptes inclosos, excepte l’IVA.",
+      "cita": [
+        {"doc": "PCAP", "pagina": 6}
+      ]
+    },
+    "anormalidad": {
+      "valor": "A l'efecte de qualificar les ofertes que continguin possibles valors anormals o desproporcionats, s’estarà expressament, en funció del nombre d’ofertes presentades, als criteris establerts a l’article 85 del Reial Decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de Contractes de les Administracions Públiques. En cas que alguna de les ofertes incorri en algun valor anormal o desproporcionat en atenció als criteris esmentats, es seguirà el procediment previst a l’article 149 de la LCSP.\nPCAP, apartat 11.3: «... L’empresa licitadora disposarà d’un termini de CINC (5) dies hàbils a comptar des de la data de recepció de la sol·licitud, per presentar les justificacions per escrit.»",
+      "cita": [
+        {"doc": "PCAP", "pagina": 7},
+        {"doc": "PCAP", "pagina": 16}
+      ]
+    },
+    "cita": [
+      {"doc": "PCAP", "pagina": 5},
+      {"doc": "PCAP", "pagina": 6},
+      {"doc": "PCAP", "pagina": 7},
+      {"doc": "PCAP", "pagina": 16},
+      {"doc": "ANUNCIO", "pagina": 4},
+      {"doc": "ANUNCIO", "pagina": 5},
+      {"doc": "ANUNCIO", "pagina": 6},
+      {"doc": "ANUNCIO", "pagina": 7},
+      {"doc": "ANUNCIO", "pagina": 8},
+      {"doc": "ANUNCIO", "pagina": 9}
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59:00",
+      "cita": [
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"},
+        {"doc": "ANUNCIO", "pagina": 2}
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "La documentació a presentar es realitzarà a través de la PLACSP en el termini establert a l’Anunci de licitació mitjançant UN (1) SOBRE. Presentació electrònica a través de la Plataforma de Contractació del Sector Públic (PLACSP).",
+      "cita": [
+        {"doc": "PCAP", "pagina": 13},
+        {"doc": "PCAP", "pagina": 6}
+      ]
+    }
+  },
+  "citas_basicas": {
+    "organo_contratacion": [
+      {"doc": "ANUNCIO", "pagina": 2},
+      {"doc": "PCAP", "pagina": 2}
+    ],
+    "titulo": [
+      {"doc": "ANUNCIO", "pagina": 1},
+      {"doc": "PCAP", "pagina": 2}
+    ],
+    "enlace": [
+      {"doc": "ANUNCIO", "pagina": 1},
+      {"doc": "ANUNCIO_ATOM", "campo": "/entry/link/@href"}
+    ],
+    "fecha_publicacion": {"doc": "ANUNCIO", "pagina": 1}
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "El anuncio (p. 2) indica como entidad y órgano «Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.». El PCAP (p. 2, apartados 2.1 y 2.2) indica como entidad «Servei d'Informàtica Local de Menorca, S.A. (SILME, S.A.)» y como órgano la «Consellera Delegada de SILME, S.A.». No consta delegación expresa. Se conserva el valor del anuncio."
+    },
+    {
+      "campo": "cpv",
+      "motivo": "El PCAP (p. 2, apartado 1.2) añade 30237270-2 (Maletines para ordenadores portátiles), que no figura en el anuncio (p. 1 y p. 3) ni en el ATOM. Se dejan los 9 códigos del anuncio."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "El plazo de 14 días naturales es el de entrega (PCAP 4 y 4.1). El PPT (p. 8) fija para el lote 4 una licencia de 3 años. El PCAP no define la duración de la vigencia del contrato: su apartado 3 remite a 4.1 y 4.2."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "El PCAP no declara un total de puntos. El anuncio indica «Ponderación: 100» en cada lote (pp. 4-9) para el criterio Preu. Se deja en null."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "El pliego no fija umbrales de anormalidad según el número de ofertas ni exclusiones al calcular medias. Remite al art. 85 del RD 1098/2001 (no transcrito, sin añadir la norma) y al art. 149 de la LCSP. Se copia la remisión."
+    },
+    {
+      "campo": "cierre.lugar_presentacion",
+      "motivo": "El PCAP (p. 13, apartado 9) exige presentación electrónica en la PLACSP. El anuncio (p. 2, «Recepción de Ofertas») indica una dirección postal de SILME. El pliego no aclara la función de esa dirección."
+    }
+  ],
+  "notas": [
+    "Lotes (PCAP p. 3, apartado 3.1; IVA del total: 3.188,97 €): LOTE 1, ordenador portátil gama alta, 8 uds., 11.570,24 € sin IVA / 13.999,99 € con IVA, precio unitario máximo 1.446,28 € (PCAP p. 4; PPT pp. 2-6). LOTE 2, ordenador gama media, 2 uds., 1.630,00 / 1.972,30 €, precio unitario máximo 815,00 € (PPT pp. 6-8). LOTE 3, monitor 24\", 1 ud., 124,00 / 150,04 €, precio máximo 124,00 € (PPT p. 8). LOTE 4, LICENCIA DE SOFTWARE AUTOCAD LT, 1 ud., 3 años, 1.500,00 / 1.815,00 €, precio máximo 1.500,00 € (PCAP pp. 3-4; PPT pp. 8-9). LOTE 5, puntero inalámbrico, 1 ud., 41,32 / 50,00 €, precio máximo 41,32 € (PPT p. 9). LOTE 6, mochilas, 5 uds., 100,00 / 121,00 €, precio unitario máximo 20,00 € (PPT p. 10). LOTE 7, punto de acceso Wi-Fi, 1 ud., 220,00 / 266,20 €, precio máximo 220,00 € (PPT pp. 10-20). Totales: 15.185,56 € sin IVA y 18.374,53 € con IVA; el valor estimado (PCAP p. 4, 3.2) coincide con el presupuesto sin IVA.",
+    "Lote de software: LOTE 4, «Llicència de programari AutoCAD LT» (PCAP p. 3 y p. 4; ANUNCIO p. 6). Relación con software: sí, el lote 4 es una licencia de software. Además, el PCAP (p. 5, apartado 8) exige certificación oficial de distribuidor Autodesk («GOVERNMENT EXPERTISE») para el lote 4, y el PCAP (p. 7, apartado 16) exige para el lote 4 gestión 100 % digital sin soporte físico. El PPT (pp. 8-9) exige acceso a las últimas versiones, actualizaciones, exportación en .dxf y ausencia de vendor lock-in. Ningún lote es de web ni de IA; el PPT del lote 7 menciona un punto de acceso Wi-Fi, que es hardware.",
+    "Condición especial de ejecución (PCAP p. 7, apartado 16): para los lotes 1, 2, 3, 5, 6 y 7, sistema de gestión ambiental del fabricante (ISO 14001, EMAS, informe ESG u otro programa de reciclaje).",
+    "Garantía (PPT pp. 5 y 7): 3 años in situ para los lotes 1 y 2. Las garantías de los lotes 3 a 7 no constan en el PPT.",
+    "Plazo de cierre (PCAP p. 14): si el último día es sábado, domingo o festivo, el plazo se prorroga hasta las 23:59 del primer día hábil siguiente. Las ofertas fuera de plazo no se admiten. La hora del ATOM y del anuncio es peninsular y no se ha convertido.",
+    "Fecha de publicación: el anuncio (p. 1) indica «Publicado en la PLACSP el 24-11-2026 a las 15:13 horas». La estampilla de tiempo de la última página confirma 24 Nov 2026 15:13 CET.",
+    "No hay RECTIFICACION ni notas finales «Donde se decía» en el anuncio: el texto de sus diez páginas no contiene ninguna. El anuncio p. 1 tiene imágenes (escudo, logotipo) y se ha revisado en imagen; no hay tablas con datos adicionales.",
+    "Fórmula de precio (PCAP p. 6): transcrita de la imagen de la página y comparada con el texto; coinciden. Las fórmulas no se han transcrito de imagen de ninguna otra página.",
+    "PCAP p. 1 (tapa) e imágenes del PPT p. 1: logotipos, sin datos.",
+    "Remisiones sin documento: el PCAP (apartado 1.7) remite al «Informe justificatiu i de necessitat» publicado en la PLACSP; no es necesario para ningún campo. El ANNEXOS EDITABLES.docx (listado en documentos.json) no está descargado; los anexos I-IX del PCAP (pp. 25-35) son plantillas incluidas en el propio PCAP y no afectan a los campos. El LIC_000014_2026.xml no está descargado; se usa ANUNCIO_ATOM.xml.",
+    "El texto de PCAP, PPT y ANUNCIO no se ha guardado en data/texto/LIC_000014_2026/ (indicación del coordinador). La lectura se hizo con leer_pdf.py texto (solo pantalla). La herramienta Read no renderiza PDF por falta de pdftoppm."
+  ]
+}

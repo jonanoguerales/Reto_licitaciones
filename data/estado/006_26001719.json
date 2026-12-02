@@ -1,0 +1,138 @@
+{
+  "expediente": "006_26001719",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "006_26001719 InformeNecessitat.pdf: figura en documentos.json y el PCAP remite a él (pp. 3 y 17)."
+      },
+      {
+        "documento": "006_26001719 ResolucioAprovacio.pdf: figura en documentos.json."
+      },
+      {
+        "documento": "006_26001719 DEUC.pdf: figura en documentos.json; el PCAP (p. 11) indica que el DEUC se adjunta como anexo."
+      },
+      {
+        "documento": "006_26001719 DEUC.xml: figura en documentos.json."
+      },
+      {
+        "documento": "Anuncio de licitación del DOUE: el ANUNCIO_JSON lo referencia en /publicacio/publicacionsOficials/0. Es necesario para confirmar el cierre porque prevalece si hay discrepancias (PCAP, pp. 7 y 14)."
+      },
+      {
+        "documento": "Anuncio de licitación en PDF: el ANUNCIO_JSON lo referencia en /pathPdf. No figura en documentos.json y no lo he recibido."
+      },
+      {
+        "documento": "Instrucció de la Gerència Municipal y decretos de alcaldía de 22/06/2017 y 22/02/2018 sobre la fórmula de precios: el PCAP remite a ellos (p. 21). La fórmula está completa en el PCAP, así que no hacen falta para comprobar la copia."
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "enlace": [
+      "verificador (dudoso): citas_basicas.enlace es null. He revisado el texto y los hipervínculos de los dos PDF y ninguno lleva a esta licitación; el PCAP solo enlaza el perfil general (p. 7). Los dos identificadores de la URL coinciden con idExpedient y publicacioExpedientId del ANUNCIO_JSON, pero la URL completa no aparece en ningún documento.",
+      "extractor: Ningún documento contiene la URL completa: procede de data/listado.json. Sus dos identificadores coinciden con ANUNCIO_JSON /idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId, pero eso no respalda la URL entera."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): dataPublicacioReal es 2026-11-24T09:02:10.453Z, que corresponde al 24-11-2026 en hora peninsular y coincide con la ficha. Ningún PDF recibido da la fecha de publicación: las fechas del 17/11/2026 (PCAP, p. 65) y del 21/10/2026 (PPT, p. 23) son de firma.",
+      "extractor: Solo la respalda el registro: /dataPublicacioReal = 2026-11-24T09:02:10.453Z (10:02 peninsular). Para el DOUE, /publicacio/publicacionsOficials/0/dataPublicacio = 2026-11-23T23:00:00.000Z (24/11 a las 00:00 peninsular). No hay anuncio en PDF."
+    ],
+    "que_piden": [
+      "verificador (dudoso): Las páginas citadas respaldan todo lo que dice el resumen: sin desarrollos, Festival Grec, unos tres proyectos sin mínimo ni máximo, control del mantenimiento web, informes mensuales, cuadros de mando, Microsoft 365, equipo, horario y transferencia. La duda es el alcance. El objeto de la portada del PCAP y del PPT incluye «projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania», pero la cláusula 1.1.1 del PCAP y el apartado 1 del PPT concretan la planificación, la coordinación y el seguimiento solo en proyectos web. La ficha recoge la versión restringida y omite las aplicaciones y los demás servicios digitales. Los pliegos no aclaran esta diferencia.",
+      "extractor: Contradicciones sobre los requisitos del servicio. (1) ENS: PPT p. 14 exige nivel bajo; PCAP p. 58 también indica BAIX, pero p. 59 exige además las regulaciones y la acreditación de nivel MIG. El Anexo VI del PCAP (pp. 58-59) incluye un apartado para sistemas propios del proveedor que no está en el Anexo 1 del PPT (pp. 18-23). (2) Experiencia: PCAP pp. 9-10 pide 5 y 2 años en informática; PPT pp. 8-9 pide 5 años en coordinación de proyectos tecnológicos (sénior) y 2 en apoyo a su gestión (júnior). (3) Drupal: el PCAP pide al menos 40 horas de formación a ambos perfiles; el PPT pide conocimiento acreditable al sénior y formación al júnior, sin horas. (4) PCAP p. 32 (20.1.7) da acceso a una «Plataforma digital de catàleg i adquisició d’entrades» que no aparece en el objeto ni en el PPT. El resumen no incluye estos datos."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): Es copia literal de las cláusulas 10.6 y 10.7, pero al pliego le falta información para calcular los umbrales. La oferta consiste en dos precios unitarios y el Anexo V no pide un total. La p. 21 habla de un precio unitario anormalmente bajo, mientras que la p. 23 usa la media de las ofertas y, con un único licitador, la baja sobre el presupuesto neto. No aclara si se calcula por precio o sobre un total, ni cómo se ponderaría ese total.",
+      "extractor: Texto ambiguo: PCAP p. 23 (10.6) no aclara si la media y el 10 % se aplican a cada precio unitario o a un importe total. Con un único licitador, compara la bajada con el presupuesto neto, pero solo se ofertan precios unitarios (PCAP p. 49). PCAP p. 21 se refiere a precios unitarios anormalmente bajos."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El ANUNCIO_JSON indica 2026-12-28T11:00:00.000Z, que son las 12:00 en hora peninsular (UTC+1), como en la ficha. El PCAP (p. 14) confirma las 12:00, pero ningún PDF recibido da el día. Además, si hay discrepancia prevalece el anuncio del DOUE (pp. 7 y 14), que no he recibido.",
+      "extractor: El día solo lo respalda el registro: 2026-12-28T11:00:00.000Z, convertido una vez a las 12:00 peninsulares. PCAP p. 14 (9.7) confirma las 12:00, pero remite la fecha al anuncio del perfil. Si hay discrepancia, prevalece la fecha y hora del DOUE (PCAP p. 7, cláusula 6, y p. 14, 9.3), y ese anuncio no está en la carpeta: no se ha podido comparar."
+    ],
+    "cierre.lugar_presentacion": [
+      "verificador (dudoso): La cláusula 9.8 del PCAP respalda literalmente el portal, la URL y que sea la única vía. El ANUNCIO_JSON nombra el mismo portal, pero para la oferta electrónica da otra dirección: https://licitacions.bcn.cat/. La p. 15 del PCAP vincula el acceso privado de ese dominio (/login) a trámites distintos de presentar ofertas. Los documentos no aclaran si ambas direcciones llevan al mismo sitio de presentación y la ficha recoge solo una.",
+      "extractor: PCAP p. 14 (9.8) indica https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica. ANUNCIO_JSON /publicacio/dadesBasiquesPublicacio/descripcioAltres/ca indica el mismo portal con otra URL: https://licitacions.bcn.cat/. PCAP p. 15 reserva https://licitacions.bcn.cat/login para trámites distintos de la presentación de ofertas. Se conserva la del PCAP."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: PCAP p. 7 (3.1): 1 año desde el 01/01/2027 o desde el día del acta de inicio, si es posterior. PCAP p. 28 (16.1): la ejecución empieza en la fecha del acta de inicio, sin mencionar el 01/01/2027. El plazo de 1 año coincide."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: No constan el plazo de pago ni la plataforma o canal para presentar la factura electrónica. Además, PCAP p. 4 (2.1.2) fija el precio por precios unitarios y p. 28 (17.3), por la suma del coste de las prestaciones."
+    ],
+    "baremo.criterios[4]": [
+      "extractor: C2 puntúa compromisos adicionales a los mínimos de PPT 5.3 (PCAP p. 21), pero PPT p. 12 ya exige indicadores y cuadros de mando siempre actualizados. No queda claro qué es mejora."
+    ],
+    "baremo.criterios[5]": [
+      "extractor: C3 da 5 puntos por informes ejecutivos con riesgos, desviaciones y medidas correctoras, como añadido a PPT 5.3 (PCAP p. 22). PPT p. 12 ya exige un resumen ejecutivo, identificar riesgos y desviaciones y seguir las acciones correctoras; p. 15 (6.2) también incluye riesgos, desviaciones y acciones correctoras en los informes mensuales. No queda claro qué es mejora."
+    ],
+    "baremo.criterios[6]": [
+      "extractor: C4 puntúa compromisos adicionales a PPT 5.5 (PCAP p. 22), pero PPT pp. 13-14 ya exige clasificar y priorizar riesgos e incidencias y llevar un registro trazable integrado con las herramientas de seguimiento. No queda claro qué es mejora."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Alcance (posible): el objeto de la portada del PCAP (p. 1) y del PPT (p. 1) incluye aplicaciones y otros servicios digitales. La cláusula 1.1.1 del PCAP (p. 3) y el apartado 1 del PPT (p. 1) concretan la planificación, la coordinación y el seguimiento solo en proyectos web."
+    },
+    {
+      "descripcion": "Portal de presentación (posible): el PCAP (p. 14) indica https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica. El ANUNCIO_JSON (/publicacio/dadesBasiquesPublicacio/descripcioAltres/ca) indica https://licitacions.bcn.cat/. El PCAP (p. 15) vincula el acceso privado https://licitacions.bcn.cat/login a trámites distintos de presentar ofertas."
+    },
+    {
+      "descripcion": "Anormalidad (posible): el PCAP (p. 21) se refiere a cada precio unitario. La p. 23 usa la media de las ofertas y, con un único licitador, el presupuesto neto. El Anexo V (p. 49) solo pide dos precios y no un total."
+    },
+    {
+      "descripcion": "Contenido de la oferta económica: el PCAP (p. 13) exige desglosar costes directos e indirectos, beneficio industrial y gastos generales, y separar el IVA. El modelo del Anexo V (p. 49) solo tiene casillas para los dos precios por hora."
+    },
+    {
+      "descripcion": "Garantía definitiva: el PCAP (p. 27) la fija en el 5 % del presupuesto neto, pero indica 2.899,20 €. El 5 % de 57.953,80 € (pp. 1, 4 y 5) es 2.897,69 €. El ANUNCIO_JSON (/publicacio/dadesPublicacioLot/0/importGarantiaDefinitiva) repite 2.899,2."
+    },
+    {
+      "descripcion": "Precio júnior (PCAP, p. 5, comprobado en imagen): el desglose indica 576 € de Seguridad Social por hora, incompatible con el precio de 27,18 € y con el 32 % de 18 € (5,76 €). Aun con 5,76 €, los componentes suman 27,14 €. Con un beneficio del 6 % (1,08 € en vez de 1,04 €) sumarían 27,18 €."
+    },
+    {
+      "descripcion": "Costes salariales: el PCAP (p. 6) presenta 36.209,80 € y 21.744,00 € como retribución salarial con Seguridad Social. Según las horas y los precios de la p. 5, esas cifras son los precios completos (545 × 66,44 y 800 × 27,18), que también incluyen gastos y beneficio. Salarios y Seguridad Social suman 50.661,60 € en la p. 5, no 57.953,80 €."
+    },
+    {
+      "descripcion": "Criterio C2 (posible solapamiento): el PCAP (pp. 21 y 49) puntúa como mejora indicadores avanzados, cuadros de mando y actualización automatizada. El PPT (pp. 12 y 16) ya exige indicadores y cuadros de mando siempre actualizados. El PCAP pide que la mejora supere los mínimos, pero no define «avançat»."
+    },
+    {
+      "descripcion": "Criterio C3 (posible solapamiento): el PCAP (pp. 22 y 50) puntúa informes ejecutivos con riesgos, desviaciones y medidas correctoras. El PPT (pp. 4, 12 y 15) ya exige un resumen ejecutivo y ese contenido en el reporting. El PCAP no precisa qué los diferencia."
+    },
+    {
+      "descripcion": "Criterio C4 (posible solapamiento): el PCAP (pp. 22 y 50) puntúa la clasificación y priorización de incidencias y un registro trazable integrado en herramientas corporativas. El PPT ya exige clasificarlas y priorizarlas (p. 13) y tener un registro trazable integrado en las herramientas de seguimiento (p. 14), que deben ser de Microsoft 365 (p. 11)."
+    },
+    {
+      "descripcion": "Perfil sénior: el PCAP (p. 9) pide 5 años de experiencia en informática y, aparte, experiencia en gestión y coordinación sin indicar años. El PPT (p. 9) pide 5 años en coordinación de proyectos tecnológicos. En Drupal, el PCAP exige 40 horas de formación y el PPT, conocimiento acreditable sin mínimo de horas."
+    },
+    {
+      "descripcion": "Perfil júnior: el PCAP (p. 10) pide 2 años de experiencia en informática. El PPT (p. 9) pide 2 años de apoyo a la gestión de proyectos tecnológicos o digitales. El PCAP exige 40 horas de formación en Drupal y el PPT no fija un mínimo."
+    },
+    {
+      "descripcion": "Nivel del ENS: el PPT (p. 14) exige nivel bajo. El Anexo VI del PCAP indica nivel bajo en la p. 58, pero en la p. 59 añade como obligatorias las medidas y la acreditación de nivel medio."
+    },
+    {
+      "descripcion": "Interlocutor de seguridad: para los servicios con sistemas municipales, el Anexo VI del PCAP (pp. 52 a 57) remite al Departament de Seguretat de l’IMI. El Anexo 1 del PPT (pp. 18 a 23) remite a la Dirección de Seguridad de la Información de BIT. Dentro del PCAP, las pp. 58 y 59 también pasan a referirse a BIT."
+    },
+    {
+      "descripcion": "Sistemas accesibles (posible): el PCAP (p. 32) prevé acceder a la «Plataforma digital de catàleg i adquisició d’entrades». El alcance del PPT (pp. 1 a 8) no menciona esa plataforma."
+    },
+    {
+      "descripcion": "Sobre C: el PCAP (p. 23) llama «avaluables mitjançant judici de valor» a los criterios del sobre C. Según las pp. 13, 17 y 20 y el propio título de la cláusula 10.4.5 (p. 23), son automáticos y los juicios de valor van en el sobre B."
+    },
+    {
+      "descripcion": "Comunicación inclusiva: el PCAP la incluye entre las medidas (p. 3) y adjunta un protocolo que la trata como condición especial de ejecución (pp. 60 y 61). No figura entre las condiciones especiales de la cláusula 20.1 (pp. 30 a 32)."
+    },
+    {
+      "descripcion": "Subcontratación sin comunicar (posible): el PCAP (p. 33) prevé una penalización de hasta el 5 % del precio del contrato. La p. 38 prevé hasta el 50 % del importe del subcontrato o la resolución."
+    },
+    {
+      "descripcion": "Pago a subcontratistas (posible): para la obligación de justificar los pagos en plazo, el PCAP (p. 30) la considera esencial y prevé hasta un 10 % del importe de adjudicación. La p. 35 califica como grave el incumplimiento de las obligaciones de justificación del art. 217.1 LCSP, y la p. 38 limita las faltas graves al 6 % del precio."
+    },
+    {
+      "descripcion": "Remisión interna: el PCAP (p. 8) sitúa las reglas de conducta en la cláusula 30, que no existe. Están en la cláusula 29 (pp. 2, 40 y 41), a la que sí remiten las pp. 37 y 38."
+    },
+    {
+      "descripcion": "Paginación: el índice del PCAP (p. 2) sitúa el Anexo V en la p. 48 y el Anexo VI en la p. 51, pero empiezan en las pp. 49 y 52. La numeración indica 59 páginas y el PDF tiene 65, porque los protocolos adjuntos (pp. 60 a 65) no están numerados."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "expediente": "2026000129/SERV/HAC",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "Dec Responsable.doc (declaración responsable; el PCAP p.24-25 contiene el Anexo I)",
+        "necesario_para": []
+      },
+      {
+        "documento": "Anexo II.doc (acuerdo de encargado; el PCAP p.26-28 contiene el Anexo II)",
+        "necesario_para": []
+      },
+      {
+        "documento": "Mod Proposicion.doc (modelo de proposición; el PCAP p.23 contiene el modelo)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El ANUNCIO (pp.1-2) indica 'Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos', pero el PCAP p.4 indica que el órgano competente es el 'Concejal Delegado de Modernización Administrativa y Digitalización', por delegaciones de la Junta de Gobierno Local. Hay delegación y denominaciones distintas, por lo que no puede darse como correcto.",
+      "extractor: El PCAP (p. 4) atribuye la competencia al Concejal Delegado de Modernización Administrativa y Digitalización, por delegación de la Junta de Gobierno Local (acuerdos de 26/06/2023 y 13/07/2023, modificados). El anuncio (p. 1) y el ATOM nombran la Concejalía Delegada. Se usa el nombre del anuncio y se anota la delegación."
+    ],
+    "cuanto_pagan.importe_con_iva": [
+      "verificador (dudoso): La tabla del PCAP p.4, el ANUNCIO p.1 y el ATOM dan 30.492 € con IVA, y los lotes suman 14.429,25 + 16.062,75 = 30.492. Pero el texto del PCAP p.4 (apartado 3.A) dice 'asciende a 30.942,00 Euros (IVA incluido)', lo que contradice a su propia tabla. Los documentos se contradicen y la ficha recoge uno de ellos.",
+      "extractor: El PCAP (p. 4, apartado A) dice «30.942,00 Euros (IVA incluido)», pero su tabla de la misma página y el anuncio dan 30.492,00 €. Se usa 30.492 €, que cuadra con 25.200 € + 21 % IVA."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Lo que transcribe es fiel al PCAP p.15 (abonos mensuales según prestaciones, factura conformada, códigos DIR3 GE0003029, GE0003030 y GE0003042) y al ANUNCIO p.3 (factura electrónica y pago electrónico). Pero omite una condición de pago del PCAP p.20 (apartado 25.b): las penalidades impuestas se hacen efectivas mediante deducción de las cantidades que deban abonarse al contratista. El PCAP p.19 fija penalidades por lote (facturación mensual del lote). La forma de pago queda incompleta.",
+      "extractor: Ningún documento consultado fija el plazo de pago a proveedores. El PCAP (p. 15) solo dice «abonos mensuales» previa factura conformada."
+    ],
+    "titulo": [
+      "extractor: El título del anuncio (p. 1) es el oficial. El PCAP (pp. 1 y 3) usa otra denominación: «Servicio de mantenimiento del sistema de firma electrónica biométrica y de control de presencia»."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: Contradicción de fechas: el PCAP (p. 5) y el anuncio (p. 3) cuentan los tres años desde la fecha que se fije en la adjudicación; el PPT (p. 6) fija inicio el 1/11/2026 (lote 1) y el 15/11/2026 (lote 2). Ambos inicios son anteriores a la publicación (24/11/2026) y a la fecha de cierre, así que no se pueden verificar."
+    ],
+    "baremo.formula_precio": [
+      "extractor: La fórmula se ha comprobado en la imagen de la p. 8 y coincide con el texto. Pero el PCAP no contiene los umbrales de temeridad según el número de ofertas, ni las exclusiones al calcular medias, ni los plazos para justificar la oferta. Remite al art. 85 RGLCAP (p. 9) y no lo transcribe. No hay PPT ni CUADRO que lo complete.",
+      "extractor: Añadida por el orquestador al revisar la ficha: la fórmula es literal (PCAP p. 8), pero parece invertida. Con Ofx = mayor porcentaje de baja y Ofi = baja de la oferta valorada, una oferta con menos baja obtendría más puntos, incluso más de 100, y con baja 0 no se puede calcular. No se corrige: conviene consultarlo con el órgano de contratación."
+    ],
+    "baremo.anormalidad": [
+      "extractor: Se copia la remisión del PCAP (p. 9), sin añadir la norma. El texto no define los umbrales de anormalidad. Se remite al art. 85 RGLCAP, que no está en la documentación."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: Fecha y hora coinciden en el anuncio (p. 2, 10/12/2026 23:59) y en el PCAP (p. 9, «décimo día hábil», 23:59). El plazo en días hábiles no se ha recalculado, según la regla. El ATOM (EndDate/EndTime) no declara zona horaria y no se ha convertido."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Importe con IVA dentro del PCAP: el apartado 3.A del texto indica 30.942,00 € (IVA incluido), mientras que su propia tabla y el ANUNCIO indican 30.492,00 €. Los lotes y el IVA al 21 % cuadran con 30.492 €.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Inicio de la prestación: el PCAP p.5 dice que la duración se cuenta 'en la fecha que se disponga en la adjudicación', mientras que el PPT fija el 1 de noviembre de 2026 (lote 1) y el 15 de noviembre de 2026 (lote 2), con acta de inicio si la formalización se retrasa. Afecta a lotes[].inicio_prestacion y a cuanto_pagan.duracion.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        },
+        {
+          "doc": "PPT",
+          "pagina": 9
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción en el plazo: el PCAP fija un plazo de 'décimo (10) día hábil' desde la publicación (24/11/2026), y el ANUNCIO fija el cierre el 10/12/2026 a las 23:59. No se ha calculado la fecha a partir del plazo de días, pero el calendario de días hábiles podría dar otra fecha. Conviene confirmar la fecha con la PLACSP.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Órgano: el ANUNCIO habla de la 'Concejalía Delegada de Modernización Administrativa y Digitalización', y el PCAP p.4 del 'Concejal Delegado de Modernización Administrativa y Digitalización', con delegaciones de la Junta de Gobierno Local.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "Identificadores de expediente: el ANUNCIO y el PCAP p.1 'Referencia del contrato' usan 2026000129/SERV/HAC, pero el PCAP p.1 también indica 'Número de expediente 136/2026/TRAM' y el PCAP p.23 usa 'Expte. 136/2026/TRAM'.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 23
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Denominación: el PCAP p.1 describe el objeto como 'Servicio de mantenimiento del sistema de firma electrónica biométrica y de control de presencia', mientras que el ANUNCIO y el PPT usan 'Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica'.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible matiz sobre el lugar de presentación: el ANUNCIO p.2 incluye un bloque 'Recepción de Ofertas' con una dirección postal (Hacienda y Contratación, Plaza Mayor 1), mientras que el PCAP p.9 y el ANUNCIO p.1 establecen que la presentación es solo electrónica por PLACSP.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    }
+  ]
+}

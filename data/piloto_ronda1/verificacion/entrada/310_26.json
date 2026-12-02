@@ -1,0 +1,103 @@
+{
+  "expediente": "310/26",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48218000"
+  ],
+  "que_piden": {
+    "valor": "Suministro (renovación, actualización y derechos de uso) de licencias DocuWare para mantener la plataforma de gestión documental ya implantada en modo on-premise, sin pasar a cloud o SaaS. Incluye actualizaciones, soporte y mantenimiento de las integraciones existentes en lo necesario para conservar la compatibilidad. Como prestación accesoria, una bolsa estimada de 50 horas de consultoría técnica para actuaciones puntuales de actualización, adaptación o migración de la plataforma; no es un mantenimiento ordinario y continuado.",
+    "cita": {
+      "doc": "PPT",
+      "pagina": 1
+    }
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 23170.0,
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 4
+      }
+    },
+    "importe_con_iva": {
+      "valor": 28035.7,
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 4
+      }
+    },
+    "duracion": {
+      "valor": "El plazo de duración será de 36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 5
+      }
+    },
+    "prorrogas": {
+      "valor": "Ampliación de plazo: no procede",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 5
+      }
+    },
+    "forma_pago": {
+      "valor": "Periodicidad: una única factura por cada año de licencia, así como las horas técnicas que en su caso sean utilizadas, deberán de quedar justificadas. El pago se realizará mediante factura que contendrá el suministro realizado. Se presentará obligatoriamente, haciendo uso de la Plataforma FACe, habilitada por el Ministerio de Hacienda y Administraciones Públicas del Gobierno de España o a través de Sede Electrónica del Ayuntamiento.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 14
+      }
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "PRECIO",
+        "puntos": 75,
+        "como_se_calcula": "P = 75 * (PL-Pov) / (PL-Pob) Donde: P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja."
+      },
+      {
+        "criterio": "EXPERIENCIA DE AÑOS EN DOCUWARE",
+        "puntos": 25,
+        "como_se_calcula": "Se valorará con un máximo de 25 puntos la experiencia específica acreditada del licitador en la implantación, mantenimiento, soporte, actualización e integración de soluciones DocuWare, especialmente en entornos on premise. La puntuación se asignará del siguiente modo: • Más de 5 años de Partner acreditada: 2 puntos • Más de 10 años de Partner acreditada: 5 puntos • Más de 15 años de Partner acreditada: 8 puntos • Más de 20 años de Partner acreditada: 10 puntos Experiencia en entornos on premise y de complejidad equivalente • Experiencia acreditada en 1 o 2 entornos on premise de complejidad equivalente: 2 puntos • Experiencia acreditada en 3 o 4 entornos on premise de complejidad equivalente: 4 puntos • Experiencia acreditada en 6 o 7 entornos on premise de complejidad equivalente: 8 puntos • Experiencia acreditada en 8 o más entornos on premise de complejidad equivalente: 10 puntos Disponibilidad de personal técnico certificado • 1 técnico certificado: 1 punto • 2 técnicos certificados: 3 puntos • 3 técnicos certificados: 4 puntos • 4 o más técnicos certificados: 5 puntos"
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "formula_precio": {
+      "valor": "P = 75 * (PL-Pov) / (PL-Pob) Donde: P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "Se considerará que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas. Se seguirá el procedimiento establecido en el artículo 149 LCSP.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 11
+      }
+    },
+    "cita": {
+      "doc": "CUADRO",
+      "pagina": 8
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": null,
+      "cita": null
+    },
+    "lugar_presentacion": {
+      "valor": "En formato electrónico: Plataforma de Contratación del Sector Público",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "expediente": "8004330008-2026-0011604",
+  "organo_contratacion": "Diputació de Tarragona",
+  "titulo": "Subministrament de la plataforma de gestió de tíquets (GLPI) per la Diputació de Tarragona",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48331000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/organ/nom"
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de la plataforma de tíquets GLPI en modalidad SaaS para la Diputació de Tarragona y los Consells Comarcals del Camp de Tarragona, Terres de l’Ebre y Baix Penedès. Incluye la licencia GLPI Network Standard (hasta 50 usuarios técnicos y 5.000 activos), el alojamiento en una nube privada del adjudicatario (dentro del EEE y con una disponibilidad mensual mínima del 99,00 % en horario laboral) y el mantenimiento avanzado: resolución de incidencias, copias de seguridad y sesiones informativas. La plataforma debe entregarse operativa (catálogo de servicios, tíquets, inventario y base de conocimiento), con acceso a los datos por base de datos o API REST, y al final del contrato se entrega un volcado completo de la base de datos.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 32
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 7
+      },
+      {
+        "doc": "PPT",
+        "pagina": 8
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 57600.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 69696.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "4 anys. La data prevista d'inici és l’1 de gener de 2027. En el cas de que la data de formalització sigui posterior a aquesta data, la data d'inici serà la data de formalització.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Pròrroga: ( ) SI ( x ) NO",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "forma_pago": {
+      "valor": "Pel que fa a les subscripcions dels productes en modalitat Cloud, es realitzaran pagaments anuals un cop aquestes s’activin i s’hagin efectuat les corresponents comprovacions per part dels tècnics de la Diputació. Pagaments anuals a l’inici de la subscripció de la llicència, 2027, 2028, 2029 i 2030. Les factures hauran de ser emeses electrònicament en format Facturae mitjançant el punt general d'entrada de factures electròniques de la seu electrònica de la Diputació o mitjançant el servei e.Fact del Consorci d’Administració Oberta de Catalunya (CAOC). Han de constar les següents dades: Ens amb competències en comptabilitat pública i contractació: DIPUTACIÓ DE TARRAGONA. Unitat responsable de la contractació: TECNOLOGIA MUNICIPAL. CODI DIR 3: Oficina comptable: L02000043; Òrgan gestor: L02000043; Unitat tramitadora: GE0017682. Núm. exp. contractació: 8004330008-2026-0011604. El pagament del subministrament s'efectuarà una vegada sigui lliurat i rebut de conformitat, prèvia presentació de la factura degudament conformada, que podrà comprendre un o diversos lliuraments, i de l’acta de Recepció quan sigui procedent. Les factures han de contenir les dades corresponents al DIR 3 segons apareixen en l'apartat X del quadre-resum i s'han de presentar en format electrònic en els supòsits que fixa Llei 25/2013, de 27 de desembre, d'Impuls a la Factura Electrònica i Creació del Registre comptable de Factures del Sector Públic. A cada factura caldrà adjuntar el certificat d'estar al corrent de deutes amb la Tresoreria General de la Seguretat Social. Igualment, la Diputació de Tarragona podrà exigir, prèviament al tràmit de cada factura, que l'empresa contractant presenti documentació acreditativa del compliment de les seves obligacions laborals amb el personal adscrit a l’execució del contracte, com poden ser els documents RLC (Relació liquidació cotitzacions) i RNT (Relació nominal treballadors) del mes anterior o el justificant de la transferència de les nòmines.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "1 - CRITERI: Oferta econòmica",
+        "puntos": 20,
+        "como_se_calcula": "Les ofertes econòmiques superiors a l’import base de licitació estaran excloses. L’oferta amb una baixa major sobre el l’import base de licitació tindrà la puntuació màxima (20 punts) Tots els imports contemplats alhora d’obtenir la valoració econòmica, és consideraran SENSE IVA. P_v = [1 − ((O_v − O_m) / IL) × (1 / VP)] × P. On: VP= 1; IL = 57.600,00 €",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 41
+        }
+      },
+      {
+        "criterio": "2.1. Millora de la disponibilitat de la plataforma",
+        "puntos": 10,
+        "como_se_calcula": "Es puntuarà el compromís de l'empresa licitadora d'oferir un percentatge de disponibilitat mensual superior al mínim obligatori del 99,00%. L’assignació de punts el realitzarà de manera automàtica segons el document oficial aportat: − Nivell Alt (2 punts): S’aporta un document oficial del proveïdor de núvol on es demostra i certifica una disponibilitat de la infraestructura d’entre el 99,01% i el 99,49%. − Nivell Avançat (5 punts): S’aporta un document oficial del proveïdor de núvol on es demostra i certifica una disponibilitat de la infraestructura d’entre el 99,50% i el 99,74%. − Nivell Excel·lent (10 punts): S’aporta un document oficial del proveïdor de núvol on es demostra i certifica una disponibilitat de la infraestructura igual o superior al 99,75%.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 41
+        }
+      },
+      {
+        "criterio": "2.2. Millores de manteniment",
+        "puntos": 15,
+        "como_se_calcula": "Es valoraran les millores que superin les prestacions mínimes del PPT fins a un màxim de 15 punts, a raó de 5 punts per apartat. L’assignació de punts es realitzarà de manera automàtica segons el compromís adquirit pels licitadors a la seva declaració: I. Ampliació de l’horari de manteniment base: màxim 5 punts Es puntuarà l’extensió de la franja horària de l’atenció al client i suport tècnic, triant una de les opcions següents (no acumulables): - Opció A (2 punts): Ampliació del suport a les tardes de dilluns a dijous de 8.30h fins a les 17.30h i els divendres de 08.30h a 15.00h de forma ininterrompuda. - Opció B (3,5 punts): Ampliació del suport de dilluns a divendres (de 8.30h a 17.30h) i matins de dissabte (de 09.00h a 14.00h). - Opció C (5 punts): Suport ampliat de dilluns a divendres (de 08.00h a 20.00h) i dissabtes complets (de 9.00h a 18.00h). II. Minimització de l’efecte de les aturades de manteniment: màxim 5 punts Es valorarà que les aturades per manteniment programat que provoquin la indisponiblitat temporal de la plataforma es restringeixin a franges de menor impacte sobre l’horari laboral dels ajuntaments i Consells Comarcals, triant una de les opcions següents (no acumulables): - Opció A (2 punts): Realitzar el manteniment a partir de les 17.00h i fins les 6.00h. - Opció B (3,5 punts): Compromís de realitzar les aturades exclusivament de nit (de 20.00h a 6.00h) de dilluns a divendres o en dissabtes al matí (fins les 14.00h). - Opció C (5 punts): Compromís de realitzar les aturades exclusivament durant el cap de setmana (des de dissabte a les 14.00h fins diumenge a les 22.00h), garantint zero afectació en dies laborables o dissabtes al matí. III. Millores en la política de còpies de seguretat: màxim 5 punts Es valorarà l’increment de la freqüència i les garanties de conservació de dades (backups), triant una de les opcions següents (no acumulables): - Opció A (2 punts): Realitzar una còpia de seguretat completa al dia i establir una retenció quinzenal (15 dies naturals). - Opció B (3,5 punts): Realitzar dues (2) còpies de seguretat completes al dia (cada 12 hores) amb retenció mensual (30 dies). - Opció C (5 punts): Realitzar dues (2) còpies completes al dia seguint el principi de l’estàndard d’or (Regla 3-2-1) i augmentar la retenció de les dades fins als seixanta (60) dies naturals. Regla 3-2-1: • 3 còpies de dades (l’original més dues còpies de seguretat) • 2 suports diferents (per exemple: un disc local NAS o un altre servidor) • 1 còpia fora de línia (al núvol o en una ubicació física diferent per protecció contra incendis o ransomware)",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 41
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 42
+          }
+        ]
+      },
+      {
+        "criterio": "2.3. Plugins addicionals subministrats",
+        "puntos": 30,
+        "como_se_calcula": "La inclusió de mòduls addicionals i capacitats d'Intel·ligència Artificial orientades a optimitzar la gestió del helpdesk, l'inventari i l'atenció als usuaris, obtindrà una puntuació (fins a un màxim de 30 punts), que s'assignarà sumant els punts dels apartats següents als quals el licitador es comprometi a la seva declaració. I. Connexió de connexió remota integrada: 10 punts Es valorarà que l’empresa licitadora pugui implementar la integració d’un sistema de control i assistència remota dins del mateix entorn de GLPI (tipus plugin per als programaris de Remote Management com AnyDesk, TeamViewer, RustDesk, Apache Guacamole o similars). Una eina amb integració nativa avançada en l’entorn GLPI que permeti obrir una sessió d’escriptori remot amb l’usuari final, sense necessitat de cap programa específic de control remot instal·lat a l’ordinador personal. Ha de permetre als tècnics llançar la sessió de control remot directament des de la fitxa del tiquet o de l’actiu inventariat. II. Eines avançades II.a) Automatització del helpdesk i tiquets: 10 punts Es valorarà la inclusió de motors d’Intel·ligència Artificial per a la classificació i l’enrutament automàtic de les incidències entrants. El sistema ha de ser capaç de llegir el text o correu de l’usuari, categoritzar la incidència, assignar-li una prioritat inicial i adreçar-la al grup de suport corresponent sense intervenció humana. II. b) Assistent virtual i respostes intel·ligents: 5 punts Es valorarà la implementació d’un assistent virtual interactiu (Chatbot) basat en IA generativa o en models de llenguatge integrat a la interfície d’usuari o canals corporatius. II. c) Manteniment predictiu d'actius i anàlisi de riscos: 5 punts Es valorarà la inclusió d’un mòdul d’anàlisi de dades avançat aplicat a l’inventari tecnològic de la plataforma. El sistema ha de creuar l’històric de tiquets amb els actius per preveure quins servidors o equips tenen més risc de fallada a curt termini, així com generar alertes proactives de substitució o revisions.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 42
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 43
+          }
+        ]
+      },
+      {
+        "criterio": "2.4. Explotació de dades i integració amb eines de Diputació",
+        "puntos": 15,
+        "como_se_calcula": "I. Millora de l’explotació de dades i analítica integrada: 10 punts II. Integració amb SITMUN: 5 punts Es valorarà l’aportació d’una API o mecanisme d’integració per tal que el SITMUN, el sistema d’informació territorial municipal de Diputació de Tarragona, pugui reflectir la informació de l’inventari del GLPI en les diverses capes, visualitzar-la i reflectir-la segons diferents paràmetres de consulta.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 43
+        }
+      },
+      {
+        "criterio": "2.5. Integració avançada i accessibilitat en dispositius mòbils",
+        "puntos": 10,
+        "como_se_calcula": "Es valorarà positivament que l'oferta inclogui mecanismes d'integració avançada per a mobilitat, complementaris a la interfície web (que tot i ser responsive no dota els dispositius d’algunes funcionalitats), dissenyada per als tècnics de suport. - Sistema de notificacions en temps real: 7 punts L'adjudicatari haurà d'implementar un mòdul, connector o desenvolupament que enviï notificacions (tipus push) als terminals dels tècnics davant d'esdeveniments com alta de tiquets d'alta prioritat, assignacions o canvis d'estat. S'admetran sistemes basats en aplicacions mòbils natives o bé passarel·les d'integració directa amb les eines de xat comunes (com per exemple Microsoft Teams, Slack, canals de Whatsapp, Telegram o similars). - Gestió documental integrada a la mobilitat …….. 3 punts Es puntuarà la inclusió de mòduls o aplicacions complementàries que permetin als tècnics de camp realitzar accions natives des del dispositiu mòbil, tals com: o Captura fotogràfica des de la càmera i adjunt automàtic al tiquet o Consulta i aportació de fitxers al gestor documental o Consulta de manuals tècnics o documents de procediments i resolucions allotjats a la base de coneixement Nota: Totes les llicències d'ús de l'APP de gestió i dels mòduls mòbils per als usuaris i tècnics hauran d'estar incloses en el preu ofert, garantint el seu correcte funcionament i l'actualització de versions durant tota la vigència del contracte.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 43
+        }
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "formula_precio": {
+      "valor": "P_v = [1 − ((O_v − O_m) / IL) × (1 / VP)] × P. On: VP= 1; IL = 57.600,00 €",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 41
+      }
+    },
+    "anormalidad": {
+      "valor": "La determinació de les ofertes que presentin uns valors anormalment baixos s’ha de dur a terme en funció dels límits i els paràmetres objectius establerts a continuació. • Si concorre una empresa licitadora, es considera que l’oferta és anormal si compleix els dos criteris següents: o Que l’oferta econòmica sigui un 25% més baixa que el pressupost de licitació. o Que la puntuació que li correspongui en la resta de criteris d’adjudicació diferents del preu sigui superior al 80% de la puntuació total. • Si concorren dues empreses licitadores, es considera oferta anormal la que compleixi el criteri següent: o Que la puntuació total que li correspongui en la suma de punts de tots els criteris d’adjudicació sigui superior en més d’un 20% a la puntuació total més baixa. • Si concorren tres o més empreses licitadores, es considera oferta anormal la que compleixi un dels dos criteris següents: o Quan no hi ha cap puntuació per sota del 90% de la mitjana aritmètica de totes les puntuacions: que la puntuació de la oferta sigui superior en més d’un 10% a la mitjana aritmètica de totes les puntuacions. o Quan hi ha puntuacions per sota del 90% de la mitjana aritmètica de totes les puntuacions: Que, un cop excloses les puntuacions inferiors al 90% de la mitjana aritmètica de totes les puntuacions, la puntuació de la oferta sigui superior en més d’un 10% a la mitjana aritmètica de les puntuacions que no han estat excloses. Quan s’identifiqui una proposició que pugui ser considerada anormal es donarà audiència al licitador que l’hagi presentat perquè justifiqui la valoració de l’oferta i precisi les condicions de la mateixa, en un termini no superior a 5 dies hàbils des de l’enviament del requeriment de la justificació. En tot cas, l’òrgan de contractació rebutjarà les ofertes si comproven que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, incloent l'incompliment dels convenis col·lectius sectorials vigents. S'entendrà en tot cas que la justificació no explica satisfactòriament el baix nivell dels preus o costos proposats pel licitador, quan aquesta sigui incompleta o es fonamenti en hipòtesi o pràctiques inadequades des del punt de vista tècnic, jurídic o econòmic. En cas de no justificar l’oferta es considerarà com una retirada injustificada de la proposició, que podria donar lloc a la prohibició de contractar prevista a l’article 71.2 de la LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 17
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 41
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 42
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 43
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 44
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-02T14:00",
+      "cita": {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "Les ofertes electròniques s'hauran de presentar mitjançant el sobre electrònic que estarà disponible a la Plataforma de contractació electrònica de la Diputació de Tarragona, a l’adreça https://pdc.diputaciodetarragona.cat/.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "El PCAP identifica a la Diputació de Tarragona como «administració contractant» (p. 1) y habla de «l’òrgan de contractació» sin decir qué órgano concreto es. La reposición se presenta «davant la presidenta de la Diputació» (p. 30; también p. 6), pero ningún documento la señala como órgano de contratación ni menciona una delegación. El ANUNCIO_JSON da «Diputació de Tarragona». El decreto de aprobación, que podría aclararlo, no está en la carpeta."
+    },
+    {
+      "campo": "titulo",
+      "motivo": "Las fuentes no coinciden: listado.json usa como título la descripción del objeto. Se toma la denominación del ANUNCIO_JSON, que coincide con la portada del PCAP (p. 1). La portada del PPT dice «per a la Diputació» (p. 1). No hay anuncio en PDF."
+    },
+    {
+      "campo": "enlace",
+      "motivo": "Sin cita: la URL completa solo está en listado.json. El ANUNCIO_JSON solo contiene los identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId)."
+    },
+    {
+      "campo": "fecha_publicacion",
+      "motivo": "Solo la respalda el ANUNCIO_JSON (2026-11-24T12:38:06.710Z, 13:38 hora peninsular). No hay anuncio en PDF."
+    },
+    {
+      "campo": "que_piden",
+      "motivo": "Los documentos no son coherentes. 1) El PCAP marca «N. MANTENIMENT: NO» (p. 4), pero incluye el mantenimiento en el objeto (p. 1) y en el presupuesto (p. 32), igual que el PPT (p. 6-7). 2) El objeto es SaaS, pero el PPT habla de una licencia «on-premise» instalada en una nube privada del adjudicatario (p. 5-6). 3) El PPT descarta la modalidad Basic «per no estar limitada en 10 usuaris» (p. 5), aunque antes dice que admite hasta 10 (p. 4). La cláusula 1 del PCAP (p. 10) da prevalencia al PCAP frente a otros documentos, pero no resuelve sus contradicciones internas: se mantiene el mantenimiento, que respaldan el objeto y el presupuesto."
+    },
+    {
+      "campo": "cuanto_pagan.prorrogas",
+      "motivo": "El cuadro marca «NO» (PCAP p. 4) y no prevé importe de prórrogas (p. 3), pero la cláusula general 2.1.6 dice que «El contracte podrà ser prorrogat per l'òrgan de contractació» con el preaviso del apartado L (p. 12), que no fija ninguno. Se conserva el dato específico del cuadro. No hay una regla de prevalencia entre el cuadro y el clausulado. El ANUNCIO_JSON también indica que no se prevén."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "No consta el plazo de pago en días. El cuadro prevé pagos anuales al inicio de la suscripción, tras la activación y las comprobaciones (p. 5); la cláusula 3.1 exige entrega y recepción de conformidad (p. 21), y la 5.1 sitúa la recepción de los contratos de tracto sucesivo al final (p. 28). Además, el cuadro solo habla de «les subscripcions dels productes en modalitat Cloud»: no dice de forma expresa si incluye el mantenimiento."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "El pliego solo define VP e IL (p. 41). No define P_v, O_v, O_m ni P. Se copia sin completar."
+    },
+    {
+      "campo": "baremo.criterios[0]",
+      "motivo": "La fórmula no define P_v, O_v, O_m ni P (p. 41)."
+    },
+    {
+      "campo": "baremo.criterios[1]",
+      "motivo": "Se puntúa el compromiso de disponibilidad mensual de la plataforma, pero los niveles se asignan según un documento del proveedor de nube sobre la disponibilidad de la infraestructura (p. 41). El mínimo del PPT se refiere a la aplicación y se calcula en horario laboral (PPT p. 6). No queda claro si ambas medidas son equivalentes."
+    },
+    {
+      "campo": "baremo.criterios[3]",
+      "motivo": "El anexo XII suma los puntos de los apartados II.a, II.b y II.c (p. 42-43), pero el modelo de oferta los presenta como «Opció A», «Opció B» y «Opció C» (p. 40), igual que las opciones no acumulables de 2.2. No indica si se puede marcar más de una ni a qué apartado corresponde cada una. «Connexió de connexió remota» es una errata del pliego (p. 40 y 42)."
+    },
+    {
+      "campo": "baremo.criterios[4]",
+      "motivo": "El apartado I, «Millora de l’explotació de dades i analítica integrada» (10 puntos), no explica qué se valora (p. 43). El modelo de oferta solo permite marcar Sí o No (p. 40)."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "Ningún documento declara el total; solo figuran los máximos de cada criterio (20 y 80, p. 41)."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "Texto ambiguo. Con un solo licitador, no aclara si «la puntuació total» es el máximo del baremo, el máximo de los demás criterios o la puntuación obtenida, ni si «un 25% més baixa» es una baja exacta o mínima (p. 43-44). Tampoco indica si se compara con el presupuesto con o sin IVA."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "Solo la respalda el ANUNCIO_JSON: 2026-12-02T13:00:00.000Z (UTC), es decir, las 14:00 en hora peninsular. Coincide con listado.json, que sale de los mismos datos. El PCAP remite al anuncio (p. 13), que no está en PDF."
+    },
+    {
+      "campo": "cierre.lugar_presentacion",
+      "motivo": "Las direcciones no coinciden: el PCAP indica pdc.diputaciodetarragona.cat (p. 1 y 13). El ANUNCIO_JSON da www.pdc.diputaciodetarragona.cat en /publicacio/dadesBasiquesPublicacio/descripcioAltres/ca y otra dirección, en econtractacio.diputaciodetarragona.cat (idExpediente=35527), en /publicacio/dadesPublicacio/adrecaElectronicaPresentacioOfertes/ca. Se conserva la del PCAP; no se ha comprobado si ambas llevan al mismo portal."
+    }
+  ],
+  "notas": [
+    "El cuadro resumen (p. 1-6) y los anexos (p. 32-53) están dentro del PDF del PCAP: se citan como PCAP.",
+    "La fórmula del precio se ha transcrito de la imagen de la página 41 del PCAP, donde se lee entera. La capa de texto la desordena.",
+    "Se han mirado las imágenes de las páginas 4, 5, 6, 32, 40, 41, 42, 43 y 44 del PCAP. La tabla de facturación de la página 6 se ha ordenado según la imagen, con puntuación para separar las celdas. La imagen grande de esas páginas es la banda lateral con el logotipo.",
+    "En los textos copiados solo se han unido los saltos de línea y las palabras cortadas con guion al final de línea. En las fórmulas se usa P_v para los subíndices.",
+    "Valor estimado: 59.904,00 € (57.600,00 € más 2.304,00 € por modificaciones previstas del 4 %; sin importe de prórrogas; PCAP p. 3). No es el presupuesto base.",
+    "Presupuesto anual sin IVA: licencia 3.600,00 €, hosting 4.800,00 € y mantenimiento avanzado 6.000,00 €; total 14.400,00 € al año durante 4 años (PCAP p. 32).",
+    "Los pliegos piden niveles distintos del ENS: «MIG» en el cuadro (PCAP p. 2) y certificación de «Nivell ALT» en el anexo XIII (PCAP p. 46). El anexo XIII también exige ser, como mínimo, Silver Partner de GLPI. El incumplimiento es causa de resolución.",
+    "El índice de anexos (PCAP p. 9) no incluye los anexos I, VII, VIII, X, XI y XIV. El clausulado remite a algunos de ellos, como el VIII (subcontratación, p. 22) y el XIV (penalidades, p. 27), pero no hacen falta para la ficha.",
+    "El PCAP remite a la memoria justificativa para las necesidades (p. 11) y el sistema de determinación del precio (p. 3). La memoria y el decreto de aprobación figuran en documentos.json, pero no están en la carpeta. No se han consultado; los importes ya están en el PCAP. El ANUNCIO_JSON cubre los datos del anuncio, con las dudas correspondientes.",
+    "La oferta puede enviarse en dos fases: primero la huella electrónica y después la oferta, en un máximo de 24 horas (PCAP p. 13). Se presenta en un sobre único (p. 15) y hay que estar dado de alta antes en el registro de licitadores de la plataforma (p. 13).",
+    "Modelo de oferta (PCAP p. 40): el precio se escribe con IVA y desglosado, pero se valora sin IVA (p. 41). Si el importe y el desglose no coinciden, prevalece el desglose.",
+    "El ANUNCIO_JSON coincide con los pliegos en los importes, la duración (4 años), el CPV y los puntos (20 de precio y 80 de mejoras, en criterisAdjudicacio). No declara el total de puntos. /publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs = false y /publicacio/dadesPublicacioLot/0/prorroguesPrevistes = false.",
+    "Los criterios de desempate están en las páginas 44-45 del PCAP. La numeración del PPT tiene una errata: el apartado de duración es el 3 en el índice (p. 2) y el 2 en el texto (p. 8)."
+  ]
+}

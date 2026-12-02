@@ -1,0 +1,115 @@
+{
+  "expediente": "CONMIX-0310/2026",
+  "errores_deterministas": [
+    {
+      "campo": "cierre.fecha_hora",
+      "error": "falta o no tiene el formato AAAA-MM-DDTHH:MM"
+    }
+  ],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "La portada indica «Expedient: CONMIX-0310/2026».",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "La portada identifica a la entidad contratante como «AJUNTAMENT DE REUS». Es el nombre de la entidad. El pliego lo aprobó por decreto el regidor delegado del Àrea de Serveis Generals, Hisenda i Bon Govern (PCAP p. 52).",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "titulo": {
+      "veredicto": "dudoso",
+      "motivo": "El texto coincide literalmente con el apartado A (p. 4), salvo los saltos de línea, pero es la descripción del objeto. El título de la portada (p. 1) es más corto: «SUBMINISTRAMENT D’UN SISTEMA DE DIGITALITZACIÓ I CLASSIFICACIÓ AUTOMÀTICA DE DOCUMENTS DE L’ARXIU EN PAPER DE RRHH I D’UN XATBOT PER L’ESPAI LABORAL». El contenido no se contradice, pero los PDF no confirman que la descripción sea el título oficial del anuncio.",
+      "cita": {"doc": "PCAP", "pagina": 1}
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "Pasa el control de formato, pero ni la URL ni sus identificadores aparecen en el texto del PCAP o del PPT. El PCAP solo da otra dirección, la del perfil del contratante (pp. 23 y 27). No se ha accedido a la red.",
+      "cita": null
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "Pasa el control determinista (2026-11-24), pero los PDF no dan la fecha de publicación del anuncio. El PCAP solo muestra la aprobación del 19/11/2026 (p. 52) y la firma electrónica del 23/11/2026. Ninguna acredita la publicación.",
+      "cita": null
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "Los cuatro códigos coinciden sin el dígito de control: 48983000-2, 72420000-0, 72200000-7 y 72212220-7. No falta ni sobra ninguno. El orden es distinto: el PCAP empieza por 48983000 y la ficha por 72212220. El PCAP no dice cuál es el principal.",
+      "cita": {"doc": "PCAP", "pagina": 5}
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "El contenido es fiel a los pliegos, pero la página citada no lo respalda todo. PCAP p. 4 confirma el sistema con IA, el funcionamiento y soporte en la nube durante 1 año, la digitalización a cargo de RRHH, el chatbot, el contrato mixto y la ausencia de lotes. No menciona la separación en expedientes ni que el sistema trabaje con documentos ya escaneados por el Ayuntamiento. Esos detalles están en PPT p. 5 (escaneo municipal y separación delegada en el sistema) y p. 6 (agrupación en expedientes), que la ficha no cita.",
+      "cita": {"doc": "PPT", "pagina": 5}
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "El modelo de oferta, presentado «IVA exclòs», indica «Preu total 1+2+3 (preu màxim 28.181,76€)». Coincide con la duración inicial del cuadro B2 (p. 5) y con la suma 18.798,50 + 3.759,70 + 5.623,56. No es el valor estimado, que es de 33.818,11 € e incluye un 20 % de posibles modificaciones. Con un 21 % de IVA resultan 34.099,93 €.",
+      "cita": {"doc": "PCAP", "pagina": 58}
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "El apartado B3 indica «34.099,93€, IVA inclòs». La suma 27.295,42 + 6.804,51 coincide. Hay diferencias de 0,01 € en otros desgloses: 22.746,19 + 4.549,24 = 27.295,43 (p. 5), y las anualidades suman 34.099,92 aunque su total declarado es 34.099,93 (p. 8). El total declarado es el mismo en ambas páginas.",
+      "cita": {"doc": "PCAP", "pagina": 5}
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el apartado D, salvo los saltos de línea: un año y seis meses, con 6 meses de entrega y 1 año posterior de soporte. El PPT confirma ambos plazos (pp. 4-5). La cláusula 4 del PCAP (p. 21) remite al apartado D, pero cuenta el plazo «des del dia l'acceptació», no desde el día siguiente a la formalización (aceptación). Es una discrepancia interna sobre el inicio y no cambia la duración. La ficha recoge el apartado D.",
+      "cita": {"doc": "PCAP", "pagina": 9}
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null. La cláusula 4 (p. 21) dice que el contrato se podrá prorrogar según el apartado D, pero ese apartado (p. 9) no prevé ninguna prórroga. El valor estimado (p. 5) solo suma la duración inicial y las modificaciones. No hay datos para concretar una prórroga, y un null no puede ser correcto.",
+      "cita": {"doc": "PCAP", "pagina": 21}
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con los dos primeros párrafos del apartado 18 del PPT, salvo los saltos de línea. El apartado FACTURACIÓ del PCAP (p. 9) remite a ese apartado. La cláusula 27 del PCAP (p. 40) añade el pago contra factura electrónica y no lo contradice.",
+      "cita": {"doc": "PPT", "pagina": 35}
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Sistema de digitalización y clasificación: el texto, el precio máximo de 18.798,50 € sin IVA y «fins a 67 punts» coinciden literalmente. La fórmula y el redondeo a dos decimales se aplican a todas las propuestas económicas.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "Asistente virtual o chatbot: el texto, el precio máximo de 3.759,70 € sin IVA y «fins a 13 punts» coinciden literalmente. La fórmula y el redondeo a dos decimales se aplican a todas las propuestas económicas.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "correcto",
+      "motivo": "Soporte, mantenimiento y servicio en la nube: el texto, el precio máximo de 5.623,56 € sin IVA y «fins a 20 punts» coinciden literalmente. La fórmula y el redondeo a dos decimales se aplican a todas las propuestas económicas.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "El apartado H indica «CRITERIS AUTOMÀTICS (FINS A 100 PUNTS)», y 67 + 13 + 20 = 100. El apartado F (p. 9) habla de «un únic criteri d’adjudicació», mientras que el apartado H puntúa por separado tres precios. No cambia el total. Las menciones a otros aspectos que «es valorarà» no tienen puntos y figuran en las contradicciones.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula Pi = Pmax * (IMax – Ov ) / (IMax – Om), sus definiciones y el redondeo a dos decimales coinciden literalmente.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el apartado I, salvo los saltos de línea. Incluye los cuatro supuestos según el número de licitadores, las reglas de exclusión y nueva media, y el trámite legal. Se aplica al precio global, que es la suma de todos los precios ofertados.",
+      "cita": {"doc": "PCAP", "pagina": 15}
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null y el script da error. El PCAP solo fija 10 días hábiles desde el día siguiente a la publicación del anuncio, con prórroga al primer día hábil si el último es inhábil. No da fecha ni hora concretas. La cláusula 11.2 (p. 26) remite al plazo del anuncio, que no está entre los documentos recibidos. El null refleja que falta el dato, pero no puede ser correcto.",
+      "cita": {"doc": "PCAP", "pagina": 18}
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con el apartado U.c, salvo los saltos de línea. El apartado F (p. 9) y la cláusula 11.2 (p. 26) también indican la herramienta «presentació telemàtica d’ofertes».",
+      "cita": {"doc": "PCAP", "pagina": 18}
+    }
+  },
+  "contradicciones_pcap_ppt": [
+    "Criterios de valoración: el apartado H del PCAP (p. 13) solo puntúa tres precios (67 + 13 + 20 = 100), y la cláusula 14.1 (p. 30) remite a ese apartado. El PPT dice que «es valorarà» otros aspectos, sin asignarles puntos: arquitectura (p. 13), disponibilidad, rendimiento y prestaciones (p. 16), diseño gráfico (p. 28), mejora del horario de cobertura (p. 29), equipo de soporte y experiencia (p. 31) y medios personales (p. 38). El PCAP repite la mención a los medios personales en la p. 12, así que también hay una incoherencia interna. La ficha recoge los criterios con puntos del apartado H."
+  ],
+  "global": "dudoso"
+}

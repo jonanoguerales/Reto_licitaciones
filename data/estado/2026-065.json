@@ -1,0 +1,119 @@
+{
+  "expediente": "2026-065",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "20260331_DECLARACION RESPONSABLE.pdf (listado en documentos.json; no recibido)",
+        "necesario_para": []
+      },
+      {
+        "documento": "MODELO OFERTA.xlsx (listado en documentos.json; no recibido)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "titulo": [
+      "verificador (dudoso): El anuncio (y el ATOM, título) escribe A3NNUVA, mientras que el PCAP y el PPT escriben A3INNUVA. La ficha recoge la versión del anuncio. Los documentos se contradicen.",
+      "extractor: El título del anuncio (p. 1) dice «A3NNUVA»; el PCAP (p. 1) y el PPT (p. 1) dicen «A3INNUVA». Se copia el título oficial del anuncio, literal; probablemente es una errata del anuncio."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): La ficha recoge el plazo de pago (PCAP, apartado O), pero omite condiciones del mismo expediente: el anuncio indica «Se aceptará factura electrónica: No», frente a la presentación de facturas por correo electrónico del PCAP; el PCAP dice que las penalidades se deducen de la facturación y que no se prevén pagos directos a subcontratistas.",
+      "extractor: Contradicción: el PCAP (p. 8) prevé factura mensual enviada a facturas@calvia2000.es, pero el anuncio (p. 3) indica «Se aceptará factura electrónica: No» y «Se utilizará pedido electrónico: No». Se copia el PCAP y se anota la diferencia."
+    ],
+    "baremo.criterios[2]": [
+      "verificador (dudoso): Diagnóstico y resolución de incidencias, 5 puntos. La copia del método es exacta, pero el PCAP no define tramos de puntuación (Excelente/Buena/Suficiente/Insuficiente) para este apartado 2.2. Falta el cálculo de la puntuación.",
+      "extractor: El apartado 2.2 (PCAP p. 13) describe la metodología del criterio, pero no define escala de niveles ni reparto de puntos entre ellos. Se copia el texto sin completarlo."
+    ],
+    "baremo.criterios[4]": [
+      "verificador (dudoso): Organización del soporte, priorización y escalado, 5 puntos. La lista de elementos coincide con el apartado 2.4 del PCAP, pero el pliego no define tramos de puntuación para este apartado.",
+      "extractor: El apartado 2.4 (PCAP pp. 13-14) describe la metodología, pero no define escala de niveles ni reparto de puntos entre ellos. Se copia el texto sin completarlo."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El valor es null. El PCAP da 80 (precio) y 20 (juicios de valor) y los criterios suman 100, pero no hay un total declarado. El validador solo comprueba la suma.",
+      "extractor: El PCAP (p. 12) declara ponderaciones de 80 % y 20 % y puntuaciones «hasta 80» y «hasta 20»; la suma de los criterios da 100, pero ningún documento declara un total de puntos expreso. Se deja en null."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): La ficha copia correctamente «Los indicados reglamentariamente», pero el pliego no fija ningún parámetro objetivo de ofertas anormalmente bajas. Falta la información.",
+      "extractor: El PCAP (p. 7, apartado K) remite a «los indicados reglamentariamente», sin umbrales, exclusiones ni plazo de justificación. Las cláusulas administrativas generales (PCAP p. 16, publicadas en el perfil) no se han recibido y podrían contener esos parámetros."
+    ],
+    "organo_contratacion": [
+      "extractor: El PCAP (p. 1) escribe «GERENCIA CALVIÀ 2000, S.A» y el anuncio (p. 1) «Gerencia Calviá 2000». El ATOM sitúa la gerencia bajo «Calviá 2000, S.A.» como grupo matriz. No consta delegación. Se toma el nombre del anuncio."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "extractor: El importe figura como presupuesto máximo/indicativo bajo el sistema de «precios máximos unitarios» (PCAP p. 2, A.2), no como importe cierto. Los importes anuales (PCAP p. 3, B.1: 22.150 + 19.150 + 19.150) suman 60.450. Se copia el valor tal cual."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: El PCAP (p. 3) cuenta los 3 años desde la formalización del contrato; el PPT (p. 5) no fija el inicio. El PCAP (p. 4) y el PPT (p. 3) remiten la fecha de inicio del suministro al PPT, que a su vez la remite a lo que determine el pliego. El inicio no queda claro."
+    ],
+    "baremo.formula_precio": [
+      "extractor: La fórmula se comprobó en la imagen de PCAP p. 12 y coincide con el texto. No constan umbrales de ofertas anormales, exclusiones al calcular medias ni plazos para justificar la oferta. Tampoco se define cuándo una oferta es «válida» (OfM)."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Nombre de la aplicación: A3NNUVA en el título del anuncio y del ATOM frente a A3INNUVA en el PCAP, el PPT y el propio anuncio (requisito de Partner Gold).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Facturación: el anuncio indica «Se aceptará factura electrónica: No», mientras que el PCAP exige presentar la factura por correo electrónico (facturas@calvia2000.es).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "Punto de arranque del plazo: el PCAP cuenta los 3 años desde la formalización del contrato y deja el inicio del suministro «según lo especificado en PPT», pero el PPT no fija fecha de inicio y cuenta los 30 días de migración desde el inicio del contrato.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "Sistema de adjudicación: el anuncio figura como «Precio más bajo», mientras que el PCAP aplica una fórmula proporcional (OfM / OfP) x PUN. Posible diferencia de denominación.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      ]
+    }
+  ]
+}

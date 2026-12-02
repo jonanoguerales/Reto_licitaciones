@@ -1,0 +1,107 @@
+{
+  "expediente": "26/ANT/59252",
+  "citas_basicas": {
+    "organo_contratacion": {"doc": "PCAP", "pagina": 1},
+    "titulo": {"doc": "ANUNCIO_ATOM", "campo": "/entry/title"},
+    "enlace": {"doc": "ANUNCIO_ATOM", "campo": "/entry/link/@href"},
+    "fecha_publicacion": [
+      {"doc": "ANUNCIO_ATOM", "campo": "/entry/updated"},
+      {"doc": "ANUNCIO_ATOM", "campo": "/entry/ContractFolderStatus/ValidNoticeInfo[DOC_CN]/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/IssueDate"}
+    ]
+  },
+  "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+  "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["48000000"],
+  "que_piden": {
+    "valor": "Suministro de la licencia Signals ChemDraw University Edition Medium para 151 a 300 usuarios, con mantenimiento y soporte de un año, para la docencia en varios centros de la Universidad de Sevilla. Incluye soporte técnico telefónico y la actualización automática de versiones del software durante la vigencia del contrato, como renovación de la licencia vigente hasta el 10/11/2026. El prestador debe cumplir la Política de Seguridad de la Información y el Esquema Nacional de Seguridad de la Universidad.",
+    "cita": [
+      {"doc": "PPT", "pagina": 1},
+      {"doc": "ANEXOS", "pagina": 1},
+      {"doc": "ANEXOS", "pagina": 2}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {"valor": 21098.0, "cita": {"doc": "ANEXOS", "pagina": 1}},
+    "importe_con_iva": {"valor": 25528.58, "cita": {"doc": "ANEXOS", "pagina": 1}},
+    "duracion": {
+      "valor": "Entrega/puesta a disposición: 11/11/2026 o fecha de formalización si fuese posterior. Duración: hasta el 10/11/2027.",
+      "cita": {"doc": "ANEXOS", "pagina": 1}
+    },
+    "prorrogas": {"valor": "No procede", "cita": {"doc": "ANEXOS", "pagina": 1}},
+    "forma_pago": {
+      "valor": "Facturación anual anticipada a partir del 1 de enero de 2027. Las facturas se presentan en FACe con el número de expediente de reserva y los códigos DIR del Anexo I (Código Órgano Gestor U01700001, Código Unidad Tramitadora U01700208, Código Oficina Contable U01700167, Código Órgano Proponente 18605110). Cada línea de la factura debe indicar la fecha de la prestación o el periodo facturado; el transporte, el embalaje, la puesta en marcha y la formación no se facturan por separado. Destinatario de las facturas: administracion-sic@us.es. Plazo de pago: no consta en los documentos.",
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 1},
+        {"doc": "ANEXOS", "pagina": 2},
+        {"doc": "ANEXOS", "pagina": 3},
+        {"doc": "PCAP", "pagina": 16}
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Valoración económica del precio",
+        "puntos": 100,
+        "como_se_calcula": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+        "cita": {"doc": "ANEXOS", "pagina": 5}
+      }
+    ],
+    "formula_precio": {
+      "valor": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+      "cita": {"doc": "ANEXOS", "pagina": 5}
+    },
+    "anormalidad": {
+      "valor": "Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas.",
+      "cita": {"doc": "ANEXOS", "pagina": 5}
+    },
+    "cita": [
+      {"doc": "ANEXOS", "pagina": 5},
+      {"doc": "PCAP", "pagina": 10},
+      {"doc": "PCAP", "pagina": 20}
+    ],
+    "total_puntos": {"valor": 100, "cita": {"doc": "ANEXOS", "pagina": 5}}
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T18:00:00",
+      "cita": [
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndDate"},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndTime"}
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Exclusivamente de forma electrónica, a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público.",
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 4},
+        {"doc": "PCAP", "pagina": 6}
+      ]
+    }
+  },
+  "documentacion": {"completa": true, "faltan": []},
+  "dudas_extractor": [
+    {"campo": "titulo", "motivo": "Solo consta en ANUNCIO_ATOM; falta el anuncio en PDF. La portada del PPT (p. 1) usa otro encabezado: «Contratación del suministro de la licencia Signals Chemdraw University Edition Medium (151 a 300 usuarios), con cobertura de mantenimiento y soporte de un año»."},
+    {"campo": "enlace", "motivo": "Solo consta en ANUNCIO_ATOM (link href); falta el anuncio en PDF para confirmarlo."},
+    {"campo": "fecha_publicacion", "motivo": "Solo consta en ANUNCIO_ATOM (updated 2026-11-24T10:29:50.010+01:00 e IssueDate DOC_CN). Coincide con listado.json, pero no es comprobación independiente."},
+    {"campo": "cierre.fecha_hora", "motivo": "Solo ANUNCIO_ATOM (EndDate 2026-12-10, EndTime 18:00:00). Falta el anuncio en PDF y ningún pliego fija la fecha de cierre. El registro no declara zona horaria: no se ha convertido."},
+    {"campo": "cuanto_pagan.importe_con_iva", "motivo": "ANEXOS p1 (apartado 08) indica para 2027: 21.098,00 + 4.031,83 de IVA no deducible 9% = 25.129,83 (RC 25.130,00), distinto del total de 25.528,58 del apartado 06 (IVA 4.430,58). Se usa el apartado 06 sin recalcular. El documento «0 Autorizacion Admon Reajuste Anualidades.pdf» aparece en documentos.json y no se ha descargado."},
+    {"campo": "cuanto_pagan.duracion", "motivo": "ANEXOS p1 fija el periodo hasta el 10/11/2027 (unos 12 meses desde el 11/11/2026), mientras ANUNCIO_ATOM declara un PlannedPeriod de 10 meses. Se copia el pliego."},
+    {"campo": "cuanto_pagan.forma_pago", "motivo": "No consta el plazo de pago en días. PCAP p16 remite al art. 198 LCSP sin fijar plazo."},
+    {"campo": "baremo.formula_precio", "motivo": "Los documentos no definen «oferta más baja» ni «oferta licitador», ni contienen umbrales según el número de ofertas, exclusiones al calcular medias ni plazos para justificar ofertas anormales. No se completan."},
+    {"campo": "baremo.anormalidad", "motivo": "Remisiones distintas: ANEXOS p5 remite al art. 85 del RD 1098/2001; PCAP p20 menciona ofertas anormalmente bajas según el art. 149 LCSP. Se copia la de ANEXOS p5 y no se resuelve la discrepancia."}
+  ],
+  "notas": [
+    "ANUNCIO en PDF no descargado. Afecta a titulo, enlace, fecha_publicacion y cierre.fecha_hora, que solo constan en ANUNCIO_ATOM (registro, sin páginas). El órgano sí se confirma en PCAP p1.",
+    "Notas finales del anuncio (regla 9): no se pueden leer porque falta el PDF. ANUNCIO_ATOM no contiene notas tipo «donde se decía». documentos.json no lista RECTIFICACION.",
+    "Documentos de documentos.json no descargados y no usados: «05 Modelos PCAP.docx» (modelos de formularios) y «0 Autorizacion Admon Reajuste Anualidades.pdf» (ver cuanto_pagan.importe_con_iva).",
+    "CPV 48000000-8 «Paquetes de software y sistemas de información» (ANEXOS p1; ANUNCIO_ATOM).",
+    "Valor estimado y presupuesto base sin IVA coinciden (21.098,00 €): ANEXOS p1, apartados 05 y 06.a.",
+    "Procedimiento: ANEXOS p1 indica «abierto simplificado con valor estimado inferior a 60.000 €» y admite empresas no inscritas en ROLECE. PCAP p2 habla de «procedimiento abierto». No es un campo de la ficha.",
+    "Variantes: NO. Mejoras: no se admiten como criterio (ANEXOS p1, apartados 09 y 10). Garantía definitiva: no procede; plazo de garantía «La vigencia de misma» (ANEXOS p1, apartado 14). Lugar de entrega: Universidad de Sevilla (ANEXOS p1, apartado 11). PCAP p4 fija un máximo de cinco años con prórrogas, pero ANEXOS p1 dice «No procede».",
+    "Condición especial de ejecución: transparencia fiscal (ANEXOS p2, apartado 21).",
+    "Fórmula de precio transcrita de la imagen de ANEXOS p5 y comprobada: coincide con el texto.",
+    "Relación con software, web o IA: sí con software. «Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios» (ANEXOS p1) y «Actualización de versiones automáticas del software durante la vigencia del contrato» (PPT p1). No consta servicio web ni IA en los documentos."
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "expediente": "2611MS04",
+  "organo_contratacion": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+  "titulo": "Subcripció llicències RedHat",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48700000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/organ/nom"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 18
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 24
+      },
+      {
+        "doc": "PPT",
+        "pagina": 1
+      }
+    ],
+    "titulo": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+    },
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de la suscripción de licencias de productos Red Hat para la Corporació Catalana de Mitjans Audiovisuals, SA, sin división en lotes. Hay que renovar por un año más las suscripciones actuales, en mantenimiento hasta el 14/01/2027: 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes), y 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard. Los pliegos identifican los números de los contratos Red Hat de esas suscripciones.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 18
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 25
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 22000.0,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 18
+      }
+    },
+    "importe_con_iva": {
+      "valor": 26620.0,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 18
+      }
+    },
+    "duracion": {
+      "valor": "Durada inicial: 1 any. Els terminis de les prestacions començaran a comptar des del dia que s’estipuli en el contracte i si no se n’estipula cap de concret, començaran des del dia de la formalització del contracte.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Pròrrogues: NO: X",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 19
+      }
+    },
+    "forma_pago": {
+      "valor": "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura. La factura haurà de dur, com a màxim, la data del dia 30 del mes en que s’hagin executat les prestacions i haurà de ser rebuda per part de la CCMA, SA, abans del dia 5 del mes següent a la data de la factura. D’acord amb el que estableix la Llei 25/2013, de 27 de desembre, d’impuls de la factura electrònica i creació del registre comptable de factures en el sector públic, les factures s’han de signar amb signatura avançada basada en un certificat qualificat, i han d’incloure, necessàriament, el número de comanda. El format de la factura electrònica i signatura s’han d’ajustar al que disposa l’annex 1 de l’Ordre ECO/306/2015, de 23 de setembre, per la qual es regula el procediment de tramitació i anotació de les factures en el Registre comptable de factures en l’àmbit de l’administració de la Generalitat de Catalunya i el sector públic que en depèn. La plataforma e.FACT és el punt general d’entrada de factures electròniques de l’Administració de la Generalitat de Catalunya i del seu Sector Públic. Les dates de pagament previstes de les factures es podran consultar a la web del proveïdor de la web 3cat (https://epc.ccma.cat/Proveidor/index.jsf) previ registre per accedir a l’espai privat. K. CONDICIONS ESPECIALS DE PAGAMENT: No: X",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Criteris automàtics: Preu",
+        "puntos": 100,
+        "como_se_calcula": "La proposició econòmica s’ha de formular conforme al model que s’adjunta com a Annex 4. El preu màxim de licitació és de 22.000,00€, IVA no inclòs. Per valorar el criteri objectiu de l’oferta econòmica, les ofertes seran puntuades rebent la màxima puntuació l’oferta més baixa i la resta disminuint la puntuació proporcionalment a l’augment de les respectives ofertes i d’acord amb la següent fórmula: P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant. ▪ En cas que un licitador deixi en blanc la seva oferta econòmica la Mesa de contractació entendrà que el preu ofert correspon a l’import màxim de licitació. ▪ En el cas que un licitador ofereixi el/s concepte/s a valorar sense cost (0€) es considerarà que la proposta té valor d'1€. ▪ En el cas que un licitador superi l'import màxim de licitació d'algun dels aspectes a valorar serà exclòs de la licitació.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 20
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 21
+          }
+        ]
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    },
+    "formula_precio": {
+      "valor": "Per valorar el criteri objectiu de l’oferta econòmica, les ofertes seran puntuades rebent la màxima puntuació l’oferta més baixa i la resta disminuint la puntuació proporcionalment a l’augment de les respectives ofertes i d’acord amb la següent fórmula: P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 20
+      }
+    },
+    "anormalidad": {
+      "valor": "En relació al criteri de l’oferta econòmica, quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades, i d’acord amb el que s’estableix a l’article 149 de la LCSP, la Mesa de Contractació apreciarà, en el seu cas, que aquesta proposició no pot ser complida com a conseqüència de la inclusió de valors anormals o desproporcionats. Per valorar si una oferta és anormal o desproporcionada es prendrà com a referència el preu de l'oferta econòmica, si el preu de l’oferta és un 20% inferior al de la mitjana, es considerarà la temeritat de la proposta. En aquest supòsit, la Mesa de Contractació demanarà a l’empresa afectada, un informe justificatiu de la viabilitat de la seva oferta, que haurà de ser lliurat en el termini màxim de cinc dies hàbils des de la notificació. A la vista d’aquest informe i del que elaboraran els serveis tècnics de la CCMA, SA, la Mesa de Contractació podrà declarar l’oferta d’anormalment baixa i, per tant, l’exclourà de la classificació. Les sol·licituds de justificació es duran a terme a través de la funcionalitat que a aquest efecte té l’eina de Sobre Digital, mitjançant la qual s’adreçarà un correu electrònic a l’adreça o les adreces assenyalades per les empreses licitadores en el formulari d’inscripció, amb l’enllaç per a què accedeixin a l’espai de l’eina en què han d’aportar la documentació corresponent. Aquest requeriment es comunicarà a l’empresa mitjançant comunicació electrònica a través de l’e-NOTUM, integrat amb la Plataforma de Serveis de Contractació Pública.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 21
+      }
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 20
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 21
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T13:00:59",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "Les empreses poden presentar les seves ofertes en únicament i exclusiva per mitjà telemàtic a la Plataforma de la Contractació Pública de la Generalitat de Catalunya des del perfil del contractant de la CCMA, SA. https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/perfil/CCMASA",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "La CCMA, SA figura como entidad contratante (ANUNCIO_JSON /organ/nom; PCAP p. 18 y 24; PPT p. 1), pero los pliegos hablan de «l’òrgan de contractació» sin decir qué órgano o cargo de la sociedad lo ejerce ni si actúa por delegación."
+    },
+    {
+      "campo": "titulo",
+      "motivo": "Solo lo respalda el registro: no hay anuncio en PDF. Se copia con su errata («Subcripció»). La portada del PCAP (p. 1) dice «CONTRACTACIÓ DEL SUBMINISTRAMENT DE LA SUBSCRIPCIÓ DE LLICÈNCIES DE REDHAT» (también p. 24 y 25; PPT p. 1, con «PER LA CONTRACTACIÓ DEL...»). El título de data/listado.json es en realidad la descripción del objeto (/publicacio/dadesBasiquesPublicacio/descripcio/ca), por eso no se usa."
+    },
+    {
+      "campo": "enlace",
+      "motivo": "Sin cita: la URL completa procede de data/listado.json. El registro solo contiene sus identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId). El PCAP (p. 4 y 5) solo da la URL general del perfil del contratante."
+    },
+    {
+      "campo": "fecha_publicacion",
+      "motivo": "Solo la respalda el registro (2026-11-24T09:42:05.336Z; la planificada, /dataPublicacioPlanificada, es del mismo día). Los pliegos solo indican «novembre» de 2026."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "No se fija la fecha de inicio: el PCAP (p. 2) la remite al contrato o, en su defecto, a su formalización. El PPT (p. 1) pide renovar un año más unas suscripciones en mantenimiento hasta el 14/01/2027, sin aclarar si el año empieza al terminar ese periodo."
+    },
+    {
+      "campo": "cuanto_pagan.prorrogas",
+      "motivo": "El cuadro marca «NO: X» (PCAP p. 19) y el registro coincide (/publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs = false), pero el PCAP (p. 18) dice que el valor estimado incluye «l'import previst per les possibles pròrrogues». El valor estimado es igual al presupuesto base (22.000,00 €). Se conserva la marca expresa del apartado C, al que remite la cláusula cuarta (p. 2)."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "La cláusula 16.1 (PCAP p. 9) remite al apartado J para las condiciones especiales de pago, pero J es la revisión de precios (p. 21) y esas condiciones están en K, marcado «No» (p. 22). Además, la factura se vincula al mes en que se ejecutan las prestaciones, sin aclarar cuándo se considera ejecutada una suscripción anual ni si hay un pago único."
+    },
+    {
+      "campo": "baremo.criterios[0]",
+      "motivo": "El PCAP (p. 20) remite al modelo de oferta del «Annex 4», que no existe en el documento; según la p. 19, el modelo es el Annex 2 (p. 25). Se excluye a quien supere el máximo «d'algun dels aspectes a valorar» (p. 21), pero solo consta un precio máximo global. No se dice expresamente si Om y Ov se toman sin IVA, aunque el precio máximo se indica sin IVA. El registro no detalla criterios (/publicacio/dadesPublicacioLot/0/criterisAdjudicacio está vacío)."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "El pliego no declara un total: «Fins a 100 punts» (PCAP p. 20) es el máximo del único criterio."
+    },
+    {
+      "campo": "baremo.anormalidad",
+      "motivo": "Texto ambiguo (PCAP p. 21): dice «un 20% inferior» a la media, sin aclarar si incluye bajas superiores al 20 %, si la oferta analizada entra en la media ni qué ocurre si hay una sola oferta. Se copia literalmente."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "El PCAP (p. 4) fija el límite en las 13:00:59 del 09/12/2026; las ofertas recibidas desde las 13:01:00 son extemporáneas. El registro coincide: /publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud = 2026-12-09T12:00:59.999Z (UTC), es decir, 13:00:59 peninsular. En data/listado.json, PLACSP indica 13:00:59 y la API catalana 13:00:00, ambas sin zona: hay una diferencia de 59 segundos."
+    }
+  ],
+  "notas": [
+    "El cuadro de características (p. 18-22) y los anexos 1 y 2 (p. 23-25) están dentro de PCAP.pdf, por lo que se citan como PCAP. No hay anuncio en PDF; se usa ANUNCIO_JSON.",
+    "documentos.json incluye tres documentos no descargados: informe justificativo, resolución de aprobación y certificado de disponibilidad presupuestaria. Los pliegos no remiten a ellos para ningún campo. No se han consultado; la resolución podría aclarar qué órgano aprueba el expediente.",
+    "Valor estimado: 22.000,00 €, IVA no incluido (PCAP p. 18), igual al presupuesto base. El registro coincide en los importes y en el IVA del 21 %.",
+    "Procedimiento: «PROCEDIMENT OBERT SIMPLIFICAT» en la portada (PCAP p. 1), «Obert Més Simplificat» en el cuadro (p. 19) y «Obert simplificat abreujat» en el registro.",
+    "La cláusula 16.2 (PCAP p. 9) remite al apartado K para la revisión de precios, pero está en J (p. 21), donde se marca «No».",
+    "La cláusula 2.1 (PCAP p. 2) habla de «prestació dels serveis», mientras que la portada, el cuadro (p. 18), el PPT y el registro lo tratan como suministro. La unidad encargada del seguimiento es el «Departament de Ciberseguretat» (p. 22).",
+    "Solvencia: «No aplica» en el PCAP (p. 19); el registro dice «VEURE PLECS».",
+    "Fórmula comparada con la imagen de la página 20 del PCAP: coincide con el texto. También se han revisado las imágenes de las páginas 18, 19, 21, 22 y 25.",
+    "La tabla del Annex 2 (PCAP p. 25) sale desordenada como texto y se ha leído en la imagen: sus productos, unidades y números de contrato coinciden con el PPT (p. 1). El total lleva un «(*)» sin nota explicativa.",
+    "El Annex 1 (PCAP p. 23) contiene un «48/55» suelto, que parece un resto de otro documento. No afecta a ningún campo.",
+    "No se han encontrado instrucciones dirigidas a un asistente en los documentos.",
+    "Orquestador: se recuperan los segundos del cierre (PCAP p. 4: 13:00:59), que el extractor había quitado por el formato."
+  ]
+}

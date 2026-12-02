@@ -1,0 +1,389 @@
+{
+  "expediente": "2026CONTRA000112",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El número 2026CONTRA000112 consta literalmente en el anuncio y en el PCAP; el formato es válido.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "El anuncio (y el ATOM) nombran «Teniente de Alcalde de Contratación del Ayuntamiento de Antequera», pero el PCAP nombra «Teniente de Alcalde de Deportes y Contratación» (cláusula decimocuarta) y «Teniente de Alcalde Delegado de Deportes y Contratación» (cláusula 21.1). Los documentos no coinciden en la denominación del órgano y no se puede confirmar cuál es la correcta.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título coincide literalmente con el anuncio (incluido el doble espacio y la errata «Construcction») y con la cláusula primera del PCAP.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "La URL del deeplink de detalle de la licitación coincide completa con la del anuncio. Lleva a esta licitación y no al perfil general.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica publicación el 24-11-2026 a las 14:08, que coincide con 2026-11-24.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica CPV 48321000 (Paquetes de software DAO). El PCAP añade el dígito de control (48321000-4), que no contradice el valor.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "El objeto (AEC Collection) coincide con el anuncio y con el PPT, pero el PCAP contradice el producto: la necesidad (p. 1-2) y la cláusula décima (p. 11) hablan de «tres licencias de Autodesk AutoCAD», y el anuncio (p. 3) también menciona «Licencias de software Autocad». La ficha recoge una de las dos versiones sin resolver la contradicción.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "33.600,00 € sin IVA: coincide en PCAP cláusula cuarta, en el PPT (30.000 + 3.600) y en el anuncio (importe sin impuestos y valor estimado). Cuadra con el 21% de IVA (7.056 €).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "40.656,00 € con IVA: coincide en el PCAP (cláusula cuarta), en el PPT y en el anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "El PCAP (cláusula séptima) fija 36 meses desde la formalización, pero su cláusula segunda indica que la vigencia comienza el 1 de febrero de 2027, y el PPT (apartado 8) fija el periodo del 1/2/2027 al 31/1/2030 como duración «estimada». Las fechas de inicio no coinciden con «desde la formalización», y la ficha mezcla ambas versiones sin resolver la diferencia. El anuncio indica 3 años.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP (cláusula séptima) dice expresamente «sin posibilidad de prórroga». No se ha encontrado ninguna mención a prórroga en los demás documentos que contradiga esto.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Las citas transcritas son literales (PPT apartado 4, PCAP cláusula 21.1, anuncio). Pero la ficha omite condiciones de la forma de pago: el devengo de intereses de demora sólo empieza si el contratista presentó la factura en registro en tiempo y forma (PCAP p. 21), y el listado de datos de factura de la cláusula 21.1 salta del apartado c) al e) (falta el d), lo que impide confirmar la lista completa.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Nombre, 100 puntos, cálculo (100 puntos a la oferta más baja, proporcional al resto, dos decimales) y cita coinciden con el PCAP. La imagen de la página 11 confirma la fórmula y el texto, y el anuncio indica ponderación 100 en el criterio 1.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha tiene el valor null. Los documentos indican una ponderación total de 100 puntos (PCAP p. 11, anuncio p. 4), pero no está recogido en la ficha, así que no se puede dar como correcto.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "Pt=(Ofx/Oft) x Pmax, con las definiciones de Pt, Ofx, Oft y Pmax. La imagen de la página 11 coincide con el texto de la ficha.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 11
+      }
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "El texto transcrito coincide con el PCAP (cláusula duodécima), pero la ficha omite condiciones: la mesa pide un informe técnico tras las justificaciones, y se rechazan en todo caso las ofertas que incumplan normativa de subcontratación, medioambiental, social o laboral. Además, el parámetro de precio sólo remite al artículo 85 del RGLCAP sin concretar los umbrales en el pliego.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas (PCAP 10, 11, 12 y anuncio 4) contienen el criterio, la fórmula, la anormalidad y la ponderación.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "correcto",
+      "motivo": "09/12/2026 a las 23:59 en el anuncio (plazo de presentación y de obtención de pliegos). El ATOM da EndDate 2026-12-09 y EndTime 23:59:00, sin zona horaria declarada. El PCAP (cláusula 9.2) fija 15 días naturales desde el día siguiente a la publicación, lo que da el mismo día 9 de diciembre.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Presentación electrónica obligatoria a través de la Herramienta de Preparación y Presentación de la Plataforma de Contratación del Sector Público, sin otros medios, según el PCAP (cláusula 9.2) y el anuncio (PLACSP).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Producto del suministro: el objeto y el PPT hablan de licencias AEC Collection, pero la necesidad del PCAP y la cláusula décima (criterio precio) hablan de licencias de AutoCAD, y el anuncio p. 3 menciona licencias de AutoCAD en la descripción del procedimiento.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Duración y fechas: el PCAP fija 36 meses desde la formalización (cláusula séptima), pero su cláusula segunda indica una vigencia desde el 1 de febrero de 2027, y el PPT fija el periodo del 1/2/2027 al 31/1/2030 como estimado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "El PPT indica en el presupuesto «tres suscripciones por tres meses» frente a «tres años» en el resto de documentos (PPT p. 1 y 4, PCAP cláusula séptima y anuncio).",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Tramitación: el PCAP indica tramitación anticipada (cláusula segunda, con referencia a la disposición adicional tercera de la LCSP), pero el anuncio (p. 5) indica «Tramitación Ordinaria».",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "Denominación del órgano de contratación: «Teniente de Alcalde de Contratación» (anuncio, ATOM) frente a «Teniente de Alcalde de Deportes y Contratación» (PCAP cláusula decimocuarta) y «Teniente de Alcalde Delegado de Deportes y Contratación» (PCAP cláusula 21.1).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        }
+      ]
+    },
+    {
+      "descripcion": "La lista de datos de factura de la cláusula 21.1 del PCAP pasa del apartado c) al e); falta el d).",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula decimoséptima del PCAP contiene un plazo entre corchetes («transcurridos [6 meses]»), un texto sin cerrar en el propio pliego.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [],
+  "global": "dudoso"
+}

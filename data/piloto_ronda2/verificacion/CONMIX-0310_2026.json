@@ -1,0 +1,166 @@
+{
+  "expediente": "CONMIX-0310/2026",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "CONMIX-0310/2026 figura igual en la portada del PCAP y en el anuncio.",
+      "cita": [{"doc": "PCAP", "pagina": 1}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio señala como poder adjudicador y organismo el Ajuntament de Reus, y la portada del PCAP lo confirma. El registro usa el mismo nombre en /organ/nom. Su identificador 1502462 coincide con el idCap del perfil enlazado en el anuncio. El Regidor delegat aparece como autor del decreto que aprueba los pliegos; los documentos recibidos no lo nombran expresamente como órgano de contratación.",
+      "cita": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 1}]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "Coincide literalmente con la denominación del apartado 2.1.a del anuncio.",
+      "cita": {"doc": "ANUNCIO", "pagina": 2}
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "La cita es null. Los identificadores de la URL coinciden con /idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId, pero el registro no contiene la URL completa. Ningún PDF la respalda: ni su texto ni sus hipervínculos llevan a esta licitación, solo al perfil general.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/idExpedient"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/publicacioExpedientId"}, {"doc": "ANUNCIO", "pagina": 1}]
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "Coincide con /dataPublicacioReal (2026-11-24T11:30:06.617Z), pero ningún PDF recoge la fecha de publicación. El 23/11/2026 es la fecha de firma y el 19/11/2026 la de aprobación.",
+      "cita": {"doc": "ANUNCIO_JSON", "campo": "/dataPublicacioReal"}
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "Los cuatro códigos coinciden con el PCAP y el anuncio, sin el dígito de control. El orden es distinto, pero el campo no designa un CPV principal. En el registro, el principal es 48983000-2.",
+      "cita": [{"doc": "PCAP", "pagina": 5}, {"doc": "ANUNCIO", "pagina": 2}]
+    },
+    "que_piden": {
+      "veredicto": "dudoso",
+      "motivo": "Las páginas citadas respaldan el resto: volúmenes estimados, escaneo y validación por RRHH, separación de expedientes, extracción de metadatos, un año en la nube y chatbot RAG instalado en los sistemas municipales. La duda es la frase «separa los expedientes, los clasifica», que dice que se clasifican los expedientes. Los pliegos piden clasificar documentos, y el PPT concreta que cada página se clasifica en un tipo documental. La separación de expedientes es otra función.",
+      "cita": [{"doc": "PCAP", "pagina": 4}, {"doc": "PPT", "pagina": 4}, {"doc": "PPT", "pagina": 5}, {"doc": "PPT", "pagina": 6}, {"doc": "PPT", "pagina": 7}, {"doc": "PPT", "pagina": 10}, {"doc": "PPT", "pagina": 11}, {"doc": "PPT", "pagina": 12}]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "28.181,76 € figura como importe de la duración inicial (p. 5), como total de la tabla de costes (p. 7, comprobada en imagen) y como precio máximo total sin IVA (p. 58). No se ha confundido con el valor estimado de 33.818,11 €.",
+      "cita": [{"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 7}, {"doc": "PCAP", "pagina": 58}]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "34.099,93 € con IVA coincide en todas las páginas citadas; la p. 7 se comprobó en imagen. Es coherente con un IVA del 21 %. La diferencia de un céntimo en un subtotal de la p. 5 no cambia el total declarado.",
+      "cita": [{"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 7}, {"doc": "PCAP", "pagina": 8}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "La duración, su desglose y el inicio al día siguiente coinciden con las citas. Sin embargo, la cláusula cuarta del PCAP (p. 21) cuenta el plazo total desde el mismo día de la aceptación. El apartado D (p. 9) y el anuncio lo cuentan desde el día siguiente. La ficha recoge solo esta segunda versión.",
+      "cita": [{"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 21}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null. La cláusula cuarta del PCAP permite prorrogar según el apartado D, pero ese apartado no regula ninguna prórroga. El cálculo del valor estimado tampoco las incluye. El registro indica que no hay prórrogas en /publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs y /publicacio/dadesPublicacioLot/0/prorroguesPrevistes (ambos false), pero ningún PDF lo aclara. El Informe de necessitats y el decreto de aprobación no se han recibido; no se sabe si lo aclaran.",
+      "cita": [{"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 21}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/prorroguesPrevistes"}]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "Las páginas citadas respaldan los hitos, la facturación trimestral, los plazos, los datos de la factura y el límite por anualidad. La ficha recoge las dos reglas de formato, pero los pliegos no aclaran cómo se combinan: el PCAP fija «facturae» (o sus evoluciones) y el PPT deja el formato al responsable municipal. El formato exigible es ambiguo.",
+      "cita": [{"doc": "PPT", "pagina": 35}, {"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 40}, {"doc": "PCAP", "pagina": 41}]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "dudoso",
+      "motivo": "Nombre, 67 puntos, máximo de 18.798,50 € sin IVA, fórmula y redondeo coinciden con la p. 13, comprobada en imagen. El cálculo es ambiguo: la fórmula se aplica con la puntuación máxima de cada criterio, pero Om y Ov se definen como «Import total». No se aclara si es el precio de este criterio o el total de la oferta, ni qué máximo usa IMax. Además, la p. 9 habla de un único criterio y la p. 13 enumera tres.",
+      "cita": [{"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 58}]
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "dudoso",
+      "motivo": "Nombre, 13 puntos, máximo de 3.759,70 € sin IVA, fórmula y redondeo coinciden con la p. 13, comprobada en imagen. El cálculo es ambiguo: no se aclara si «Import total» en Om y Ov es el precio de este criterio o el total de la oferta, ni qué máximo usa IMax. Además, la p. 9 habla de un único criterio y la p. 13 enumera tres.",
+      "cita": [{"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 58}]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "dudoso",
+      "motivo": "Nombre, 20 puntos, máximo de 5.623,56 € sin IVA, fórmula y redondeo coinciden con la p. 13, comprobada en imagen. El cálculo es ambiguo: no se aclara si «Import total» en Om y Ov es el precio de este criterio o el total de la oferta, ni qué máximo usa IMax. Además, la p. 9 habla de un único criterio y la p. 13 enumera tres.",
+      "cita": [{"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 58}]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP declara «FINS A 100 PUNTS» y el anuncio, de 0 a 100 puntos. La suma también es 100: 67 + 13 + 20.",
+      "cita": [{"doc": "PCAP", "pagina": 13}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "dudoso",
+      "motivo": "La fórmula, las definiciones y el redondeo coinciden literalmente con la imagen completa de la p. 13. La duda está en el pliego: Pmax es la puntuación de cada criterio, pero Om y Ov son un «Import total» e IMax son los «Imports màxim de licitació». No aclara si se usan los importes de cada criterio o los totales, y el resultado puede cambiar.",
+      "cita": {"doc": "PCAP", "pagina": 13}
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "El texto coincide con el apartado I y no se ha omitido ningún supuesto. La duda está en el pliego: con un solo licitador, compara el precio ofertado con el «pressupost base de licitació» sin indicar si es con o sin IVA. El PCAP define ese presupuesto con IVA (pp. 5 y 20), pero las ofertas se presentan sin IVA (p. 58). El umbral no queda aclarado.",
+      "cita": [{"doc": "PCAP", "pagina": 15}, {"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 20}, {"doc": "PCAP", "pagina": 58}]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "He abierto todas las páginas citadas. Existen y, en conjunto, contienen los criterios, los puntos, la fórmula, los precios máximos, la anormalidad y su tramitación. Este veredicto solo confirma las citas; las ambigüedades del contenido se valoran en sus campos.",
+      "cita": [{"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 15}, {"doc": "PCAP", "pagina": 30}, {"doc": "PCAP", "pagina": 31}, {"doc": "PCAP", "pagina": 32}, {"doc": "PCAP", "pagina": 58}, {"doc": "ANUNCIO", "pagina": 3}]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El registro indica 2026-12-09T22:59:00.000Z. Convertido una sola vez de UTC a hora peninsular (UTC+1 en diciembre), da 2026-12-09T23:59, como la ficha. Ningún PDF respalda esa fecha y hora: el PCAP y el anuncio solo dan 10 días hábiles. No he calculado la fecha a partir de ese plazo.",
+      "cita": [{"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"}, {"doc": "PCAP", "pagina": 18}, {"doc": "ANUNCIO", "pagina": 8}]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas respaldan en conjunto la presentación solo electrónica, el sobre único, la herramienta, el perfil del Ajuntament, la URL completa y el acceso alternativo por www.reus.cat.",
+      "cita": [{"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 18}, {"doc": "PCAP", "pagina": 26}, {"doc": "PCAP", "pagina": 27}, {"doc": "ANUNCIO", "pagina": 2}, {"doc": "ANUNCIO", "pagina": 8}]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Inicio de la duración: la cláusula cuarta del PCAP cuenta desde el día de la aceptación; el apartado D y el anuncio, desde el día siguiente. El PPT también cuenta desde el día siguiente los 6 meses de implantación.",
+      "citas": [{"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 9}, {"doc": "ANUNCIO", "pagina": 3}, {"doc": "PPT", "pagina": 4}, {"doc": "PPT", "pagina": 5}, {"doc": "PPT", "pagina": 39}]
+    },
+    {
+      "descripcion": "Prórrogas: la cláusula cuarta del PCAP permite prorrogar según el apartado D, pero este no regula prórrogas. El registro indica que no las hay.",
+      "citas": [{"doc": "PCAP", "pagina": 21}, {"doc": "PCAP", "pagina": 9}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacio/preveuenProrroguesAlsPlecs"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/prorroguesPrevistes"}]
+    },
+    {
+      "descripcion": "Número de criterios: el apartado F del PCAP habla de uno solo, pero el apartado H enumera tres con puntos propios. El anuncio los agrupa como oferta económica de 0 a 100 puntos. El registro indica que no hay varios criterios y deja la lista vacía.",
+      "citas": [{"doc": "PCAP", "pagina": 9}, {"doc": "PCAP", "pagina": 13}, {"doc": "ANUNCIO", "pagina": 3}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/teDiversosCriterisAdjudicacio"}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesPublicacioLot/0/criterisAdjudicacio"}]
+    },
+    {
+      "descripcion": "Posible contradicción en la fórmula: usa la puntuación máxima de cada criterio, pero define Om y Ov como importe total. No aclara si se usan los importes de cada criterio o los totales.",
+      "citas": [{"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 58}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre lo que se valora: los 100 puntos son solo de precio, pero el PCAP, el anuncio y el PPT dicen «es valorarà» o «a valorar» sobre medios personales, arquitectura, nube, diseño, horario o soporte, sin asignar puntos.",
+      "citas": [{"doc": "PCAP", "pagina": 13}, {"doc": "PCAP", "pagina": 12}, {"doc": "ANUNCIO", "pagina": 6}, {"doc": "PPT", "pagina": 13}, {"doc": "PPT", "pagina": 16}, {"doc": "PPT", "pagina": 28}, {"doc": "PPT", "pagina": 29}, {"doc": "PPT", "pagina": 31}, {"doc": "PPT", "pagina": 38}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre la base de la anormalidad con un solo licitador: el presupuesto base se define con IVA, las ofertas se presentan sin IVA y el umbral no indica qué base usar.",
+      "citas": [{"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 20}, {"doc": "PCAP", "pagina": 15}, {"doc": "PCAP", "pagina": 58}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre el formato de las facturas: el PCAP exige «facturae» o sus evoluciones, mientras que el PPT lo deja al responsable municipal, aunque también exige factura electrónica conforme a la normativa.",
+      "citas": [{"doc": "PCAP", "pagina": 40}, {"doc": "PPT", "pagina": 35}]
+    },
+    {
+      "descripcion": "Diferencia de un céntimo en el subtotal de implantación con IVA: 22.746,19 € + 4.549,24 € = 27.295,43 €, pero figura 27.295,42 €. Es compatible con el redondeo y no cambia el total.",
+      "citas": [{"doc": "PCAP", "pagina": 5}, {"doc": "PCAP", "pagina": 7}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre el chatbot: los datos internos de RRHH no pueden tratarse en sistemas externos a los municipales y el chatbot se instala en un servidor municipal. Sin embargo, el PPT exige Google Vertex con Gemini y la cuenta municipal, siempre que no se envíen datos personales ni confidenciales.",
+      "citas": [{"doc": "PPT", "pagina": 5}, {"doc": "PPT", "pagina": 11}, {"doc": "PPT", "pagina": 12}, {"doc": "PPT", "pagina": 21}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre las preguntas: el PCAP permite pedir aclaraciones por correo y publica las respuestas en el perfil, pero el registro indica noAdmetrePreguntes=true. Este valor podría referirse solo a las preguntas en la plataforma.",
+      "citas": [{"doc": "PCAP", "pagina": 28}, {"doc": "ANUNCIO_JSON", "campo": "/publicacio/dadesExpedient/noAdmetrePreguntes"}]
+    },
+    {
+      "descripcion": "Dirección del organismo: el anuncio indica Plaça Mercadal, 1, 43201 Reus (ES514). El registro indica Raval de Robuster, 43, 2n pis, con localidad «Altres/Diversos, No Consta», código postal 99999 y NUTS OT. El membrete del PCAP indica Raval de Robuster, 43, 2n pis, 43204 Reus. Parte de la diferencia puede deberse a que una sea la dirección del servicio de contratación.",
+      "citas": [{"doc": "ANUNCIO", "pagina": 1}, {"doc": "PCAP", "pagina": 13}, {"doc": "ANUNCIO_JSON", "campo": "/organ/direccioPostal"}, {"doc": "ANUNCIO_JSON", "campo": "/organ/localitat"}, {"doc": "ANUNCIO_JSON", "campo": "/organ/codiPostal"}, {"doc": "ANUNCIO_JSON", "campo": "/organ/nuts"}]
+    },
+    {
+      "descripcion": "Posible contradicción sobre la garantía definitiva: no se exige, pero la cláusula 34.10 dice que responderá de las penalidades y la 23.3 prevé perder la garantía. Puede ser texto genérico.",
+      "citas": [{"doc": "PCAP", "pagina": 15}, {"doc": "PCAP", "pagina": 34}, {"doc": "PCAP", "pagina": 37}, {"doc": "PCAP", "pagina": 49}]
+    }
+  ],
+  "documentos_que_faltan": [
+    "Informe de necessitats.pdf (figura en documentos.json con archivo null; la cláusula segunda del PCAP, p. 20, remite a él)",
+    "Decret_2026025985 inici i aprovació.pdf (figura en documentos.json con archivo null; el anuncio, p. 1, y la diligencia del PCAP, p. 52, mencionan un decreto de aprobación de 19/11/2026, sin indicar su número)"
+  ],
+  "global": "dudoso"
+}

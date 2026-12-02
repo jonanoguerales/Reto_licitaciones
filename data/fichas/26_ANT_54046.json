@@ -1,0 +1,141 @@
+{
+  "expediente": "26/ANT/54046",
+  "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+  "titulo": "Renovación de 15 Licencias Toad For Oracle Xpert Edition",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9orIFFyGl6jIGlsa0Wad%2Bw%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["48000000"],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {"doc": "ANUNCIO", "pagina": 2},
+      {"doc": "PCAP", "pagina": 1}
+    ],
+    "titulo": [
+      {"doc": "ANUNCIO", "pagina": 1},
+      {"doc": "ANEXOS", "pagina": 1}
+    ],
+    "enlace": {"doc": "ANUNCIO", "pagina": 1},
+    "fecha_publicacion": {"doc": "ANUNCIO", "pagina": 1}
+  },
+  "que_piden": {
+    "valor": "Suministro de renovación de 15 licencias del software Toad for Oracle Xpert Edition («per seat mantenance renewal pack»), con vigencia de tres años, para el Servicio de Informática y Comunicaciones, que lo usa para gestionar y acceder de forma remota a las bases de datos Oracle de la Universidad de Sevilla. Durante el contrato, la universidad debe disponer de un canal de interlocución para incidencias de soporte y mantenimiento del software.",
+    "cita": [
+      {"doc": "PPT", "pagina": 1},
+      {"doc": "ANEXOS", "pagina": 1},
+      {"doc": "ANUNCIO", "pagina": 3}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 34500.0,
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 1},
+        {"doc": "ANUNCIO", "pagina": 3}
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 41745.0,
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 1},
+        {"doc": "ANUNCIO", "pagina": 3}
+      ]
+    },
+    "duracion": {
+      "valor": "3 Año(s). Entrega: 11/01/2027 o fecha de formalización si fuese posterior. Duración: tres años desde 11/01/2027 o desde la fecha de adjudicación, si fuese posterior.",
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 1},
+        {"doc": "ANUNCIO", "pagina": 1}
+      ]
+    },
+    "prorrogas": {
+      "valor": null,
+      "cita": {}
+    },
+    "forma_pago": {
+      "valor": "Facturación anual. Primera factura al inicio de su vigencia y las siguientes en la misma fecha de 2028 y 2029. Las facturas se entregan en FACe, con los datos del Anexo I (código órgano gestor U01700001, unidad tramitadora U01700208, oficina contable U01700167, órgano proponente 18605110; destinatario de las facturas administración-sic@us.es). Deben reflejar la descripción del suministro y la vigencia de las licencias. El pago se hace tras la entrega y la recepción conforme. El plazo de pago no consta.",
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 1},
+        {"doc": "ANEXOS", "pagina": 2},
+        {"doc": "ANEXOS", "pagina": 3},
+        {"doc": "PCAP", "pagina": 16}
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Valoración económica del precio",
+        "puntos": 100,
+        "como_se_calcula": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+        "cita": [
+          {"doc": "ANEXOS", "pagina": 5},
+          {"doc": "ANUNCIO", "pagina": 4}
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 5},
+        {"doc": "ANUNCIO", "pagina": 4}
+      ]
+    },
+    "anormalidad": {
+      "valor": "Criterios para apreciar las ofertas desproporcionadas o temerarias: Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas.",
+      "cita": {"doc": "ANEXOS", "pagina": 5}
+    },
+    "total_puntos": {
+      "valor": 100,
+      "cita": [
+        {"doc": "ANEXOS", "pagina": 5},
+        {"doc": "ANUNCIO", "pagina": 4}
+      ]
+    },
+    "cita": [
+      {"doc": "ANEXOS", "pagina": 5},
+      {"doc": "ANUNCIO", "pagina": 4}
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T18:00",
+      "cita": [
+        {"doc": "ANUNCIO", "pagina": 2},
+        {"doc": "ANUNCIO", "pagina": 5},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod"}
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Presentación exclusivamente electrónica a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público (PLACSP). Recepción de ofertas: Rectorado de la Universidad de Sevilla, San Fernando, 4 (41004 Sevilla).",
+      "cita": [
+        {"doc": "ANUNCIO", "pagina": 1},
+        {"doc": "ANUNCIO", "pagina": 2},
+        {"doc": "ANEXOS", "pagina": 4}
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {"campo": "cuanto_pagan.importe_con_iva", "motivo": "El ANEXO I (página 1, punto 8) da anualidades de 11.500 € más 2.197,65 € de IVA no deducible al 9 % (13.697,65 € anuales, RC 13.698 €). Tres anualidades suman 41.092,95 €, no 41.745 €. El 41.745 € con IVA al 21 % sale del punto 06 c) y del anuncio (página 3). Se conserva 41.745 € con mejor apoyo."},
+    {"campo": "cuanto_pagan.duracion", "motivo": "El anuncio habla de un plazo de ejecución de tres años desde la entrega del 11/01/2027 o desde la adjudicación si es posterior. No queda claro si la entrega y la duración se cuentan desde la misma fecha; se copia literal."},
+    {"campo": "cuanto_pagan.prorrogas", "motivo": "Ningún documento menciona prórrogas. El ANEXO I (punto 14) dice «No se contemplan» las modificaciones y el PCAP (cláusula 4) fija un máximo de cinco años incluidas las posibles prórrogas. Ni afirma ni niega prórrogas: null."},
+    {"campo": "cuanto_pagan.forma_pago", "motivo": "No consta el plazo de pago. El PCAP (cláusula 16) remite a la LCSP sin fijarlo."},
+    {"campo": "baremo.formula_precio", "motivo": "La fórmula está completa y coincide con la imagen (ANEXOS p. 5). Pero ni el pliego ni el anuncio recogen los umbrales según número de ofertas, las exclusiones al calcular medias ni los plazos de justificación de la oferta; solo remiten al artículo 85 del RGLCAP."},
+    {"campo": "baremo.anormalidad", "motivo": "Se copia la remisión del ANEXO III. El PCAP (cláusula 23, página 20) menciona también el artículo 149 LCSP para las ofertas anormalmente bajas. No queda claro qué norma aplica exactamente."},
+    {"campo": "baremo.total_puntos", "motivo": "El anexo declara 100 puntos para el único criterio (\"máximo 100 puntos\" y \"Ponderación: 100\"). Se anota como declarado."},
+    {"campo": "cierre.fecha_hora", "motivo": "El anuncio rectificado (página 5, notas [1] y [2]) cambia el plazo del 27/11/2026 al 10/12/2026 a las 18:00. El ATOM coincide (2026-12-10T18:00:00), sin zona horaria, no se convierte. La nota [4] dice «Eliminado donde se decía» sin indicar qué se eliminó."}
+  ],
+  "notas": [
+    "Rectificación (ANUNCIO p. 5, aplicada según regla 9): donde decía 27/11/2026 (plazo de obtención de pliegos, p. 2, nota [1], y plazo de presentación de oferta, p. 2, nota [2]) ahora dice 10/12/2026. Se usa 10/12/2026 18:00 como vigente. La hora 18:00 no cambia en el anuncio.",
+    "Rectificación (ANUNCIO p. 5, nota [3]): el plazo de presentación de recursos pasa de 14/12/2026 a 28/12/2026. No es un campo de la ficha.",
+    "Nota [4] de la rectificación («Eliminado donde se decía», página 5): el texto no indica qué se eliminó. Se registra como duda en cierre.fecha_hora.",
+    "Presupuesto base sin IVA (34.500 €) igual al valor estimado (34.500 €), según ANEXOS p. 1 puntos 05 y 06 a). No se han sumado opciones ni prórrogas.",
+    "Financiación (ANEXOS p. 1, punto 16): el texto dice solo «Proia», sin más explicación. No se incluye en la ficha.",
+    "CPV: el anuncio y el ANEXOS dan 48000000 (ANEXOS: 48000000-8). Se guarda 48000000.",
+    "Documentos mencionados que no están en la carpeta: «0 Autorizacion Admon Reajuste Anualidades.pdf» y «5 Modelos PCAP.docx» (listados en documentos.json y el ATOM). No parecen necesarios para ningún campo; su falta no hace incompleta la documentación. No hay cuadro de características separado: el ANEXO I cumple esa función.",
+    "Relación con software, web o IA: sí con software. El objeto es el suministro de licencias del software Toad for Oracle Xpert Edition (PPT p. 1; ANEXOS p. 1). El ANEXO I, punto 21 (p. 2), exige cumplir el Esquema Nacional de Seguridad con la política de la universidad. No hay menciones a web ni a inteligencia artificial."
+  ]
+}

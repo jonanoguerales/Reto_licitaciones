@@ -1,0 +1,104 @@
+{
+  "expediente": "2026-02",
+  "organo_contratacion": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+  "titulo": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": ["79340000"],
+  "citas_basicas": {
+    "organo_contratacion": {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:LocatedContractingParty/cac:Party/cac:PartyName/cbc:Name"},
+    "titulo": {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cbc:Name"},
+    "enlace": {"doc": "ANUNCIO_ATOM", "campo": "/entry/link/@href"},
+    "fecha_publicacion": {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"}
+  },
+  "que_piden": {
+    "valor": "Servicio integral de comunicación de Mobility Lab: estrategia, gabinete de prensa, contenidos, redes sociales, newsletters, diseño gráfico, piezas audiovisuales y apoyo a eventos, con informes mensuales y memoria anual. Incluye también la gestión integral de la web corporativa: mantenimiento y soporte (CMS, plugins, incidencias, copias de seguridad), diseño e implementación de nuevas páginas, desarrollo de nuevas funcionalidades, SEO, accesibilidad, analítica, rendimiento y seguridad. Para el CRM, la adjudicataria define requisitos y modelo de datos, compara y propone soluciones, diseña automatizaciones y cuadros de mando y coordina la implantación; las licencias, los desarrollos específicos y la implantación o integración podrán contratarse aparte.",
+    "cita": [
+      {"doc": "PPT", "pagina": 3},
+      {"doc": "PPT", "pagina": 4},
+      {"doc": "PPT", "pagina": 5},
+      {"doc": "PPT", "pagina": 6},
+      {"doc": "PPT", "pagina": 7},
+      {"doc": "PPT", "pagina": 8},
+      {"doc": "PPT", "pagina": 9}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 42000.0,
+      "cita": {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cac:BudgetAmount/cbc:TaxExclusiveAmount"}
+    },
+    "importe_con_iva": {"valor": null, "cita": null},
+    "duracion": {
+      "valor": "El plazo máximo para la realización de los trabajos objeto del presente pliego es de 12 meses. La fecha de comienzo de los trabajos será a partir del día siguiente al de la firma del documento de formalización del contrato.",
+      "cita": [{"doc": "PPT", "pagina": 11}, {"doc": "PCAP", "pagina": 15}]
+    },
+    "prorrogas": {
+      "valor": "con posibilidad de prorrogarse por una anualidad. El plazo contractual sólo será prorrogable cuando concurran las circunstancias y requisitos exigidos por la legislación vigente.",
+      "cita": [{"doc": "PPT", "pagina": 11}, {"doc": "PCAP", "pagina": 15}]
+    },
+    "forma_pago": {
+      "valor": "La forma de pago será mediante transferencia bancaria con un vencimiento máximo de 30 días naturales. Se facturará mensualmente y el importe de cada factura será el importe de adjudicación, más el IVA correspondiente, dividido entre doce. En el concepto de las facturas debe aparecer el siguiente texto: “Expediente 2026-02 del Mobility Lab Vitoria-Gasteiz”. En cumplimiento de lo previsto en el Decreto Foral 67/2014 de 30 de diciembre, la empresa contratista podrá presentar las correspondientes facturas en formato electrónico. La Fundación tendrá la obligación de abonar el precio dentro del plazo de los treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad con lo dispuesto en el contrato de las prestaciones realizadas, sin perjuicio de lo establecido en el apartado 4 del artículo 210 de la LCSP.",
+      "cita": [{"doc": "PPT", "pagina": 11}, {"doc": "PCAP", "pagina": 18}]
+    }
+  },
+  "baremo": {
+    "criterios": [],
+    "formula_precio": {"valor": null, "cita": null},
+    "total_puntos": {"valor": null, "cita": null},
+    "anormalidad": {"valor": null, "cita": null},
+    "cita": null
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59:00",
+      "cita": [
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"},
+        {"doc": "ANUNCIO_ATOM", "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"}
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "El sistema de licitación y contratación electrónicas [...] se encuentra accesible a través del portal institucional de la Fundación, indicado en el citado apartado E) del Cuadro de Características. La presentación de proposiciones y solicitudes de participación se llevará a cabo utilizando dicho sistema de licitación y contratación electrónicas, de acuerdo con las instrucciones que se contienen en el Anexo XIII.",
+      "cita": {"doc": "PCAP", "pagina": 7}
+    }
+  },
+  "documentacion": {
+    "completa": false,
+    "faltan": [
+      "CUADRO (Cuadro de Características, al que el PCAP también llama Carátula): apartado B, presupuesto base, valor estimado e IVA (PCAP p. 4); apartado E, portal de presentación (PCAP p. 5 y 7); apartado I, plazo de presentación (PCAP p. 7); apartado M, criterios y puntos y, en su caso, fórmulas (PCAP p. 8 y 10); apartado N, ofertas anormales (PCAP p. 9); apartado R, plazo y prórrogas (PCAP p. 15); apartado U, forma de pago (PCAP p. 18)",
+      "ANEXOS, Anexo XIII: instrucciones para presentar la oferta, necesarias para el lugar de presentación (PCAP p. 7)"
+    ]
+  },
+  "dudas_extractor": [
+    {"campo": "organo_contratacion", "motivo": "Solo el Atom indica el órgano («...-Director Gerente»). Las portadas (PCAP p. 1 y PPT p. 1) nombran la «Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa», sin decir qué cargo es el órgano de contratación. No consta si actúa por delegación."},
+    {"campo": "titulo", "motivo": "El título solo consta así en el Atom, que termina en «Programa del Espacio de Datos». Los pliegos dicen «PROGRAMA DE DATOS ESPACIALES» (PCAP p. 1 y 4; PPT p. 1 y 3). No significan lo mismo. El PPT (p. 3) describe MOVDATA como «espacio de datos de movilidad y logística». Además, el «Asunto» de las portadas usa una denominación más corta: «Contratación Comunicación y Diseminación de los Proyectos del Programa de Datos Espaciales». No hay anuncio en PDF para comprobarlo."},
+    {"campo": "enlace", "motivo": "Solo lo respalda el Atom, la misma fuente que el listado. Los pliegos no incluyen la URL del anuncio."},
+    {"campo": "fecha_publicacion", "motivo": "Solo la respalda el Atom (IssueDate del perfil del contratante). Los pliegos llevan otra fecha, 18 de noviembre de 2026 (PCAP p. 1 y PPT p. 1), que es la del documento, no la de publicación."},
+    {"campo": "cpv", "motivo": "El CPV 79340000 solo consta en el Atom; los pliegos facilitados no indican ninguno."},
+    {"campo": "cuanto_pagan.importe_sin_iva", "motivo": "Solo lo respalda el Atom (TaxExclusiveAmount, 42000). El PCAP (p. 4) remite al apartado B del Cuadro, que falta. El Atom da también 42000 como valor estimado (EstimatedOverallContractAmount), aunque el PPT (p. 11) permite prorrogar por una anualidad: no se aclara si el importe incluye la prórroga ni si 42000 es el presupuesto base de los 12 meses."},
+    {"campo": "cuanto_pagan.importe_con_iva", "motivo": "No consta en el Atom ni en los pliegos. El PCAP (p. 4) remite al apartado B del Cuadro, que falta. No se ha calculado."},
+    {"campo": "cuanto_pagan.duracion", "motivo": "El PPT (p. 11) indica 12 meses como plazo máximo, igual que el Atom (DurationMeasure, 12 MON). Sin embargo, el PCAP (p. 15) remite al apartado R del Cuadro para el plazo general y los parciales, y ese documento falta."},
+    {"campo": "cuanto_pagan.prorrogas", "motivo": "El PPT (p. 11) permite prorrogar por una anualidad, pero el PCAP (p. 15) remite las posibles prórrogas al apartado R del Cuadro, que falta. El valor estimado del Atom (42000) coincide con el importe sin IVA, por lo que no parece incluir la prórroga. El Atom no indica nada sobre prórrogas."},
+    {"campo": "cuanto_pagan.forma_pago", "motivo": "El PCAP (p. 18) remite la forma de pago al apartado U del Cuadro, que falta. El PPT (p. 11) fija un vencimiento máximo de 30 días naturales sin decir desde cuándo; el PCAP (p. 18) fija treinta días desde la aprobación de los documentos de conformidad, sin decir si son naturales. La factura electrónica figura como opción («podrá»), sin canal de presentación. Según el PCAP, el pago también puede quedar en suspenso si se pide documentación de los seguros y no se aporta (p. 14), o no tramitarse hasta que se presente el programa de trabajo, si el apartado AB del Cuadro lo exige (p. 19)."},
+    {"campo": "baremo.criterios", "motivo": "Lista vacía: el PCAP remite los criterios y su ponderación al apartado M del Cuadro (p. 8 y 10), que falta. Tampoco se sabe si hay criterios de juicio de valor (sobre B), porque depende del apartado J (p. 7 y 8)."},
+    {"campo": "baremo.formula_precio", "motivo": "No consta ninguna fórmula. El PCAP (p. 8) remite los criterios evaluables mediante fórmulas al apartado M de la Carátula, que falta. La regla del precio más bajo (p. 10) solo se aplica si el precio es el único criterio, algo que no se puede comprobar."},
+    {"campo": "baremo.total_puntos", "motivo": "Los documentos facilitados no declaran el total. Los criterios y su ponderación están en el apartado M del Cuadro (PCAP p. 10), que falta."},
+    {"campo": "baremo.anormalidad", "motivo": "Faltan los parámetros: el PCAP (p. 9) remite al apartado N del Cuadro, que no está. La cláusula añade que «Respecto a ellas se estará a lo dispuesto en los artículos 149 de la LCSP y 85 del RGLCAP». Esta remisión se refiere a las ofertas ya identificadas según el apartado N y no sustituye a sus parámetros, por lo que se deja null."},
+    {"campo": "baremo.cita", "motivo": "Es null porque ningún documento facilitado contiene el baremo. Las remisiones al Cuadro están en el PCAP, p. 8 y 10 (apartado M) y p. 9 (apartado N)."},
+    {"campo": "cierre.fecha_hora", "motivo": "Solo la respalda el Atom (EndDate 2026-12-09, EndTime 23:59:00), que no declara zona horaria: no se ha convertido. El PCAP (p. 7) remite al apartado I del Cuadro, que falta, y añade que, si el último día es inhábil, el plazo se prorroga al primer día hábil siguiente."},
+    {"campo": "cierre.lugar_presentacion", "motivo": "El PCAP (p. 7) exige la presentación electrónica, pero no da el nombre ni la dirección del sistema: remite al apartado E del Cuadro y al Anexo XIII, que faltan. El Atom indica SubmissionMethodCode 1, sin nombrar la plataforma. No se deduce a partir del enlace del anuncio."}
+  ],
+  "notas": [
+    "Relación con software y web: no es solo comunicación y contenidos. El alcance incluye «Gestión, desarrollo, mantenimiento y evolución de la web corporativa y del entorno digital asociado» (PPT p. 4). La adjudicataria se encarga de la «gestión integral de la web corporativa y de los activos digitales asociados», lo que incluye «Actualización del CMS, plugins y componentes», «Diseño e implementación de nuevas páginas y secciones» y «Desarrollo de nuevas funcionalidades» (PPT p. 7). También SEO, rendimiento, accesibilidad, integraciones y seguridad (PPT p. 8). No se pide crear una web desde cero. La web es una de las nueve áreas del alcance (PPT p. 3-4); las otras ocho son de comunicación, contenidos, canales digitales y seguimiento. Los documentos facilitados no indican qué parte del presupuesto o de las horas corresponde a la web.",
+    "CRM: la adjudicataria es «responsable funcional del proceso de definición, selección, despliegue y adopción de la solución CRM» (PPT p. 8). Las licencias, los desarrollos específicos y los servicios de implantación o integración pueden contratarse aparte: el texto dice «podrá realizarse mediante procedimientos independientes» (PPT p. 8). Es una posibilidad, no una exclusión expresa. Además, debe configurar y gestionar las funcionalidades del CRM necesarias para las newsletters (PPT p. 6).",
+    "IA: no se pide desarrollar ni implantar sistemas de IA. Solo se permite usarla como apoyo a la redacción, el diseño, la traducción o la producción de contenidos, con revisión humana (PPT p. 6-7). MOVDATA aparece como contexto y como tema de comunicación (PPT p. 3 y 6); no se pide desarrollarlo.",
+    "Equipo mínimo: una persona responsable del servicio de comunicación y un/a consultor/a digital de marketing y comunicación (PPT p. 9-10). Este segundo perfil necesita, entre otros requisitos, tres años de experiencia en administración y mantenimiento de webs (CMS) y SEO, además de un nivel mínimo B2 de inglés y euskera. No se pide un perfil específico de desarrollo de software. Debe acudir una jornada a la semana a las oficinas, y la persona responsable, una vez al mes (PPT p. 4).",
+    "No están incluidos en el precio los costes de ejecutar, difundir, promocionar o contratar campañas específicas (PPT p. 6), ni los de producciones audiovisuales profesionales que requieran medios, personal o servicios externos adicionales (PPT p. 7).",
+    "El PCAP dice que el Cuadro «se adjunta al presente Pliego» (p. 4), pero el PDF tiene 22 páginas y termina en la cláusula 13.17, sin Cuadro ni anexos. documentos.json y el Atom solo enlazan el PCAP y el PPT. El PCAP usa tanto «Cuadro de Características» como «Carátula» para los apartados J y M (p. 7, 8 y 10), por lo que parecen el mismo documento.",
+    "Otros anexos citados en el PCAP y no facilitados, que no hacen falta para ningún campo: I, proposición económica; II, adscripción de medios; III, confidencialidad (p. 8 y 22); IV, declaración responsable; V, declaración de las UTE y de grupo empresarial (p. 7-8); VI, empresas extranjeras (p. 11); VII, IAE; VIII a XI, garantías (p. 12); XII, protección de datos (p. 22).",
+    "El contrato no se divide en lotes y se adjudica por procedimiento abierto (PCAP p. 4).",
+    "El PCAP (p. 7) habla de dos o tres sobres, según el apartado J del Cuadro. También menciona «ambos requisitos» para admitir documentación fuera de plazo, pero no dice cuáles son. No afecta a ningún campo.",
+    "Se han revisado las imágenes de las portadas (PCAP p. 1 y PPT p. 1): solo contienen el logotipo. La imagen de PPT p. 11 coincide con el texto extraído. No hay fórmulas que revisar.",
+    "Se ha leído entero el texto del PCAP y del PPT. No se han encontrado instrucciones dirigidas a un asistente."
+  ]
+}

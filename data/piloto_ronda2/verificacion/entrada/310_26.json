@@ -1,0 +1,252 @@
+{
+  "expediente": "310/26",
+  "organo_contratacion": "Concejal de Economía, Contratación, Compras y Fondos Europeos",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48218000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "CUADRO",
+      "pagina": 3
+    },
+    "titulo": [
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cbc:Name"
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 1
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo[2]/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro y renovación de las licencias DocuWare, con actualizaciones, derechos de uso, mantenimiento de fabricante y soporte asociado, para dar continuidad a la plataforma de gestión documental ya implantada. Se mantiene el entorno on-premise, sin migrar a cloud o SaaS, y se conservan las funcionalidades e integraciones actuales. Con carácter accesorio, incluye una bolsa estimada de 50 horas de consultoría técnica para actuaciones puntuales de actualización, adaptación o migración técnica de la plataforma. El adjudicatario debe ser partner oficial de DocuWare (nivel Gold o equivalente) y tener las certificaciones ISO/IEC 27001 e ISO 9001 o equivalentes.",
+    "cita": [
+      {
+        "doc": "CUADRO",
+        "pagina": 1
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 23170.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 28035.7,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 5
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 13
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Cuadro, apartado 7: «Ampliación de plazo: no procede». PCAP, cláusula 7: «En el supuesto de que la Cuadro de características así lo prevea, el contrato podrá ser prorrogado con la finalidad de reiterar las prestaciones.» «No obstante lo anterior, cuando al vencimiento de un contrato no se hubiera formalizado el nuevo contrato que garantice la continuidad de la prestación y cuando existan razones de interés público para no interrumpir la prestación, se podrá prorrogar el contrato originario hasta que comience la ejecución del nuevo contrato y en todo caso por un periodo máximo de nueve meses, sin modificar las restantes condiciones del contrato, todo ello en los términos y condiciones establecidos en el artículo 29.4 in fine LCSP.»",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Periodicidad: «una única factura por cada año de licencia, así como las horas técnicas que en su caso sean utilizadas, deberán de quedar justificadas». Las horas se consumen solo cuando las requiere el Ayuntamiento, previa validación de los trabajos, y se justifican mediante parte de trabajo o documento equivalente. Canal: obligatoriamente por FACe o a través de la Sede Electrónica del Ayuntamiento. Oficina contable: Servicio de contabilidad L01390759; órgano gestor: Economía y Hacienda L01390759; unidad tramitadora: Servicio de compras L01390759. Documentación: la factura contendrá el suministro realizado, deberá ser conformada por el responsable del Servicio y llevará como anexo el acuerdo o resolución que justifique la facturación; la prueba documental del cumplimiento de las condiciones especiales de ejecución se adjuntará a la factura correspondiente al momento de su adopción. Derecho al abono de los suministros efectivamente entregados y formalmente recibidos de conformidad; los abonos son pagos a cuenta. Plazo de pago: «Se abonarán dentro de los treinta días siguientes a la fecha de expedición o de los correspondientes documentos que acrediten la realización total o parcial del contrato». Cada año no se puede percibir más de lo consignado en la anualidad, que la administración puede reajustar.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Precio",
+        "puntos": 75,
+        "como_se_calcula": "Hasta 75 puntos, con la fórmula P = 75 * (PL-P_ov) / (PL-P_ob). P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja.",
+        "cita": [
+          {
+            "doc": "CUADRO",
+            "pagina": 8
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 9
+          }
+        ]
+      },
+      {
+        "criterio": "Experiencia de años en DocuWare",
+        "puntos": 25,
+        "como_se_calcula": "Se valorará con un máximo de 25 puntos la experiencia específica acreditada del licitador en la implantación, mantenimiento, soporte, actualización e integración de soluciones DocuWare, especialmente en entornos on premise. Años de partner: Más de 5 años de Partner acreditada: 2 puntos; Más de 10 años de Partner acreditada: 5 puntos; Más de 15 años de Partner acreditada: 8 puntos; Más de 20 años de Partner acreditada: 10 puntos. Experiencia en entornos on premise y de complejidad equivalente: Experiencia acreditada en 1 o 2 entornos on premise de complejidad equivalente: 2 puntos; en 3 o 4: 4 puntos; en 6 o 7: 8 puntos; en 8 o más: 10 puntos. Disponibilidad de personal técnico certificado: 1 técnico certificado: 1 punto; 2 técnicos certificados: 3 puntos; 3 técnicos certificados: 4 puntos; 4 o más técnicos certificados: 5 puntos.",
+        "cita": [
+          {
+            "doc": "CUADRO",
+            "pagina": 9
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 10
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "P = 75 * (PL-P_ov) / (PL-P_ob)",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "Se considerará que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas. Se seguirá el procedimiento establecido en el artículo 149 LCSP.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 11
+      }
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "cita": [
+      {
+        "doc": "CUADRO",
+        "pagina": 8
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 9
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 10
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 11
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "En formato electrónico: Plataforma de Contratación del Sector Público (https://www.contrataciondelestado.es)",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    }
+  }
+}

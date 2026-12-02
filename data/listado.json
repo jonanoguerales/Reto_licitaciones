@@ -1,0 +1,2572 @@
+{
+  "resumen": {
+    "fecha_objetivo": "2026-11-24",
+    "nota": "Datos estructurados: no sustituyen a los pliegos. Grupo A = primera fecha DOC_CN conocida en los ZIP de noviembre; puede haber fechas anteriores no incluidas.",
+    "lectura": {
+      "643": {
+        "entradas": 57389,
+        "ids": 37968,
+        "ids_con_doc_cn_en_fecha": 476,
+        "ids_solo_por_api_catalana": 0,
+        "ids_sin_doc_cn_con_pliegos_en_fecha": 3
+      },
+      "1044": {
+        "entradas": 23066,
+        "ids": 14867,
+        "ids_con_doc_cn_en_fecha": 339,
+        "ids_solo_por_api_catalana": 39,
+        "ids_sin_doc_cn_con_pliegos_en_fecha": 0
+      },
+      "api_catalunya": {
+        "filas": 258,
+        "expedientes": 128
+      }
+    },
+    "registros_antes_de_unir": 985,
+    "duplicados_unidos": 124,
+    "metodos_de_union": {
+      "PLACSP + API catalana por UUID de la publicación": 124
+    },
+    "universo_unico": 861,
+    "universo_por_grupo_fecha": {
+      "A": 553,
+      "B": 109,
+      "C": 199
+    },
+    "universo_con_entradas_borradas": [
+      {
+        "id": "643:20659076",
+        "expediente": "10996/2026",
+        "borrados": [
+          {
+            "cuando": "2026-11-23T13:29:26.117+01:00",
+            "motivo": "ANULADA",
+            "respecto_ultima_version": "antes"
+          }
+        ]
+      },
+      {
+        "id": "643:20887150",
+        "expediente": "ASUM037055/130/3/2026/82589",
+        "borrados": [
+          {
+            "cuando": "2026-11-23T15:36:10.670+01:00",
+            "motivo": "ANULADA",
+            "respecto_ultima_version": "antes"
+          }
+        ]
+      },
+      {
+        "id": "643:20957945",
+        "expediente": "2026/039827",
+        "borrados": [
+          {
+            "cuando": "2026-11-19T17:20:27.731+01:00",
+            "motivo": "ANULADA",
+            "respecto_ultima_version": "antes"
+          }
+        ]
+      },
+      {
+        "id": "643:20982936",
+        "expediente": "2026/140163",
+        "borrados": [
+          {
+            "cuando": "2026-11-23T15:00:34.791+01:00",
+            "motivo": "ANULADA",
+            "respecto_ultima_version": "antes"
+          }
+        ]
+      },
+      {
+        "id": "643:20983165",
+        "expediente": "2915/2026",
+        "borrados": [
+          {
+            "cuando": "2026-11-23T11:01:05.759+01:00",
+            "motivo": "ANULADA",
+            "respecto_ultima_version": "antes"
+          }
+        ]
+      }
+    ],
+    "preseleccionadas": 105,
+    "descartes_por_etapa": {
+      "fecha_oficial": 6,
+      "importe": 46,
+      "materia": 756,
+      "revision_materia": 32
+    },
+    "descartes": 840,
+    "descartes_cercanos": [],
+    "candidatas": 21,
+    "apartadas_por_fecha_oficial": 6,
+    "candidatas_por_fuente": {
+      "1044": 4,
+      "1044+api_catalunya": 7,
+      "643": 10
+    },
+    "candidatas_por_grupo_fecha": {
+      "A": 16,
+      "B": 2,
+      "C": 3
+    },
+    "candidatas_por_relevancia": {
+      "clara": 16,
+      "dudosa": 5
+    },
+    "candidatas_por_grupo_y_relevancia": {
+      "A-clara": 13,
+      "A-dudosa": 3,
+      "B-clara": 2,
+      "C-clara": 1,
+      "C-dudosa": 2
+    },
+    "casos_limite": 3,
+    "pbl_ausente": 0,
+    "conflictos_de_importe": 0,
+    "placsp_candidatas": 21,
+    "placsp_con_pcap": 20,
+    "placsp_con_ppt": 20,
+    "placsp_con_pcap_y_ppt": 20
+  },
+  "candidatas": [
+    {
+      "id": "1044:20997613",
+      "expediente": "2026/CO_SSUM/0046",
+      "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+      "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+      "objeto": [
+        "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "48218000"
+      ],
+      "pbl_sin_iva": 44628.09,
+      "pbl_con_iva": null,
+      "valor_estimado": 44628.09,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T15:11:50.668+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": [
+        "2026-11-24"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-16 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999434&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999435&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Soporte y mantenimiento de licencias de software CA-PLEX",
+      "tipo": "Licencias y mantenimiento",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48218000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997632",
+      "expediente": "PcPG/2026/829652",
+      "organo": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+      "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+      "objeto": [
+        "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia"
+      ],
+      "lotes": [
+        "0 - L0 - AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textu ..."
+      ],
+      "enlaces": [
+        "https://www.contratosdegalicia.gal/licitacion?N=829652"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Xunta de Galicia",
+      "cpv": [
+        "48000000"
+      ],
+      "pbl_sin_iva": 29040.0,
+      "pbl_con_iva": null,
+      "valor_estimado": 24000.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T14:11:27.543+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-11 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [],
+      "ppt": [],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Suscripciones de software de dictado (Invox)",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Palabra clave software: «software»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "Incoherencia: el PBL sin IVA (29,040.00 EUR) supera el valor estimado (24,000.00 EUR); podría incluir IVA. Comprobar en el pliego"
+      ]
+    },
+    {
+      "id": "1044:20997641",
+      "expediente": "8004330008-2026-0011604",
+      "organo": "Diputació de Tarragona",
+      "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+      "objeto": [
+        "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "48331000"
+      ],
+      "pbl_sin_iva": 57600.0,
+      "pbl_con_iva": 69696.0,
+      "valor_estimado": 59904.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T14:09:12.535+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T13:38:00.000"
+      ],
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-02 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-02 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCA_8004330008_2026_0011604.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT_8004330008_2026_0011604.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Plataforma de tíquets GLPI en SaaS",
+      "tipo": "SaaS",
+      "motivo_inclusion": [
+        "Palabra clave software: «software»",
+        "Palabra clave aplicación: «aplicacions»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997661",
+      "expediente": "914787/26",
+      "organo": "Àrea Metropolitana de Barcelona",
+      "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+      "objeto": [
+        "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "48000000"
+      ],
+      "pbl_sin_iva": 32793.0,
+      "pbl_con_iva": 39679.53,
+      "valor_estimado": 32793.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T14:04:16.389+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T12:04:00.000"
+      ],
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-09 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-09 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "914787-26 plec administratiu.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "914787-26 plec tècnic.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Suscripción a licencias del software BIMcollab",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Palabra clave software: «programari»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997668",
+      "expediente": "CONMIX-0310/2026",
+      "organo": "Ajuntament de Reus",
+      "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+      "objeto": [
+        "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+        "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.        L’objecte del contracte inclou el següent:        - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.        - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "72212220",
+        "48983000",
+        "72420000",
+        "72200000"
+      ],
+      "pbl_sin_iva": 28181.76,
+      "pbl_con_iva": 34099.93,
+      "valor_estimado": 33818.11,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T14:03:29.549+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T12:30:00.000"
+      ],
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP dilignciat.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "Plec prescripcions tècniques dilig.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Clasificación documental con IA y chatbot; los pliegos incluyen desarrollo e integraciones",
+      "tipo": "Desarrollo e IA",
+      "motivo_inclusion": [
+        "CPV 72: 72212220, 72420000, 72200000",
+        "Palabra clave web: «web»",
+        "Sigla de IA: «IA»",
+        "Segunda vuelta: clara"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997692",
+      "expediente": "2026-02",
+      "organo": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+      "titulo": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+      "objeto": [
+        "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "79340000"
+      ],
+      "pbl_sin_iva": 42000.0,
+      "pbl_con_iva": null,
+      "valor_estimado": 42000.0,
+      "conflicto_importe": false,
+      "caso_limite": "valor estimado >= 70.000 (84,000.00 EUR con la prórroga, según el cuadro, p. 1; la ficha oficial indica 42,000.00 EUR)",
+      "estado": {
+        "1044": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T13:27:36.929+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": [
+        "2026-11-24"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP_Comunicacion.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPTP_Comunicación.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "El PPT (p. 4 y 7) incluye gestión, desarrollo y mantenimiento de la web y nuevas funcionalidades; la ficha oficial incluye los CPV 72413000 y 72421000. La mayor parte del contrato es de comunicación",
+      "tipo": "Desarrollo web y comunicación",
+      "motivo_inclusion": [
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997733",
+      "expediente": "2611MS04",
+      "organo": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+      "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+      "objeto": [
+        "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "48700000"
+      ],
+      "pbl_sin_iva": 22000.0,
+      "pbl_con_iva": 26620.0,
+      "valor_estimado": 22000.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T12:03:10.102+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T10:42:00.000"
+      ],
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-09 13:00:59",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-09 13:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCA QC 2611MS04.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT 2611MS04.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Suscripciones de software Red Hat",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48700000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997736",
+      "expediente": "006_26001719",
+      "organo": "Institut de Cultura de Barcelona",
+      "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+      "objeto": [
+        "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "72220000"
+      ],
+      "pbl_sin_iva": 57953.8,
+      "pbl_con_iva": 70124.1,
+      "valor_estimado": 278178.24,
+      "conflicto_importe": false,
+      "caso_limite": "valor estimado >= 70.000 (278,178.24 EUR); con IVA llega a 70.000 (70,124.10 EUR, según la fuente)",
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T12:02:28.919+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "DOUE"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T10:02:00.000"
+      ],
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-28 12:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-28 12:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "006_26001719 PCAP.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "006_26001719 PPT.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Oficina técnica de proyectos web y servicios digitales; los pliegos excluyen el desarrollo directo",
+      "tipo": "Servicios de proyectos web",
+      "motivo_inclusion": [
+        "CPV 72: 72220000",
+        "Palabra clave web: «web»",
+        "Palabra clave aplicación: «aplicacions»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009401",
+      "expediente": "2026-065",
+      "organo": "Gerencia Calviá 2000",
+      "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+      "objeto": [
+        "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "48450000",
+        "48900000",
+        "48000000"
+      ],
+      "pbl_sin_iva": 60450.0,
+      "pbl_con_iva": 73144.5,
+      "valor_estimado": 60450.0,
+      "conflicto_importe": false,
+      "caso_limite": "PBL cercano al límite (60,450.00 EUR); con IVA llega a 70.000 (73,144.50 EUR, según la fuente)",
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T14:44:59.449+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "2026-065-PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "2026-065---PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "20260331_DECLARACION RESPONSABLE.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s%2BaI/xjvXTSHzlxLJgVnk/Tyvcs8DgIisDf1BN7QHar4Nzi5VQf8PAqXrp524kNqpXAOX8gDRD0T0lbELy%2BedBwYnr7qLCtPuWpgfAj/IN61aXEvq3KHa/AEHgtDrQw0"
+        },
+        {
+          "nombre": "MODELO OFERTA.xlsx",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RhcrdWB5rBNPafZUJSxsN3mWqTbiu3xgXXhUQXivCVzSNKhYZdasqqhFa7qVYvHs%2BcNIyuuZFQxwwRc24C2bFl2wufxQlF9ugrShMC180b145ClyWkoJ44mKM70IFcOu"
+        }
+      ],
+      "relevancia": "clara",
+      "motivo_relevancia": "Aplicación de recursos humanos y nóminas en SaaS",
+      "tipo": "SaaS y mantenimiento",
+      "motivo_inclusion": [
+        "Palabra clave aplicación: «aplicacion»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009461",
+      "expediente": "2026CONTRA000112",
+      "organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+      "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+      "objeto": [
+        "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "48321000"
+      ],
+      "pbl_sin_iva": 33600.0,
+      "pbl_con_iva": 40656.0,
+      "valor_estimado": 33600.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T14:10:18.070+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": "Se le recuerda a los licitadores que no dejen para el último día la presentación de ofertas"
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP 2026-112.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bl0bg3tkbr33KSyq1vY4dExWnP369BokrlPLXB/fATmwD4hd82JT7lC6SabBcv5v5cJA3aw7reRgCOn2wrnT/vxeTid5BYlR%2BmqxcVV1pPJJOVDbGCDM%2BMigrvuVS7Rv"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT 2026-112.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3G3vQoC%2BSko6j12vE62hL7pFgUez6GH2Rd/XVPieLt2ZKzZYkepeRZz%2BmL4obRdiS2z77kWdi63oh6dxK3ktnkYYhCiI/9zd0GoRE/NB9uY//q7NB2iMZvNyf0xrJmjt"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Licencias de software de Autodesk",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48321000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009788",
+      "expediente": "26/ANT/59252",
+      "organo": "Rectorado de la Universidad de Sevilla",
+      "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+      "objeto": [
+        "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "48000000"
+      ],
+      "pbl_sin_iva": 21098.0,
+      "pbl_con_iva": 25528.58,
+      "valor_estimado": 21098.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T10:29:50.010+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-10 18:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "03 PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K7DqUoR/vq4ernjbruHTPxbcvHKzaAAQ0tYb5IFLBgeKptu9u27XzCS4OTzeFuG/z/0tnRACEhSPpNE4N2zBfw2LqpuA5xqnEew6YdJjdb4C1/zDIE0Kw/PWNnLS0Z0z"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "06 PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n2%2B1gp/CtdxkgKMD1hXRNrVwolo7Fa3Ig4V3EwQ4A%2B6gE94Xd0m/Ahc59l3wVdUrdIIagG3HKDz%2BGg3Ajb60QzJfQb3LqR3GB9XgQcJiyXj6CYyL7SIrUOBFfNf52ZqA"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "05 Modelos PCAP.docx",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4%2BajQpcbYjjY6o13Mi2XgbICr9sKK%2BPwyDe7eFWBeNgwg57yKW0ZEZ/3MPMT2QowG4716Uof7TzrUQWj2asQYD/gMExttxhI//8c93iRXJe1aXEvq3KHa/AEHgtDrQw0"
+        },
+        {
+          "nombre": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1cdkRIcijSHgvYlNa1dFM%2BONFzN5m/m4Ww4wkkzZ4ITSDRQcbiUALSl9v6dQ90tICQcS9j3E3q6hC5zrhvf%2Bo3M/LqaG5du4kFe%2BmgMmENV45ClyWkoJ44mKM70IFcOu"
+        },
+        {
+          "nombre": "04 ANEXOS PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=brX3wV%2B897xRCeVWAd4dZV39oulPO93yWZIZuwsgeQHKwDqxjuxPomrkZaWzzAzXfn%2BxCCPwsTd0Qjm/drL8h1QTO1immNJJK/6AmYaqcuDVTD3T98KC0nSgQFM0q%2B5s"
+        }
+      ],
+      "relevancia": "clara",
+      "motivo_relevancia": "Licencia del software Signals ChemDraw",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48000000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009809",
+      "expediente": "310/26",
+      "organo": "Junta de Gobierno del Ayuntamiento de Santander",
+      "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+      "objeto": [
+        "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "48218000"
+      ],
+      "pbl_sin_iva": 23170.0,
+      "pbl_con_iva": 28035.7,
+      "valor_estimado": 23170.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T10:12:08.764+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-10 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "Pliego de clausulas administrativas particulares.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "Pliego de prescripciones tecnicas.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "Cuadro de caracteristicas.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0"
+        },
+        {
+          "nombre": "Anexos.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK"
+        }
+      ],
+      "relevancia": "clara",
+      "motivo_relevancia": "Licencias DocuWare y horas de actualización, adaptación o migración; no se menciona desarrollo",
+      "tipo": "Licencias y servicios técnicos",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48218000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009879",
+      "expediente": "300/2026/00590",
+      "organo": "Área de Gobierno de Cultura, Turismo y Deporte",
+      "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+      "objeto": [
+        "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "30211300"
+      ],
+      "pbl_sin_iva": 28820.96,
+      "pbl_con_iva": 34873.36,
+      "valor_estimado": 57641.92,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T09:03:00.130+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-11 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "28887833-PliegodeClusulasAdminist-001001PCA_OE.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WGglP8hnlLCE1wW48ebeDnY9v19wtE4T/6QtdoYAnBVRkheuRajZZnZRSG93yvdsj23F5JRZ0AeU7Y6wk9I0PP/d%2BBCstsjh/23c1QMG4cffdyQgZAdTm3EfcUAC7CJ6"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "29250643--PPTClubLecturaVirtualfirmado_2026102.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z5vv4YzyFjNHHEWJL6DlszXJIzmxTbAbMtZORBurClColOGEb3ChaHFJMemJlaaM7ygwPdoZzfOiRhZ%2BJv3Srjwf66Zx612p1zMC41pIkSgZyAJWGsSt0OzTSTyw9JAs"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Plataforma para gestionar clubs de lectura virtuales y licencias de ebooks",
+      "tipo": "Plataforma y contenidos digitales",
+      "motivo_inclusion": [
+        "Palabra clave desarrollo: «desarrollo»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "1044:20997611",
+      "expediente": "962/2026",
+      "organo": "Parlamento Vasco-Mesa del Parlamento Vasco",
+      "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+      "objeto": [
+        "Servicios de mantenimiento de equipos y aplicaciones informáticas"
+      ],
+      "lotes": [
+        "666837 - Lote 1: huawei",
+        "666838 - LOTE 3: Mitel",
+        "666839 - LOTE 4: HPE Simplivity",
+        "666840 - LOTE 2: Librerías de cintas"
+      ],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "50323000"
+      ],
+      "pbl_sin_iva": 45700.0,
+      "pbl_con_iva": null,
+      "valor_estimado": 45700.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T15:11:52.888+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": [
+        "2026-11-24"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-10 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "Agiri teknikoa.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "El título incluye aplicaciones, pero los lotes parecen de infraestructura",
+      "tipo": "Mantenimiento de equipos y aplicaciones",
+      "motivo_inclusion": [
+        "Palabra clave aplicación: «aplicaciones»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21008927",
+      "expediente": "2026000129/SERV/HAC",
+      "organo": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+      "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+      "objeto": [
+        "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica"
+      ],
+      "lotes": [
+        "1 - Mantenimiento del sistema de firma electrónica biométrica VIDsigner",
+        "2 - Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)"
+      ],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "72500000",
+        "72267000",
+        "72200000"
+      ],
+      "pbl_sin_iva": 25200.0,
+      "pbl_con_iva": 30492.0,
+      "valor_estimado": 42000.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-25T12:40:21.357+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-10 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "Dec Responsable.doc",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6"
+        },
+        {
+          "nombre": "Anexo II.doc",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu"
+        },
+        {
+          "nombre": "Mod Proposicion.doc",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6"
+        }
+      ],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Control de presencia y tabletas de firma: mezcla software y equipos",
+      "tipo": "Mantenimiento de software y equipos",
+      "motivo_inclusion": [
+        "CPV 72: 72500000, 72267000, 72200000",
+        "Palabra clave aplicación: «aplicacion»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:21009380",
+      "expediente": "LIC_000014/2026",
+      "organo": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+      "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+      "objeto": [
+        "Subministrament d´equipament informàtic i llicència d´Autocad LT."
+      ],
+      "lotes": [
+        "1 - Lote 1 - Ordinador portàtil gamma alta.",
+        "2 - Lote 2 - Ordinador gamma mitjana.",
+        "3 - Lote 3 - Suministro de monitor.",
+        "4 - Lote 4 - Llicència de programari AutoCAD LT.",
+        "5 - Lote 5 - Dispositiu apuntador sense fil per a presentacions.",
+        "6 - Lote 6 - Motxilles de transport per a equips portàtils corporatius.",
+        "7 - Lote 7 - Punt d’accés sense fils corporatiu per a l’ampliació de la xarxa inalàmbrica."
+      ],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "30200000",
+        "32420000",
+        "30230000",
+        "32522000",
+        "30213300",
+        "30237400",
+        "72268000",
+        "48000000",
+        "30213100"
+      ],
+      "pbl_sin_iva": 15185.56,
+      "pbl_con_iva": 18374.53,
+      "valor_estimado": 15185.56,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T15:17:32.250+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "A",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-09 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": "La Plataforma de Contratación del Sector Público se rige por horario peninsular. Se recomienda que tengan en cuenta el horario de soporte de plataforma."
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "LIC_000014_2026.xml",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+        },
+        {
+          "nombre": "ANNEXOS EDITABLES.docx",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+        }
+      ],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Sobre todo equipos; el lote 4 es una licencia de AutoCAD LT",
+      "tipo": "Equipos y licencias",
+      "motivo_inclusion": [
+        "CPV 72: 72268000",
+        "Palabra clave software: «programari»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": []
+    },
+    {
+      "id": "643:20867653",
+      "expediente": "55027/2026",
+      "organo": "Concejalía Delegada del Ayuntamiento de Eivissa",
+      "titulo": "Servicios mantenimiento, actualización y soporte de los sistemas EUROCOP y subsistemas de la policía local de Eivissa.",
+      "objeto": [
+        "Servicios mantenimiento, actualización y soporte de los sistemas EUROCOP y subsistemas de la policía local de Eivissa."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSVdLbvLasidkQsA7ROvsg%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "50324200",
+        "72320000",
+        "72230000",
+        "72267000",
+        "72261000"
+      ],
+      "pbl_sin_iva": 39669.42,
+      "pbl_con_iva": 48000.0,
+      "valor_estimado": 39669.42,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-09T08:37:35.603+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "643",
+          "updated": "2026-11-19T08:44:56.253+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "643",
+          "updated": "2026-11-24T14:06:17.634+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "B",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-11-26 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mlyhHThAZzZgdGksQJuauUYt%2BNiPFaj797DDctB9ZxMJsApunqpXk1DJE9b6GTnV4i22BOSznHqeIAFuBWvhCSbnoQ0sAPxw/gUYiemSJw0//q7NB2iMZvNyf0xrJmjt"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lIWKop0FieoGcEADg0tdLSu9Mpu9TCujGfTxmlfpYJfZN0GbEihw5ZAGRkmrDkn/k8btmH61DTauvOz0pRbn7PwudrBzsFvGmZMAXYzNID21aXEvq3KHa/AEHgtDrQw0"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "CCC.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UKN6FB%2Bpg9jpnEu1O2v%2Bblr1MkCLBnCQyHYBIIQ0yPDEf8s8Ja6F8SzIgTOUqbtIId7bQ5sycgQsRDFjU0eyY7rKhldWBBiE24spi6r/LVT3GVhXrFFqN7yFncy7YfRK"
+        }
+      ],
+      "relevancia": "clara",
+      "motivo_relevancia": "Mantenimiento, actualización y soporte de los sistemas EUROCOP",
+      "tipo": "Mantenimiento de software",
+      "motivo_inclusion": [
+        "CPV 72: 72320000, 72230000, 72267000, 72261000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-09 (Perfil del contratante). Posible rectificación o republicación"
+      ]
+    },
+    {
+      "id": "643:20906179",
+      "expediente": "26/ANT/54046",
+      "organo": "Rectorado de la Universidad de Sevilla",
+      "titulo": "Renovación de 15 Licencias Toad For Oracle Xpert Edition",
+      "objeto": [
+        "Renovación de 15 Licencias Toad For Oracle Xpert Edition"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9orIFFyGl6jIGlsa0Wad%2Bw%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "48000000"
+      ],
+      "pbl_sin_iva": 34500.0,
+      "pbl_con_iva": 41745.0,
+      "valor_estimado": 34500.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-13T13:02:14.381+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "643",
+          "updated": "2026-11-24T09:25:40.919+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-13",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "B",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-10 18:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "03 PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=swyK/co06cTythpyqdhFzA3U/6NXNz4IriMZe2n6xN8oArzlr4qXbriKE%2BAkq9w%2BU6DbGgCjlCDkIzQRcSQa3GEmi/Q0bGzew%2Bvp/U9A%2BIGCx2e6p7hqtlp2aFupgHMr"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "06 PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xcDuAV55mwG%2BgSdRaLCRMob2poealysMLNgeg8HgiWGNjJ1OOTw91Qiu/4Vk3q/4jjj6Hk6NQa3hb1m0CsYoQOhtcNsP0NAgWa0Z0EpARPKCx2e6p7hqtlp2aFupgHMr"
+        }
+      ],
+      "otros_documentos": [
+        {
+          "nombre": "5 Modelos PCAP.docx",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nP9ASKqOE/zY7xoDXvZWiCIY9hQ1Dr4mYIeG%2BLc1MYcY5iI7t5okttmBQdHoipKENOCAUwBldYBc7YjYbnHKJgkLU8YM0AvWJfAVgimBgPXfdyQgZAdTm3EfcUAC7CJ6"
+        },
+        {
+          "nombre": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5TnW6LkgSoy%2BNB4ILoIzPnYvjc0tYk1sZEi5A/F4Pf8VymKETfHqKdedcVnzuimGct3gRXaDQREalB/r/9yZtpmhBMknX9jwFKfCsl9xORWHAj0WEJrB5sP7amrh2jBD"
+        },
+        {
+          "nombre": "04 ANEXO PCAP.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MxauOJkGa6epZIyJznnOpbFt9tJQYWvbNGlCWGGhkCW4%2Bl6g19a1Hnui92UaE9u2IwyOFwJpyRxXBqdqPsZVV1qSkpd/Wt8LJwd3%2BgIBOzm1aXEvq3KHa/AEHgtDrQw0"
+        }
+      ],
+      "relevancia": "clara",
+      "motivo_relevancia": "Licencias del software Toad for Oracle",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Solo CPV 48, sin 72 ni palabra clave: 48000000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-13 (Perfil del contratante). Posible rectificación o republicación"
+      ]
+    },
+    {
+      "id": "643:21009502",
+      "expediente": "0098-26",
+      "organo": "Dirección General de la Ciudad de las Artes y de las Ciencias S.A.",
+      "titulo": "Contratación de las licencias de software de servidor para el backup y explotación de la plataforma de virtualización de CACSA en 2027",
+      "objeto": [
+        "Contratación de las licencias de software de servidor para el backup y explotación de la plataforma de virtualización de CACSA en 2027"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D"
+      ],
+      "fuentes": [
+        "643"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "PLACSP",
+      "cpv": [
+        "30200000",
+        "48000000"
+      ],
+      "pbl_sin_iva": 8420.5,
+      "pbl_con_iva": 10188.81,
+      "valor_estimado": 8420.5,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "643": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "643",
+          "updated": "2026-11-24T13:41:28.734+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "643",
+          "fecha_hora": "2026-12-09 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mijoR6FJT0PwkPQO3eY6d%2B9Jsp3iOIsG2YJgVUZZURc8XYgp4QAj81rTwW0sUm3LT7r84C6N2eP/t2MApQcIcqNBIzbp7os0zsYy8NE/bJYZyAJWGsSt0OzTSTyw9JAs"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mwEwjpzAqO/wkHc%2BB/eTCyEd5KgGApYbdaC/zPkof/vWg8rsLymQZSct6DzspXXd1WHbCUE1HVuqAwUfEqWKQ1v8PpnVZmMhCJWyQW839q3fdyQgZAdTm3EfcUAC7CJ6"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Licencias de software de servidor para copias de seguridad y virtualización",
+      "tipo": "Licencias",
+      "motivo_inclusion": [
+        "Palabra clave software: «software»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "No tiene anuncio DOC_CN: solo pliegos (DOC_CD) del 2026-11-24. Comprobar si fue una convocatoria pública"
+      ]
+    },
+    {
+      "id": "1044:20849582",
+      "expediente": "CONTR/2026/0000000550",
+      "organo": "Ferrocarrils de la Generalitat de Catalunya",
+      "titulo": "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)",
+      "objeto": [
+        "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/8a694412-474c-415a-8f12-49c302358fb4/300948025"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "79342000"
+      ],
+      "pbl_sin_iva": 30000.0,
+      "pbl_con_iva": 36300.0,
+      "valor_estimado": 36000.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-05T16:03:08.597+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T08:00:23.915+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-05",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T07:18:00.000"
+      ],
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-01 12:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-01 12:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "POS159-26 Plec Administratiu.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830019/2C4CDD8510C6450A483A3889AF66CDBC"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "POS159-26 Plec Tècnic.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830020/A304CF25D586978706A1AA87E3E92514"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Analítica de webs, aplicaciones y tiendas en línea; no consta desarrollo ni suministro de software",
+      "tipo": "Analítica web",
+      "motivo_inclusion": [
+        "Palabra clave web: «web»",
+        "Palabra clave aplicación: «aplicacions»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-05 (Perfil del contratante). Posible rectificación o republicación",
+        "La API catalana da 2026-11-24 y el feed 1044 no tiene DOC_CN de ese día (2026-11-05)"
+      ]
+    },
+    {
+      "id": "1044:20928171",
+      "expediente": "067-26",
+      "organo": "Reactivació Badalona, SA.",
+      "titulo": "Expedient 067-26 · Servei d’allotjament al núvol del servidor SALTO\nRelatiu a la contractació del servei d’allotjament al núvol del servidor SALTO de Reactivació Badalona, SA (REBASA), amb domicili al carrer Marcus Porcius, 1, polígon Les Guixeres, 08915 Badalona.",
+      "objeto": [
+        "Expedient 067-26 · Servei d’allotjament al núvol del servidor SALTO\nRelatiu a la contractació del servei d’allotjament al núvol del servidor SALTO de Reactivació Badalona, SA (REBASA), amb domicili al carrer Marcus Porcius, 1, polígon Les Guixeres, 08915 Badalona.",
+        "Expedient 067-26 · Servei d’allotjament al núvol del servidor SALTO Relatiu a la contractació del servei d’allotjament al núvol del servidor SALTO de Reactivació Badalona, SA (REBASA), amb domicili al carrer Marcus Porcius, 1, polígon Les Guixeres, 08915 Badalona."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://contractaciopublica.cat/ca/detall-publicacio/79a43024-f3e6-4629-8257-c5cf7a019766/300948335"
+      ],
+      "fuentes": [
+        "1044",
+        "api_catalunya"
+      ],
+      "union_de_fuentes": [
+        "PLACSP + API catalana por UUID de la publicación"
+      ],
+      "plataforma": "Generalitat de Catalunya",
+      "cpv": [
+        "72410000"
+      ],
+      "pbl_sin_iva": 10500.0,
+      "pbl_con_iva": 12705.0,
+      "valor_estimado": 12600.0,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "PUB",
+        "api_catalunya": "Anunci de licitació"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-16T12:04:56.828+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-18T10:06:26.578+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T10:09:15.811+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": [
+        "2026-11-24T09:50:00.000"
+      ],
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": null,
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-15 11:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        },
+        {
+          "fuente": "api_catalunya",
+          "fecha_hora": "2026-12-15 11:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "067-26_PCAP_Servei_allotjament_nuvol_servidor_SALTO.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831259/D2AC354C8F68399DBDED87E7EE44A799"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "067-26_PPT_Servei_allotjament_nuvol_servidor.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831260/6FBE8050C17C5B1ADFC2595EF01A9E9E"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Alojamiento en la nube del servidor SALTO; no consta suministro de software",
+      "tipo": "Alojamiento en la nube",
+      "motivo_inclusion": [
+        "CPV 72: 72410000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-16 (Perfil del contratante). Posible rectificación o republicación",
+        "La API catalana da 2026-11-24 y el feed 1044 no tiene DOC_CN de ese día (2026-11-16)"
+      ]
+    }
+  ],
+  "apartadas_por_fecha": [
+    {
+      "id": "1044:20707870",
+      "expediente": "80/26",
+      "organo": "Ayuntamiento de Basauri-Alcalde",
+      "titulo": "Servicio de desarrollo, implantación y dinamización del proyecto “Lotu Basauri” para el Ayuntamiento de Basauri.",
+      "objeto": [
+        "Servicio de desarrollo, implantación y dinamización del proyecto “Lotu Basauri” para el Ayuntamiento de Basauri."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750877/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "80310000"
+      ],
+      "pbl_sin_iva": 62510.74,
+      "pbl_con_iva": null,
+      "valor_estimado": 75012.89,
+      "conflicto_importe": false,
+      "caso_limite": "PBL cercano al límite (62,510.74 EUR); valor estimado >= 70.000 (75,012.89 EUR); con IVA llega a 70.000 (75,638.00 EUR, estimado con un 21 %)",
+      "estado": {
+        "1044": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-10-30T15:11:56.092+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-02T19:11:20.614+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-16T15:11:33.698+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T09:11:53.203+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-10-16",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-10-30",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-02",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-16",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": [
+        "2026-10-16"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-11-02 18:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "80.26 PCAP Proyecto LOTU BASAURI.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991227&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "1. PPT - Lotu Basauri.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991228&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "\"Desarrollo e implantación\" del proyecto Lotu Basauri; el título no explica en qué consiste y el CPV es de enseñanza para jóvenes",
+      "tipo": null,
+      "motivo_inclusion": [
+        "Palabra clave desarrollo: «desarrollo»"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-10-16 (Perfil del contratante), 2026-10-30 (Perfil del contratante), 2026-11-02 (Perfil del contratante), 2026-11-16 (Perfil del contratante). Posible rectificación o republicación",
+        "Cierre anterior a la publicación del 2026-11-24: 2026-11-02 18:00:00 (1044)"
+      ]
+    },
+    {
+      "id": "1044:20825462",
+      "expediente": "10/2026",
+      "organo": "DonostiaTIK-Gerente",
+      "titulo": "Suministro para la suscripción anual de los productos software AUTODESK del Ayuntamiento de San Sebastián y demás entidades municipales",
+      "objeto": [
+        "Suministro para la suscripción anual de los productos software AUTODESK del Ayuntamiento de San Sebastián y demás entidades municipales"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755170/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "48000000"
+      ],
+      "pbl_sin_iva": 66115.7,
+      "pbl_con_iva": null,
+      "valor_estimado": 132231.4,
+      "conflicto_importe": false,
+      "caso_limite": "PBL cercano al límite (66,115.70 EUR); valor estimado >= 70.000 (132,231.40 EUR); con IVA llega a 70.000 (80,000.00 EUR, estimado con un 21 %)",
+      "estado": {
+        "1044": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-02T15:11:30.849+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-18T09:12:02.758+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T13:27:40.928+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-02",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-18",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": [
+        "2026-11-02"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-11-17 23:59:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "03_Plegu Administratiboa_Autodesk lizentziak_10_2026.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996840&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "04_Plegu Teknikoak Autodesk_10_2026.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996841&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Suscripción anual de productos Autodesk; no consta desarrollo",
+      "tipo": null,
+      "motivo_inclusion": [
+        "Palabra clave software: «software»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-02 (Perfil del contratante), 2026-11-18 (Perfil del contratante). Posible rectificación o republicación",
+        "Cierre anterior a la publicación del 2026-11-24: 2026-11-17 23:59:00 (1044)"
+      ]
+    },
+    {
+      "id": "1044:20825532",
+      "expediente": "1952",
+      "organo": "Sociedad Pública de Gestión Ambiental, IHOBE, S.A.-Director general",
+      "titulo": "Servicio de mantenimiento, desarrollos evolutivos, actualizaciones y soporte y acompañamiento al usuario para Microsoft Dynamics 365 Business Central",
+      "objeto": [
+        "Servicio de mantenimiento, desarrollos evolutivos, actualizaciones y soporte y acompañamiento al usuario para Microsoft Dynamics 365 Business Central"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso748809/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "72000000"
+      ],
+      "pbl_sin_iva": 25200.0,
+      "pbl_con_iva": null,
+      "valor_estimado": 75600.0,
+      "conflicto_importe": false,
+      "caso_limite": "valor estimado >= 70.000 (75,600.00 EUR)",
+      "estado": {
+        "1044": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-02T11:11:27.258+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-16T13:11:36.887+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-18T13:11:54.037+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-25T15:11:59.731+01:00",
+          "estado": "EV"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-27T15:12:49.615+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-02",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-16",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-18",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-25",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-27",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": [
+        "2026-11-02"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-11-16 12:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "Ihobe_clausulas_admtivas_particulares.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14032068&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "1952-PT.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14032070&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "clara",
+      "motivo_relevancia": "Mantenimiento con desarrollos evolutivos y soporte de Microsoft Dynamics 365 Business Central",
+      "tipo": null,
+      "motivo_inclusion": [
+        "CPV 72: 72000000",
+        "Palabra clave desarrollo: «desarrollos»",
+        "Segunda vuelta: clara"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-02 (Perfil del contratante), 2026-11-16 (Perfil del contratante), 2026-11-18 (Perfil del contratante). Posible rectificación o republicación",
+        "DOC_CN posterior (posible rectificación): 2026-11-25 (Perfil del contratante), 2026-11-27 (Perfil del contratante)",
+        "Cierre anterior a la publicación del 2026-11-24: 2026-11-16 12:00:00 (1044)"
+      ]
+    },
+    {
+      "id": "1044:20881484",
+      "expediente": "50/2026-8044F",
+      "organo": "Ayuntamiento de Leioa-Alcaldia",
+      "titulo": "Suministro de la licencia del software para la realización y gestión de las copias de seguridad de los servidores municipales.",
+      "objeto": [
+        "Suministro de la licencia del software para la realización y gestión de las copias de seguridad de los servidores municipales."
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758222/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "48218000"
+      ],
+      "pbl_sin_iva": 5418.9,
+      "pbl_con_iva": null,
+      "valor_estimado": 5418.9,
+      "conflicto_importe": false,
+      "caso_limite": null,
+      "estado": {
+        "1044": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-10T11:11:27.622+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-25T15:11:34.568+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-10",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-25",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "C",
+      "fechas_oficiales_euskadi": [
+        "2026-11-10"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-11-24 17:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "02 PCAP.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14008073&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "01 PPT.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14008072&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Licencia de software de copias de seguridad; no consta desarrollo",
+      "tipo": null,
+      "motivo_inclusion": [
+        "Palabra clave software: «software»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-10 (Perfil del contratante). Posible rectificación o republicación",
+        "DOC_CN posterior (posible rectificación): 2026-11-25 (Perfil del contratante)",
+        "Cierre el mismo día de la publicación del 2026-11-24: 2026-11-24 17:00:00 (1044)"
+      ]
+    },
+    {
+      "id": "1044:20891246",
+      "expediente": "33/2026",
+      "organo": "Aguas Municipales de Vitoria-Gasteiz, S.A.U. -Consejo de Administración",
+      "titulo": "Servicios de soporte y mantenimiento Forticare premium y otros servicios de suscripción para el hardware y software de los equipos de comunicaciones y seguridad Fortinet propiedad de AMVISA",
+      "objeto": [
+        "Servicios de soporte y mantenimiento Forticare premium y otros servicios de suscripción para el hardware y software de los equipos de comunicaciones y seguridad Fortinet propiedad de AMVISA"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762098/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "72500000"
+      ],
+      "pbl_sin_iva": 35050.0,
+      "pbl_con_iva": null,
+      "valor_estimado": 77110.0,
+      "conflicto_importe": false,
+      "caso_limite": "valor estimado >= 70.000 (77,110.00 EUR)",
+      "estado": {
+        "1044": "EV"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-11T15:11:50.700+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T13:27:30.198+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-26T15:11:32.096+01:00",
+          "estado": "EV"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-11",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-26",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "B",
+      "fechas_oficiales_euskadi": [
+        "2026-11-11"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-11-26 14:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PLIEGO SERVICIOS 33-2026 - firmado IB.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14022188&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "Pliego Técnico Mto FortiNet - firmado IB.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14022190&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Soporte y suscripciones de hardware y software de equipos Fortinet; es soporte TIC sin desarrollo",
+      "tipo": null,
+      "motivo_inclusion": [
+        "CPV 72: 72500000",
+        "Palabra clave software: «software»",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-11 (Perfil del contratante). Posible rectificación o republicación",
+        "DOC_CN posterior (posible rectificación): 2026-11-26 (Perfil del contratante)"
+      ]
+    },
+    {
+      "id": "1044:20972005",
+      "expediente": "1223/2026",
+      "organo": "Ayuntamiento de Galdakao-Alcalde",
+      "titulo": "Contrato de asistencia técnica al departamento de informática",
+      "objeto": [
+        "Contrato de asistencia técnica al departamento de informática"
+      ],
+      "lotes": [],
+      "enlaces": [
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html"
+      ],
+      "fuentes": [
+        "1044"
+      ],
+      "union_de_fuentes": [],
+      "plataforma": "Gobierno Vasco",
+      "cpv": [
+        "72590000"
+      ],
+      "pbl_sin_iva": 33057.85,
+      "pbl_con_iva": null,
+      "valor_estimado": 132231.4,
+      "conflicto_importe": false,
+      "caso_limite": "valor estimado >= 70.000 (132,231.40 EUR)",
+      "estado": {
+        "1044": "PUB"
+      },
+      "historial_versiones": [
+        {
+          "feed": "1044",
+          "updated": "2026-11-20T13:11:54.605+01:00",
+          "estado": "PUB"
+        },
+        {
+          "feed": "1044",
+          "updated": "2026-11-24T15:11:48.163+01:00",
+          "estado": "PUB"
+        }
+      ],
+      "fechas_doc_cn": [
+        {
+          "fecha": "2026-11-20",
+          "medio": "Perfil del contratante"
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "Perfil del contratante"
+        }
+      ],
+      "fecha_anuncio_api": null,
+      "grupo_fecha": "B",
+      "fechas_oficiales_euskadi": [
+        "2026-11-20"
+      ],
+      "borrados": [],
+      "cierre": [
+        {
+          "fuente": "1044",
+          "fecha_hora": "2026-12-07 18:00:00",
+          "zona": "no declarada en la fuente",
+          "nota": null
+        }
+      ],
+      "pcap": [
+        {
+          "nombre": "PCAP.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999367&R01HNoPortal=true"
+        }
+      ],
+      "ppt": [
+        {
+          "nombre": "PPT.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999368&R01HNoPortal=true"
+        }
+      ],
+      "otros_documentos": [],
+      "relevancia": "dudosa",
+      "motivo_relevancia": "Asistencia técnica al departamento de informática; no se describen las tareas",
+      "tipo": null,
+      "motivo_inclusion": [
+        "CPV 72: 72590000",
+        "Segunda vuelta: dudosa"
+      ],
+      "avisos": [
+        "DOC_CN anterior: 2026-11-20 (Perfil del contratante). Posible rectificación o republicación"
+      ]
+    }
+  ]
+}

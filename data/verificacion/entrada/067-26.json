@@ -1,0 +1,358 @@
+{
+  "expediente": "067-26",
+  "organo_contratacion": "Reactivació Badalona, SA",
+  "titulo": "Servei d’allotjament al núvol del servidor SALTO",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/79a43024-f3e6-4629-8257-c5cf7a019766/300948335",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "72410000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 3
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Servicio integral de alojamiento en la nube de un servidor virtual para el sistema SALTO: mínimo 6 vCPU, 8 GB de RAM, 300 GB NVMe, IP fija y Windows Server 2025 o solución equivalente compatible. Incluye instalación y puesta en funcionamiento, monitorización proactiva con alertas e informes periódicos, medidas y actualizaciones de seguridad y gestión de incidencias. Las copias de seguridad son automatizadas y cifradas, en otra ubicación y con otro proveedor; el servidor, los datos y las copias deben estar físicamente en la Unión Europea. También cubre la migración técnica si es necesaria y la reversibilidad al terminar el contrato.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 10500.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 12705.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "El contracte tindrà una durada de cinc (5) anys, comptats des de l’inici efectiu de la prestació.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "No es preveuen pròrrogues ni renovacions tàcites.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "El preu del contracte es formula a tant alçat. El pagament efectiu de les prestacions executades es realitzarà en un termini màxim de 30 dies naturals, comptats des de la data d’aprovació de la factura per l’entitat contractant, després de la conformitat de la persona responsable del contracte. No es contempla el pagament anticipat d’una part o de la totalitat del preu del contracte. Les factures identificaran l’expedient 067-26, el període facturat, el servei prestat, la base imposable i l’IVA corresponent. Facturació electrònica: S’admet i es tramita mitjançant el canal de facturació electrònica e-FACT, en els termes previstos a la documentació contractual i la normativa aplicable.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta econòmica",
+        "puntos": 80,
+        "como_se_calcula": "Es valorarà el preu total ofert per als cinc anys de durada del contracte, IVA exclòs. L’oferta econòmica més baixa obtindrà la puntuació màxima de 80 punts. La resta d’ofertes es puntuaran mitjançant la fórmula de valoració econòmica establerta a la Directriu 1/2020, de 24 de juliol, de la Direcció General de Contractació Pública de la Generalitat de Catalunya: Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P On: Pv = Puntuació de l’oferta que es valora. Ov = Import de l’oferta que es valora, IVA exclòs. Om = Import de l’oferta econòmica més baixa admesa, IVA exclòs. IL = Pressupost base de licitació, IVA exclòs: 10.500,00 euros. VP = Valor de ponderació: 1. P = Puntuació màxima del criteri econòmic: 80 punts. Les ofertes que superin el pressupost base de licitació de 10.500,00 euros, IVA exclòs, seran excloses del procediment.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 3
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 2
+          }
+        ]
+      },
+      {
+        "criterio": "Increment de capacitat de processament (vCPU)",
+        "puntos": 8,
+        "como_se_calcula": "Es valorarà l’increment de capacitat de processament respecte del mínim de 6 vCPU establert al PPT, fins a un màxim valorable de 8 vCPU. La puntuació es calcularà mitjançant la fórmula següent: Puntuació = 8 × (mínim entre les vCPU ofertes i 8 − 6) / 2. Les ofertes de 8 vCPU o més obtindran 8 punts. Les capacitats superiors no obtindran puntuació addicional.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 7
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 3
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 2
+          }
+        ]
+      },
+      {
+        "criterio": "Increment de memòria RAM",
+        "puntos": 6,
+        "como_se_calcula": "Es valorarà l’increment de memòria RAM respecte del mínim de 8 GB establert al PPT, fins a un màxim valorable de 16 GB. La puntuació es calcularà mitjançant la fórmula següent: Puntuació = 6 × (mínim entre els GB de RAM oferts i 16 − 8) / 8. Les ofertes de 16 GB o més obtindran 6 punts. Les capacitats superiors no obtindran puntuació addicional.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 7
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 3
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 4
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 2
+          }
+        ]
+      },
+      {
+        "criterio": "Increment d’emmagatzematge NVMe",
+        "puntos": 6,
+        "como_se_calcula": "Es valorarà l’increment de capacitat d’emmagatzematge NVMe respecte del mínim de 300 GB establert al PPT, fins a un màxim valorable de 500 GB. La puntuació es calcularà mitjançant la fórmula següent: Puntuació = 6 × (mínim entre els GB NVMe oferts i 500 − 300) / 200. Les ofertes de 500 GB o més obtindran 6 punts. Les capacitats superiors no obtindran puntuació addicional.",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 7
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 4
+          },
+          {
+            "doc": "ANUNCIO",
+            "pagina": 2
+          }
+        ]
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        }
+      ]
+    },
+    "formula_precio": {
+      "valor": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P On: Pv = Puntuació de l’oferta que es valora. Ov = Import de l’oferta que es valora, IVA exclòs. Om = Import de l’oferta econòmica més baixa admesa, IVA exclòs. IL = Pressupost base de licitació, IVA exclòs: 10.500,00 euros. VP = Valor de ponderació: 1. P = Puntuació màxima del criteri econòmic: 80 punts. Les ofertes que superin el pressupost base de licitació de 10.500,00 euros, IVA exclòs, seran excloses del procediment.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 3
+        }
+      ]
+    },
+    "anormalidad": {
+      "valor": "De conformitat amb l’article 149 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic (LCSP), la determinació de les ofertes que presentin valors presumptament anormals s’efectuarà mitjançant paràmetres objectius referits a l’oferta considerada en el seu conjunt, tenint en compte els criteris d’adjudicació establerts en aquest expedient: oferta econòmica (fins a 80 punts) i millores tècniques (fins a 20 punts). S’estableixen els paràmetres següents: a. Si concorre una única empresa licitadora, es considerarà que l’oferta presenta valors presumptament anormals quan concorrin simultàniament les dues circumstàncies següents: i. Que l’oferta econòmica sigui inferior en més d’un 25 % al pressupost base de licitació, IVA exclòs. ii. Que la puntuació obtinguda en els criteris tècnics diferents del preu sigui superior al 80 % de la puntuació màxima atribuïda a aquests criteris, és a dir, superior a 16 punts sobre 20. b. Si concorren dues empreses licitadores, es considerarà presumptament anormal l’oferta que compleixi el criteri següent: i. Que la puntuació total obtinguda, resultant de la suma dels criteris econòmics i tècnics, sigui superior en més d’un 20 % a la puntuació total de l’altra oferta. ii. A aquest efecte, es tindrà en compte la puntuació conjunta obtinguda per cada empresa licitadora sobre un màxim de 100 punts. c. Si concorren tres o més empreses licitadores, es considerarà que una oferta presenta valors presumptament anormals quan concorrin simultàniament les dues circumstàncies següents: i. Que l’import de l’oferta econòmica sigui inferior en més de 10 unitats percentuals a la mitjana aritmètica dels imports de les ofertes presentades, IVA exclòs. ii. Si entre les ofertes hi ha imports superiors a la mitjana en més de 10 unitats percentuals, es calcularà una nova mitjana únicament amb les ofertes que no es trobin en aquesta situació. Si el nombre d’ofertes restants és inferior a tres, la nova mitjana es calcularà sobre les tres ofertes de menor import. iii. Que la puntuació obtinguda en els criteris tècnics diferents del preu sigui superior a la suma de la mitjana aritmètica de les puntuacions tècniques de les ofertes presentades i la desviació mitjana d’aquestes puntuacions. iv. La desviació mitjana es calcularà obtenint, per a cada oferta, el valor absolut de la diferència entre la seva puntuació tècnica i la mitjana aritmètica de les puntuacions tècniques de totes les ofertes. La desviació mitjana serà la mitjana aritmètica d’aquests valors absoluts. Procediment de justificació de les ofertes presumptament anormals La identificació d’una oferta incursa en presumpció d’anormalitat no comportarà la seva exclusió automàtica. Quan es detecti una oferta presumptament anormal, l’òrgan de contractació requerirà a l’empresa licitadora que justifiqui, de manera raonada i detallada, la viabilitat de la seva proposició, d’acord amb el procediment establert a l’article 149 de la LCSP. La justificació haurà de permetre valorar la viabilitat econòmica i tècnica de la prestació, especialment pel que fa als costos de la infraestructura virtual, el sistema operatiu, la monitorització, les còpies de seguretat i les millores tècniques ofertes. L’òrgan de contractació, amb l’assessorament tècnic corresponent, valorarà la documentació presentada i determinarà motivadament l’acceptació o el rebuig de l’oferta, d’acord amb l’article 149 de la LCSP",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 5
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 3
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 4
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 5
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-15T11:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+        },
+        {
+          "doc": "ANUNCIO_JSON",
+          "campo": "/publicacio/motiuEsmena/ca"
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Exclusivament electrònica mitjançant l’eina de licitació de la Plataforma de Serveis de Contractació Pública, d’acord amb l’apartat 9 del PCAP. Les empreses licitadores han de presentar un sobre únic, mitjançant l’eina de Sobre Digital.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    }
+  }
+}

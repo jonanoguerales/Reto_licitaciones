@@ -1,0 +1,259 @@
+{
+  "expediente": "PcPG/2026/829652",
+  "organo_contratacion": "Agencia para la Modernización Tecnológica de Galicia",
+  "titulo": "Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+  "enlace": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48000000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "PCAP",
+      "pagina": 1
+    },
+    "titulo": {
+      "doc": "PCAP",
+      "pagina": 1
+    },
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de las suscripciones anuales de la solución comercial Invox Medical (Invox Genesis, Invox Dictation e Invox Aura: dictado por voz, transcripción de audio a texto y generación estructurada de informes, incluida la asistida por inteligencia artificial) para el Instituto de Medicina Legal de Galicia (IMELGA), con un límite de 10 usuarios concurrentes o 3.000 informes mensuales. Cubre las anualidades 2027, 2028 y 2029, con actualizaciones de versión y soporte del fabricante, y exige ser distribuidor autorizado del fabricante. Procedimiento abierto simplificado (art. 159.6 LCSP), con tramitación anticipada de gasto y criterio único de precio.",
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 24000.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 29040.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "RECTIFICACION",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "3 años (cláusula 16.1), a contar desde la activación de las suscripciones del software. Anualidades 2027, 2028 y 2029 (PCAP, apartado 3; PPT p. 4, [7]). Primera activación: en la fecha de finalización de la suscripción vigente (01/05/2027) o, si ya ha finalizado en la adjudicación, en un plazo máximo de 48 horas desde la aceptación de la resolución de adjudicación. Las dos siguientes, el día anterior al fin de la anualidad vigente.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "No hay prórroga. Cuadro de la portada: «Prórroga: No» (PCAP p. 1). Apartado 2.4: «Posibilidad de prórroga: no» (PCAP p. 3). Apartado 16.3: «Prórroga: No se establece» (PCAP p. 7).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Pago en 3 facturas, una por anualidad (2027, 2028 y 2029), correspondientes a las 3 anualidades previstas, una vez confirmada la activación anual del software. La factura identifica el número de expediente, el objeto, la anualidad y el importe. Su importe es el número de unidades suministradas multiplicado por el precio unitario sin IVA (anual) ofertado en el Anexo III, y se abona tras comprobar el suministro y la activación de la anualidad. Canal: facturas electrónicas presentadas en el Sistema Electrónico de Facturación (SEF) tras la certificación de conformidad por el órgano competente; en las facturas consta el órgano de contratación, el destinatario y el órgano de contabilidad pública (Anexo V para los datos de facturación). Documentación necesaria: con la última factura, memoria justificativa del cumplimiento de las condiciones especiales de ejecución del apartado 22.1 a) y b); su falta conlleva penalidades. Plazo de pago: la Administración abonará el precio en los treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad, con intereses de demora si se demora. Plazo de presentación de la factura: treinta días desde la entrega efectiva de los bienes (o desde la conformidad, si el contratista no está obligado a factura electrónica).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 53
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 54
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 19
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Precio (único criterio evaluable de forma automática)",
+        "puntos": 100,
+        "como_se_calcula": "Las ofertas se puntúan entre 0 y 100 según la fórmula de baremo.formula_precio: única oferta admitida, puntuación máxima del rango; entre 2 y 5 ofertas admitidas, Vi = 100 × (Bi/Be)^(1/(8−n)); más de 5 ofertas admitidas, Vi = 100 × (Bi/Be)^(1/2).",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 5
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 6
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "En función de la proposición económica, las ofertas se puntuarán entre 0 y 100 puntos de acuerdo con los criterios que de sucesivo se indican: • En caso de que exista una única oferta sobre la que aplicar la valoración del criterio precio, esta oferta se puntuará con el valor máximo del rango de puntos posibles de este criterio. • En caso de que existan entre 2 y 5 propuestas admitidas (ambos valores incluidos) en el procedimiento de contratación: Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi. • En caso de que existan más de 5 propuestas admitidas en el procedimiento de contratación: Vi = 100 × (Bi/Be)^(1/2) ∀ Bi. Donde: Vi = Valoración de la propuesta económica presentada en escala de 0-100 puntos; Bi = Baja de la propuesta para a que se quiere determinar la puntuación; Be = Baja de la propuesta más económica de todas las admitidas; n = Número de propuestas admitidas.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "anormalidad": {
+      "valor": "Para determinar el carácter anormal o desproporcionado de las ofertas se comparará a propuesta económica en relación a un criterio de baja desproporcionada que se calcula tomando como referencia el promedio de las propuestas económicas presentadas. En concreto, para determinar el carácter anormal o desproporcionado de las ofertas se considerará que están incursas en presunción de temeridad las proposiciones con una Bi que exceda en 10 o mas unidades porcentuales al valor de la “Baja de referencia” (Br). En la aplicación de estas fórmulas se entenderá por “baja de la propuesta” (Bi) el porcentaje que represente la diferencia entre el presupuesto base de licitación (IVA excluido) y el presupuesto de la oferta presentada (IVA excluido) expresado en tanto por ciento sobre el presupuesto base de licitación (IVA excluido). Para la obtención de Br se requiere previamente la definición de “baja media” (Bm): Bm = (1/n) × Σ(i=1..n) Bi. • En caso de que existan 5 o menos propuestas admitidas en el procedimiento de contratación: Br = Bm. • En caso de que existan más de 5 propuestas admitidas en el procedimiento de contratación: se determinará inicialmente la “desviación típica” de las bajas ofertadas: σ = √[(1/n) × Σ(i=1..n) (Bi − Bm)²]. Para el cálculo de Br se elegirán, entre todas las ofertas, tan sólo aquellas con una baja que esté comprendida en el intervalo Bm ± σ, es decir: (Bm − σ) ≤ Bi ≤ (Bm + σ). Finalmente se establecerá el valor de la “baja de referencia” (Br) como la media aritmética de las bajas de las ofertas que cumplan la condición anterior. Por lo tanto la baja con carácter anormal o desproporcionada sería a que se separara en 10 o más unidades porcentuales de la media de las bajas, por lo tanto aquella que se separe de la bajada media del mercado. Para el cálculo de esa bajada media, se excluyen aquellas separadas de media en más de la desviación típica, y que por lo tanto pueden distorsionar el cálculo de esa media. En caso de que existan pocas ofertas, no se tiene en cuenta esa desviación típica, pues también se ve distorsionada por dichas ofertas apartadas de la media. En base a lo indicado, se justifica que el objetivo es determinar aquellas ofertas con una baja que se sitúa fuera de las bajadas del mercado, excluidas en este cálculo aquellas ofertas con bajadas destinadas a distorsionar la bajada típica del mercado. Cuando se identifique una proposición que esté incursa en presunción de anormalidad, deberá darse audiencia al licitador afectado y tramitarse el procedimiento previsto en el artículo 149.4 de la LCSP. El órgano de contratación rechazará en todo caso las ofertas incursas en presunción de anormalidad cuando compruebe que son anormalmente bajas por vulnerar la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral, nacional o internacional, incluyendo el incumplimiento de los convenios colectivos sectoriales vigentes.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 32
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 5
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 6
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 9
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 32
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-11T14:00:00",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Directamente en el portal del Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    }
+  }
+}

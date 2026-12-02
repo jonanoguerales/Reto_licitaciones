@@ -1,0 +1,27 @@
+# Entorno y cachés de Python
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Ajustes locales de Claude Code (pueden tener rutas o permisos personales)
+.claude/settings.local.json
+
+# Documentos oficiales descargados (ZIP de PLACSP de hasta 182 MB, PDF de los pliegos,
+# listados autonómicos). Superan el límite de GitHub y pueden contener nombres y firmas
+# de personas. Se vuelven a obtener con los pasos del README.
+data/raw/
+
+# Copias de texto sacadas de los PDF: mismos motivos que data/raw/
+data/texto/
+data/piloto_ronda1/texto/
+data/piloto_ronda2/texto/
+
+# Prototipo automático: descargas, imágenes de páginas y resultados intermedios.
+# Se conserva solo el Excel de la prueba.
+automatizacion/trabajo/*/*
+!automatizacion/trabajo/*/prueba.xlsx
+
+# Notas personales para preparar la candidatura (no forman parte del reto)
+GUION_VIDEO.md
+RESPUESTAS_FORMULARIO.md

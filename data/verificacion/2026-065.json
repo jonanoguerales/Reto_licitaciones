@@ -1,0 +1,391 @@
+{
+  "expediente": "2026-065",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El número 2026-065 coincide en el anuncio, el PCAP y el registro ATOM.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "Gerencia Calviá 2000 en el anuncio y en el PCAP (GERENCIA CALVIÀ 2000, S.A.). Un único órgano, sin delegación.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "dudoso",
+      "motivo": "El anuncio (y el ATOM, título) escribe A3NNUVA, mientras que el PCAP y el PPT escriben A3INNUVA. La ficha recoge la versión del anuncio. Los documentos se contradicen.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "La URL del anuncio coincide literalmente con la de la ficha y lleva al detalle de esta licitación (idEvl), no al perfil general. El ATOM contiene el mismo idEvl. No he podido comprobar los hipervínculos del PDF, pero el texto impreso basta.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "Publicado en PLACSP el 24-11-2026 a las 14:43. El sello de tiempo del ATOM confirma el 24 Nov 2026.",
+      "cita": {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      }
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "CPV principal 48450000 y otros 48000000 y 48900000, en el PCAP y el anuncio (los dígitos de control se omiten en la ficha).",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "SaaS de A3INNUVA hasta 800 trabajadores, con módulos de formación y WebServices, 8 usuarios concurrentes, implantación, migración desde A3EQUIPO, mantenimiento y soporte, Partner Gold, 80 % precio y 20 % juicios de valor. Todo consta en los pliegos.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "60.450,00 € IVA excluido en el PCAP (presupuesto y valor estimado) y 60.450 EUR en el anuncio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "Total 73.144,50 € con IVA de 12.694,50 € (21 %), en el PCAP. El anuncio indica 73.144,5 EUR.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP fija 3 años desde la formalización y el PPT habla de una duración de 3 años. Ver contradicción sobre el punto de arranque del plazo de 30 días.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "La casilla «Admisión de prórroga del contrato» está marcada en NO. No hay duración ni número de prórrogas, y el PCAP lo deja vacío.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 4
+      }
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha recoge el plazo de pago (PCAP, apartado O), pero omite condiciones del mismo expediente: el anuncio indica «Se aceptará factura electrónica: No», frente a la presentación de facturas por correo electrónico del PCAP; el PCAP dice que las penalidades se deducen de la facturación y que no se prevén pagos directos a subcontratistas.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Valoración económica, 80 puntos, fórmula (OfM / OfP) x PUN, según el PCAP y comprobado en la imagen de la página 12.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "baremo.criterios[1]": {
+      "veredicto": "correcto",
+      "motivo": "Conocimiento funcional, 4 puntos, con los tramos 100/75/50/25/0 % y sus puntos (4,0/3,0/2,0/1,0/0). Coinciden el texto y la descripción de la prueba práctica y el uso de IA.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      ]
+    },
+    "baremo.criterios[2]": {
+      "veredicto": "dudoso",
+      "motivo": "Diagnóstico y resolución de incidencias, 5 puntos. La copia del método es exacta, pero el PCAP no define tramos de puntuación (Excelente/Buena/Suficiente/Insuficiente) para este apartado 2.2. Falta el cálculo de la puntuación.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    },
+    "baremo.criterios[3]": {
+      "veredicto": "correcto",
+      "motivo": "Normativa laboral, fiscal y de Seguridad Social, 3 puntos, con los tramos 100/75/50/25/0 % (3,00/2,25/1,50/0,75/0) del PCAP.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 13
+      }
+    },
+    "baremo.criterios[4]": {
+      "veredicto": "dudoso",
+      "motivo": "Organización del soporte, priorización y escalado, 5 puntos. La lista de elementos coincide con el apartado 2.4 del PCAP, pero el pliego no define tramos de puntuación para este apartado.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        }
+      ]
+    },
+    "baremo.criterios[5]": {
+      "veredicto": "correcto",
+      "motivo": "Comunicación y atención al usuario, 3 puntos, con los tramos 100/75/50/25/0 % (3,00/2,25/1,50/0,75/0,00) del PCAP.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 14
+      }
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "El valor es null. El PCAP da 80 (precio) y 20 (juicios de valor) y los criterios suman 100, pero no hay un total declarado. El validador solo comprueba la suma.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La imagen de la página 12 del PCAP muestra «(OfM / OfP) x PUN», con PUN, OfM y OfP definidos como en la ficha.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha copia correctamente «Los indicados reglamentariamente», pero el pliego no fija ningún parámetro objetivo de ofertas anormalmente bajas. Falta la información.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 7
+      }
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las páginas citadas (7, 12, 13, 14 y 15) respaldan los criterios, la fórmula y la anormalidad.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "correcto",
+      "motivo": "Hasta el 09/12/2026 a las 23:59 en el anuncio. El PCAP fija hora límite 23:59 h. El ATOM coincide (2026-12-09 23:59:00). Posterior a la publicación del 24-11-2026.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "Licitación electrónica a través de PLACSP, según el anuncio y el PCAP (licitación electrónica marcada).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Nombre de la aplicación: A3NNUVA en el título del anuncio y del ATOM frente a A3INNUVA en el PCAP, el PPT y el propio anuncio (requisito de Partner Gold).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Facturación: el anuncio indica «Se aceptará factura electrónica: No», mientras que el PCAP exige presentar la factura por correo electrónico (facturas@calvia2000.es).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    },
+    {
+      "descripcion": "Punto de arranque del plazo: el PCAP cuenta los 3 años desde la formalización del contrato y deja el inicio del suministro «según lo especificado en PPT», pero el PPT no fija fecha de inicio y cuenta los 30 días de migración desde el inicio del contrato.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PPT",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "Sistema de adjudicación: el anuncio figura como «Precio más bajo», mientras que el PCAP aplica una fórmula proporcional (OfM / OfP) x PUN. Posible diferencia de denominación.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "20260331_DECLARACION RESPONSABLE.pdf (listado en documentos.json; no recibido)",
+      "necesario_para": []
+    },
+    {
+      "documento": "MODELO OFERTA.xlsx (listado en documentos.json; no recibido)",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

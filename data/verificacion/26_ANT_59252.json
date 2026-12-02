@@ -1,0 +1,299 @@
+{
+  "expediente": "26/ANT/59252",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "El expediente 26/ANT/59252 figura en la cabecera del Anexo I y coincide con la ATOM; tiene formato válido.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 1
+      }
+    },
+    "organo_contratacion": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP identifica como órgano de contratación al Rectorado de la Universidad de Sevilla, sin delegación. Coincide con la ATOM.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El objeto del Anexo I reproduce literalmente el título. La ATOM (/entry/title) coincide.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/title"
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "dudoso",
+      "motivo": "Solo la ATOM contiene el enlace de detalle de licitación (deeplink detalle_licitacion con idEvl). Los PDF solo enlazan al perfil general (ANEXOS p1, ítem 18, y los hipervínculos de PCAP, que apuntan a la raíz de contrataciondelestado.es). El anuncio PDF no se ha recibido, así que no puede confirmarse.",
+      "cita": {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/link/@href"
+      }
+    },
+    "fecha_publicacion": {
+      "veredicto": "dudoso",
+      "motivo": "El 2026-11-24 solo consta en la ATOM (/entry/updated y la IssueDate de DOC_CN). Ningún PDF recibido indica la fecha de publicación y el anuncio PDF no está. Los registros no bastan para correcto.",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/updated"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/ValidNoticeInfo[DOC_CN]/AdditionalPublicationStatus/AdditionalPublicationDocumentReference/IssueDate"
+        }
+      ]
+    },
+    "cpv": {
+      "veredicto": "correcto",
+      "motivo": "El Anexo I indica CPV 48000000-8. La ficha recoge el código base 48000000, que coincide. La ATOM también lo recoge.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 1
+      }
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "El objeto coincide con el PPT (licencia Medium, soporte técnico telefónico, actualización automática de versiones y renovación de la licencia vigente hasta el 10/11/2026), con el Anexo I (151 a 300 usuarios) y con el Anexo I, páginas 2 (Política de Seguridad de la Información y Esquema Nacional de Seguridad). No se añade nada que no figure en los documentos.",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 1
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 2
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "El valor estimado y el importe neto son 21.098,00 € sin IVA (Anexo I, ítems 05, 06.a y 08.b). Coincide con la ATOM (TaxExclusiveAmount).",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 1
+      }
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "dudoso",
+      "motivo": "El valor 25.528,58 € coincide con el ítem 06.c del Anexo I, pero el ítem 08.b del mismo anexo fija la anualidad 2027 en 25.129,83 € (IVA no deducible del 9 %, 4.031,83 €; RC 25.130,00 €), cifras que no concuerdan con el IVA de 4.430,58 € (21 %) del ítem 06.b. Además, el documento '0 Autorizacion Admon Reajuste Anualidades.pdf' figura en documentos.json pero no se ha recibido, y puede explicar la diferencia.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 1
+      }
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "El texto coincide con el ítem 12 del Anexo I (entrega o formalización el 11/11/2026 y duración hasta el 10/11/2027). Pero la ATOM declara PlannedPeriod DurationMeasure = 10 MON (10 meses), que contradice el periodo de un año de los documentos, y no se puede resolver sin el anuncio PDF.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/ProcurementProject/PlannedPeriod/DurationMeasure"
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "El ítem 13 del Anexo I dice expresamente 'No procede'. No hay silencio ni remisión.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 1
+      }
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha reproduce el ítem 16 del Anexo I ('Facturación anual anticipada a partir del 1 de enero de 2027') y las reglas de facturación del Anexo I. Sin embargo, el PCAP p16 dice que el pago se hace de una sola vez o parcialmente, previa comprobación de cantidades y calidades y recepción de conformidad, conforme al art. 198 LCSP. Eso contradice el pago anticipado y es una condición omitida en la ficha. El PCAP p14 exige además un acta de recepción en el mes siguiente a la entrega. El plazo de pago no consta en los documentos (el PCAP remite al art. 198 LCSP sin fijarlo).",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Criterio 'Valoración económica del precio', 100 puntos y cálculo 'Puntos = Puntuación máxima x Oferta más baja / Oferta licitador'. Coinciden con el Anexo III (ANEXOS p5), tanto en el texto como en la imagen de la página. La ATOM confirma el peso de 100.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 5
+      }
+    },
+    "baremo.total_puntos": {
+      "veredicto": "correcto",
+      "motivo": "El Anexo III indica 'Total 100 puntos' y el criterio único vale 100.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 5
+      }
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La imagen de la página 5 del Anexo III muestra 'Puntos = Puntuación máxima x Oferta más baja / Oferta licitador', sin subíndices ni tramos. Coincide con la ficha.",
+      "cita": {
+        "doc": "ANEXOS",
+        "pagina": 5
+      }
+    },
+    "baremo.anormalidad": {
+      "veredicto": "dudoso",
+      "motivo": "El texto coincide con el Anexo III ('en principio' y remisión al artículo 85 del RD 1098/2001). Pero ese artículo no está entre los documentos recibidos, y el pliego no define supuestos ni umbrales propios. El PCAP p10 solo menciona las ofertas 'desproporcionadas o anormales' sin definirlas. La información de la anormalidad falta en los pliegos, así que no puede ser correcto.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "dudoso",
+      "motivo": "El Anexo III (p5) respalda el criterio. Pero el PCAP p20 trata de prerrogativas y recursos y no contiene criterios de adjudicación, así que no respalda la cita. El PCAP p10 solo trata de la clasificación y de las ofertas anormales.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "dudoso",
+      "motivo": "El 2026-12-10 18:00:00 solo consta en la ATOM (TenderSubmissionDeadlinePeriod EndDate y EndTime). Ningún PDF recibido indica fecha ni hora de cierre, y el anuncio PDF no está. La ATOM no declara zona horaria. Los registros no bastan para correcto.",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/TenderingProcess/TenderSubmissionDeadlinePeriod/EndTime"
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "El Anexo III... ANEXOS p4 indica que la presentación es exclusivamente electrónica, a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público. PCAP p6 remite al anuncio y al Anexo I.",
+      "cita": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Anexo I, ítem 06 (IVA 4.430,58 € = 21 %, total 25.528,58 €) frente al ítem 08 (anualidad 2027: IVA no deducible 9 % de 4.031,83 €, total 25.129,83 €, RC 25.130,00 €).",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Forma de pago: el Anexo I, ítem 16, fija 'Facturación anual anticipada a partir del 1 de enero de 2027', mientras que el PCAP p16 establece el pago de una sola vez o parcialmente, previa recepción de conformidad.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    {
+      "descripcion": "Duración: la ATOM declara 10 meses (MON 10), mientras que el Anexo I, ítem 12 (entrega 11/11/2026 y duración hasta 10/11/2027), y el PPT (la licencia actual cubre 12 meses) indican un periodo de un año.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/ProcurementProject/PlannedPeriod/DurationMeasure"
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Tipo de procedimiento: el Anexo I, ítem 02, indica 'abierto simplificado con valor estimado inferior a 60.000 €', mientras que el PCAP p6 dice que el contrato se adjudica por el procedimiento abierto.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "ANUNCIO (PDF de la licitación)",
+      "necesario_para": [
+        "fecha_publicacion",
+        "enlace",
+        "cierre.fecha_hora"
+      ]
+    },
+    {
+      "documento": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+      "necesario_para": [
+        "cuanto_pagan.importe_con_iva"
+      ]
+    },
+    {
+      "documento": "05 Modelos PCAP.docx",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso"
+}

@@ -1,0 +1,290 @@
+{
+  "expediente": "2026-02",
+  "organo_contratacion": "Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa",
+  "titulo": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "79340000",
+    "79416000",
+    "79822500",
+    "72413000",
+    "72421000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "CUADRO",
+      "pagina": 1
+    },
+    "titulo": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    },
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": {
+      "doc": "ANUNCIO",
+      "pagina": 1
+    }
+  },
+  "que_piden": {
+    "valor": "Servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, con la comunicación y diseminación de los proyectos del Programa de Datos Espaciales. Incluye estrategia y plan de comunicación, gabinete de prensa, contenidos, redes sociales, diseño gráfico y audiovisual, apoyo a eventos e informes mensuales. Incluye también la gestión, el mantenimiento y la evolución de la web corporativa y del entorno digital (SEO, analítica, accesibilidad, nuevas páginas y funcionalidades) y la definición y coordinación de la implantación de una solución CRM. Duración de 12 meses.",
+    "cita": [
+      {
+        "doc": "CUADRO",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      },
+      {
+        "doc": "PPT",
+        "pagina": 6
+      },
+      {
+        "doc": "PPT",
+        "pagina": 7
+      },
+      {
+        "doc": "PPT",
+        "pagina": 8
+      },
+      {
+        "doc": "PPT",
+        "pagina": 9
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 42000.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 50820.0,
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "12 meses, desde el día siguiente a la fecha de formalización del contrato",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 11
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "Posibilidad de una prórroga de 1 año (una anualidad). Importe de la prórroga: 42.000 € sin IVA, más el IVA correspondiente.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 11
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "Transferencia bancaria, con vencimiento máximo de 30 días naturales. Facturación mensual: cada factura es el importe de adjudicación más IVA, dividido entre doce. Concepto de la factura: «Expediente 2026-02 del Mobility Lab Vitoria-Gasteiz». Abonos a mes vencido, el día 25 o el siguiente día hábil, previo visto bueno de la Fundación. Facturación electrónica admitida. Para el pago, presentación de los documentos que acrediten el cumplimiento mensual de las obligaciones de pago de salarios y cotizaciones a la Seguridad Social del personal adscrito. Recepción o conformidad dentro del mes siguiente a la entrega o realización. Según el PCAP (cláusula 13.8): «La Fundación tendrá la obligación de abonar el precio dentro del plazo de los treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad con lo dispuesto en el contrato de las prestaciones realizadas [...]».",
+      "cita": [
+        {
+          "doc": "PPT",
+          "pagina": 11
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 10
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 11
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 12
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Oferta económica",
+        "puntos": 50,
+        "como_se_calcula": "Fórmula de precio: P = 50 · B0 / BMáx (P: puntuación de la empresa candidata; B0: baja de su oferta en %; BMáx: baja máxima de todas las candidatas no excluidas por anormalmente bajas o desproporcionadas, en %).",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 6
+        }
+      },
+      {
+        "criterio": "Experiencia acreditada del licitador",
+        "puntos": 15,
+        "como_se_calcula": "Certificados de buena ejecución: proyectos vinculados a espacios de experimentación (máx. 5), a Espacios de Datos (máx. 5) y a movilidad y logística (máx. 5). Los certificados indican objeto, importe, fecha de ejecución y grado de satisfacción.",
+        "cita": [
+          {
+            "doc": "CUADRO",
+            "pagina": 6
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 7
+          }
+        ]
+      },
+      {
+        "criterio": "Metodología y planes para la organización del servicio",
+        "puntos": 30,
+        "como_se_calcula": "Juicio de valor. Subcriterios: enfoque metodológico, organización y planificación (máx. 7); estrategia de comunicación, posicionamiento institucional y dinamización del ecosistema (máx. 8); capacidad operativa de comunicación y generación de contenidos (máx. 6); gestión del entorno web, digital y ecosistema CRM (máx. 6); sistema de seguimiento, indicadores y reporting (máx. 3).",
+        "cita": [
+          {
+            "doc": "CUADRO",
+            "pagina": 7
+          },
+          {
+            "doc": "CUADRO",
+            "pagina": 8
+          }
+        ]
+      },
+      {
+        "criterio": "Propuesta de mejoras",
+        "puntos": 5,
+        "como_se_calcula": "Juicio de valor. Mejoras sin coste: planes adicionales de captación y dinamización de agentes del ecosistema (hasta 1,5); identificación y gestión de oportunidades de presencia en eventos, jornadas, grupos de trabajo o proyectos europeos (hasta 2,5); servicios adicionales de formación, mentoring o acompañamiento al equipo (hasta 1).",
+        "cita": {
+          "doc": "CUADRO",
+          "pagina": 8
+        }
+      }
+    ],
+    "formula_precio": {
+      "valor": "P = 50 · B0 / BMáx. Siendo P la puntuación de la empresa candidata; B0 la baja de oferta de la empresa candidata en tanto por ciento (%); BMáx la baja máxima de todas las empresas candidatas que no ha resultado excluida por ser declarada anormalmente baja o desproporcionada (en %).",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 6
+      }
+    },
+    "anormalidad": {
+      "valor": "Serán consideradas ofertas anormalmente bajas: - Cuando, concurriendo un solo licitador, la oferta sea inferior al presupuesto base de licitación del contrato (IVA no incluido) en más de 25 unidades porcentuales. - Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta. - Cuando concurran tres licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas. Sin embargo, se excluirán del cómputo de la media, la oferta de cuantía más elevada en más de 10 unidades porcentuales en dicha media y se considerará anormal, la baja superior a las 25 unidades porcentuales. - Cuando concurran cuatro o más licitadores, serán consideradas anormalmente bajas las ofertas que resulten inferiores en más de diez unidades porcentuales a la media aritmética de las ofertas presentadas. No obstante, cuando existan ofertas superiores a dicha media en más de diez unidades porcentuales, se calculará una nueva media excluyendo dichas ofertas. En todo caso, si el número de las restantes ofertas es inferior a tres, la nueva media se calculará sobre las tres ofertas de menor cuantía.\nCuando una o más ofertas sean inicialmente consideradas desproporcionadas en función de la aplicación de los criterios señalados en el presente Pliego, el Presidente del Comité de valoración concederá al licitador afectado un plazo de 5 días hábiles, a contar desde la fecha de comunicación de tal circunstancia, para que justifique las razones que le permiten ejecutar los servicios en las condiciones ofertadas, especificado con claridad los aspectos de su oferta que deben justificar.\nRespecto a ellas se estará a lo dispuesto en los artículos 149 de la LCSP y 85 del RGLCAP.",
+      "cita": [
+        {
+          "doc": "CUADRO",
+          "pagina": 8
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "CUADRO",
+        "pagina": 6
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 7
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 8
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 9
+      },
+      {
+        "doc": "CUADRO",
+        "pagina": 9
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": {}
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T23:59",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 8
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Por medios electrónicos, a través del sistema de licitación electrónica: https://www.contratacion.euskadi.eus/KPELicitacion. No se admiten ofertas en papel.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "expediente": "26/ANT/54046",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "0 Autorizacion Admon Reajuste Anualidades.pdf (listado en documentos.json; destino null, no recibido)",
+        "necesario_para": [
+          "cuanto_pagan.importe_con_iva",
+          "cuanto_pagan.prorrogas",
+          "cuanto_pagan.forma_pago"
+        ]
+      },
+      {
+        "documento": "RC (retención de crédito, citado en el ATOM; no recibido)",
+        "necesario_para": [
+          "cuanto_pagan.importe_con_iva",
+          "cuanto_pagan.forma_pago"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "Nota Informativa (citada en el ATOM; no recibida)",
+        "necesario_para": []
+      },
+      {
+        "documento": "5 Modelos PCAP.docx (listado en documentos.json; destino null, no recibido)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "cuanto_pagan.importe_con_iva": [
+      "verificador (dudoso): El presupuesto total de 41.745 € (Anexo I §06.c, anuncio y ATOM) es coherente con 34.500 € + 7.245 € de IVA (21 %). Pero las anualidades del Anexo I §08 (13.697,65 € cada año, RC 13.698 €) suman 41.092,95 € (RC 41.094 €), con 652,05 € menos. Además, el IVA por anualidad (2.197,65 €, 'IVA no deducible 9%') no coincide ni con el 9 % de 11.500 € (1.035 €) ni con el 21 % (2.415 €). Los documentos se contradicen y la ficha recoge uno de ellos. La RC y la autorización de reajuste de anualidades no se han recibido.",
+      "extractor: El ANEXO I (página 1, punto 8) da anualidades de 11.500 € más 2.197,65 € de IVA no deducible al 9 % (13.697,65 € anuales, RC 13.698 €). Tres anualidades suman 41.092,95 €, no 41.745 €. El 41.745 € con IVA al 21 % sale del punto 06 c) y del anuncio (página 3). Se conserva 41.745 € con mejor apoyo."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "verificador (dudoso): El valor es null, pero los documentos no regulan prórrogas. El PCAP §4 solo fija un máximo de cinco años 'incluyendo las posibles prórrogas' y el Anexo I da una duración de tres años sin mencionar ninguna prórroga. El silencio no equivale a ausencia de prórrogas, y la autorización de reajuste no se ha recibido. Por tanto no se puede confirmar ni la existencia ni la ausencia.",
+      "extractor: Ningún documento menciona prórrogas. El ANEXO I (punto 14) dice «No se contemplan» las modificaciones y el PCAP (cláusula 4) fija un máximo de cinco años incluidas las posibles prórrogas. Ni afirma ni niega prórrogas: null."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): Lo que consta sí coincide: facturación anual, primera factura al inicio de la vigencia y las siguientes en la misma fecha de 2028 y 2029 (Anexo I §15), entrega en FACe con los códigos y el destinatario (Anexo I §18-19 y p2), descripción y vigencia en la factura (ANEXOS p3), y pago tras la entrega y la recepción conforme (PCAP p16). Pero el valor omite condiciones: los importes por anualidad del Anexo I §08 (11.500 € + IVA, 13.697,65 € cada año, RC 13.698 €), que además no cuadran con el total; que transporte, embalaje, puesta en marcha y formación no se facturan por separado (ANEXOS p3); y el pago electrónico (ANUNCIO p3). El plazo de pago no figura: el PCAP §16 remite al art. 198 LCSP sin plazo expreso. Faltan la autorización de reajuste de anualidades y la RC.",
+      "extractor: No consta el plazo de pago. El PCAP (cláusula 16) remite a la LCSP sin fijarlo."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): La ficha copia literal el Anexo III (ANEXOS p5), que remite al artículo 85 del RD 1098/2001 (RGLCAP). El PCAP §22 y §23 de la ficha no aclara el criterio, pero en el PCAP p21 la exclusión de ofertas anormalmente bajas se remite al artículo 149 LCSP, y el PCAP p2 aplica el RGLCAP solo en lo que no se oponga a la LCSP. Los documentos remiten a normas distintas para el mismo concepto, así que el criterio aplicable no es unívoco.",
+      "extractor: Se copia la remisión del ANEXO III. El PCAP (cláusula 23, página 20) menciona también el artículo 149 LCSP para las ofertas anormalmente bajas. No queda claro qué norma aplica exactamente."
+    ],
+    "cuanto_pagan.duracion": [
+      "extractor: El anuncio habla de un plazo de ejecución de tres años desde la entrega del 11/01/2027 o desde la adjudicación si es posterior. No queda claro si la entrega y la duración se cuentan desde la misma fecha; se copia literal."
+    ],
+    "baremo.formula_precio": [
+      "extractor: La fórmula está completa y coincide con la imagen (ANEXOS p. 5). Pero ni el pliego ni el anuncio recogen los umbrales según número de ofertas, las exclusiones al calcular medias ni los plazos de justificación de la oferta; solo remiten al artículo 85 del RGLCAP."
+    ],
+    "baremo.total_puntos": [
+      "extractor: El anexo declara 100 puntos para el único criterio (\"máximo 100 puntos\" y \"Ponderación: 100\"). Se anota como declarado."
+    ],
+    "cierre.fecha_hora": [
+      "extractor: El anuncio rectificado (página 5, notas [1] y [2]) cambia el plazo del 27/11/2026 al 10/12/2026 a las 18:00. El ATOM coincide (2026-12-10T18:00:00), sin zona horaria, no se convierte. La nota [4] dice «Eliminado donde se decía» sin indicar qué se eliminó."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Las anualidades del Anexo I §08 (2027, 2028 y 2029: 13.697,65 € cada una, RC 13.698 €) suman 41.092,95 € (RC 41.094 €), frente al presupuesto total de 41.745 € del mismo Anexo I (§06.c) y del anuncio. Cada anualidad incluye 2.197,65 € de IVA 'no deducible 9%', que no coincide ni con el 9 % de 11.500 € (1.035 €) ni con el 21 % implícito en el presupuesto (7.245 € en total, 2.415 € por anualidad).",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    {
+      "descripcion": "Criterio de ofertas anormales: el Anexo III remite al artículo 85 del RD 1098/2001 (RGLCAP), mientras que el PCAP p21 remite al artículo 149 LCSP para las ofertas anormalmente bajas. El PCAP p2 aplica el RGLCAP solo en lo que no se oponga a la LCSP.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "Rectificación incompleta: la nota [4] del anuncio dice 'Eliminado donde se decía' sin indicar el texto suprimido, y no aparece ninguna marca [4] en las páginas 1 a 5 del anuncio recibido.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    }
+  ]
+}

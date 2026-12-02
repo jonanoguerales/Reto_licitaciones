@@ -1,0 +1,299 @@
+{
+  "expediente": "962/2026",
+  "organo_contratacion": "MESA DEL PARLAMENTO VASCO",
+  "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "50323000",
+    "50324000",
+    "72267100"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": [
+      {
+        "doc": "PCAP",
+        "pagina": 10
+      },
+      {
+        "doc": "ANUNCIO",
+        "pagina": 2
+      }
+    ],
+    "titulo": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cbc:Name"
+      }
+    ],
+    "enlace": {
+      "doc": "ANUNCIO_ATOM",
+      "campo": "/entry/link/@href"
+    },
+    "fecha_publicacion": [
+      {
+        "doc": "ANUNCIO",
+        "pagina": 1
+      },
+      {
+        "doc": "ANUNCIO_ATOM",
+        "campo": "/entry/cac-place-ext:ContractFolderStatus/cac-place-ext:ValidNoticeInfo/cac-place-ext:AdditionalPublicationStatus/cac-place-ext:AdditionalPublicationDocumentReference/cbc:IssueDate"
+      }
+    ]
+  },
+  "que_piden": {
+    "valor": "Mantenimiento presencial (onsite), en cuatro lotes, de equipos situados en la sede del Parlamento Vasco (Vitoria-Gasteiz). Lote 1: 4 servidores Huawei RH2288H. Lote 2: 3 librerías IBM (2 TS3200 y 1 TS4300). Lote 4: renovación del mantenimiento del entorno HPE SimpliVity (2 nodos 380 Gen10). En estos tres lotes, el alcance detalla asistencia de hardware: diagnóstico, repuestos e intervenciones presenciales. Lote 3: centralita Shoretel/Mitel con bolsa de 10 horas; incluye incidencias de la infraestructura de voz «con sus aplicaciones», cambios de configuración, actualización del software de los dispositivos, informes y asesoramiento. Escalado telefónico de incidencias 8x5 en todos los lotes; no es obligatorio el soporte del fabricante.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PPT",
+        "pagina": 3
+      },
+      {
+        "doc": "PPT",
+        "pagina": 4
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 5
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 45700.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 55297.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    "duracion": {
+      "valor": "Duración total o plazo de ejecución total o fecha límite: 1 año. Fecha de inicio: 1 de enero de 2027. Plazos parciales: no.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "prorrogas": {
+      "valor": "Prórroga del contrato: no",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "forma_pago": {
+      "valor": "Sistema de determinación del precio: tanto alzado. Modalidad de pago del precio: pagos parciales que se efectuarán con la siguiente periodicidad: SEMESTRAL. [...] se presentarán certificaciones parciales dentro de los treinta (30) días siguientes a cada uno de los vencimientos periódicos establecidos en la citada cláusula. La contratista deberá presentar en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato la/s certificación/es de servicios que incluya/n los siguientes datos: a) Código del expediente. b) Nombre o denominación social y NIF de la contratista. c) Relación valorada – con arreglo al/los precio/s pactado/s – de los servicios prestados o ejecutados (sin IVA.) d) Datos de las prestaciones ejecutadas por subcontratistas: nombre/s de subcontratista/s, trabajo realizado, condiciones estipuladas relacionadas directamente con el plazo de pago. e) Período al que corresponden los servicios (en el caso de que la certificación sea parcial). La/el responsable del contrato debe aprobar la certificación de servicios dentro de los treinta (30) días siguientes a la fecha de registro y remitir copia del documento de aprobación a la contratista ese mismo día, mediante correo electrónico. Una vez recibida la copia del documento de aprobación, la contratista presentará la factura en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato en los términos establecidos en la normativa vigente sobre factura electrónica en el plazo de treinta (30) días desde la fecha de la prestación del servicio. El poder adjudicador deberá abonar el precio dentro de los treinta (30) días siguientes a la fecha de aprobación de la certificación de servicios. La contratista debe expedir y remitir las facturas electrónicamente a través del Portal del Proveedor de Eusko Legebiltzarra-Parlamento Vasco: https://enpresak.legebiltzarra.eus/. La expedición y remisión de las facturas electrónicamente no es obligatoria cuando el importe de la factura, IVA incluido, sea menor o igual a 5.000,00 euros [...]. No obstante, deben expedir y remitir factura electrónica en todo caso las entidades indicadas en el art. 4 de la Ley 25/2013 [...]. PPT: La facturación se efectuará sobre el total ofertado mediante emisión del correspondiente documento.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 43
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 44
+        },
+        {
+          "doc": "PPT",
+          "pagina": 4
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Calidad técnica de la oferta",
+        "puntos": 25,
+        "como_se_calcula": "Criterios cuya cuantificación depende de un juicio de valor. Para valorar esto comprobaremos la existencia y detalle de los siguientes apartados: Índice, versión, autor del documento y datos de contacto → 5 puntos. Equipamiento a mantener → 5 puntos. Alcance del servicio ofertado→ 5 puntos. Procedimiento de escalado de incidencias (teléfono, web, correo electrónico, aplicación) → 5 puntos. Descripción de los medios humanos y técnicos, así como de las certificaciones personales y de empresa relacionadas, en su caso → 5 puntos.",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      },
+      {
+        "criterio": "Oferta económica",
+        "puntos": 75,
+        "como_se_calcula": "Criterios evaluables de forma automática mediante aplicación de fórmulas. Fórmula: ((POE / POV)×75). POE = precio de la oferta más económica. POV= precio de la oferta que es objeto de valoración",
+        "cita": {
+          "doc": "PCAP",
+          "pagina": 12
+        }
+      }
+    ],
+    "total_puntos": {
+      "valor": 100,
+      "cita": {
+        "doc": "PPT",
+        "pagina": 5
+      }
+    },
+    "formula_precio": {
+      "valor": "((POE / POV)×75)\nPOE = precio de la oferta más económica\nPOV= precio de la oferta que es objeto de valoración",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 12
+      }
+    },
+    "anormalidad": {
+      "valor": "Ofertas anormalmente bajas: se establecen los siguientes parámetros o límites para su apreciación: En cuanto al precio: no procede. En cuanto a la oferta considerada en su conjunto: sí, el/los siguiente(s): Parámetros objetivos que permiten apreciar su carácter anormal: Aquellas que no garanticen las condiciones salariales del personal.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        }
+      ]
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 12
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 13
+      },
+      {
+        "doc": "PPT",
+        "pagina": 5
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-10T14:00:00",
+      "cita": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 11
+        }
+      ]
+    },
+    "lugar_presentacion": {
+      "valor": "Registro Telemático de Contratación Electrónica. La presentación de ofertas se realizará por medios electrónicos a través de la plataforma KONTRATAZIO PUBLIKOA EUSKADIN / CONTRATACIÓN PÚBLICA EN EUSKADI.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 22
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "Poder adjudicador (Parlamento Vasco) y órgano de contratación (Mesa del Parlamento Vasco) figuran como entidades distintas en PCAP p. 10 y en ANUNCIO p. 1-2 (\"Poder adjudicador: Parlamento Vasco\"; \"Organo contratación: Mesa del Parlamento Vasco\"). ANUNCIO_ATOM los une. No consta delegación; se usa la Mesa, que es el órgano de contratación señalado."
+    },
+    {
+      "campo": "enlace",
+      "motivo": "Solo lo respalda ANUNCIO_ATOM. ANUNCIO.pdf (p. 1, 2 y 5) solo trae la dirección genérica https://www.contratacion.euskadi.eus/KPELicitacion, no la URL de esta licitación. El PCAP (p. 18) solo da la dirección general del perfil de contratante."
+    },
+    {
+      "campo": "que_piden",
+      "motivo": "El alcance en software es ambiguo. El título, el CPV 72267100-0 y la partida de aplicaciones (PCAP p. 5), y la portada (PPT p. 1) mencionan software o aplicaciones, y PPT p. 4 habla de «hardware/softwares mencionados en el punto 2». Pero el punto 2 solo describe tareas de software en el lote 3 (PPT p. 3), sin nombrar las aplicaciones. En los lotes 1, 2 y 4 el alcance solo detalla asistencia de hardware (PPT p. 2-4); en el lote 4 no aclara si el «entorno Simplivity» incluye su software. Además, PCAP p. 9 describe el objeto como «infraestructura crítica de red»."
+    },
+    {
+      "campo": "cuanto_pagan.duracion",
+      "motivo": "Contradicción de fechas: en el lote 1, PPT p. 2 dice «durante el año 2025»; PPT p. 4 dice «durante el año 2027» y PCAP p. 6, inicio el 1 de enero de 2027. Se conserva 2027 por tener mejor apoyo; no se ha encontrado una regla de prevalencia aplicable."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "PCAP p. 6 fija pagos parciales semestrales y PPT p. 4 dice que se factura «sobre el total ofertado», sin periodicidad: no aclara si es una sola factura. Además, en PCAP p. 43 la factura se presenta tras aprobarse la certificación, pero en 30 días desde la prestación del servicio; como la certificación y su aprobación tienen plazos de hasta 30 días cada una, esos plazos pueden no ser compatibles."
+    },
+    {
+      "campo": "baremo.criterios[0]",
+      "motivo": "El PCAP (p. 12) asigna 5 puntos a cada apartado según su «existencia y detalle», pero no indica cómo se gradúan. Además, p. 12 incluye «versión» en el primer apartado y la lista del contenido de la oferta técnica (p. 13) la omite."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "PPT p. 5 anuncia fórmulas «que se describen a continuación», pero el documento termina ahí. La fórmula solo consta en PCAP p. 12, y el Anexo I.3 de simulación (PCAP p. 56) está en blanco."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "ANUNCIO p. 11 confirma 10/12/2026 14:00, igual que ANUNCIO_ATOM. Sigue pendiente la zona horaria: ningún documento la declara, así que se copia sin convertir, en hora peninsular. Los pliegos no indican fecha ni hora de cierre."
+    }
+  ],
+  "notas": [
+    "Relación con software: el lote 3 es el único cuyo alcance describe tareas de software («infraestructura de voz con sus aplicaciones» y «Actualización del software de los dispositivos», PPT p. 3). No nombra ninguna aplicación concreta. El alcance de los lotes 1, 2 y 4 es asistencia de hardware (PPT p. 2-4). El PPT no describe desarrollo de software, web ni IA. La relevancia se deja para revisión.",
+    "Importes por lote, sin IVA / con IVA (PCAP p. 5): lote 1, 3.700 / 4.477 €; lote 2, 12.000 / 14.520 €; lote 3, 17.000 / 20.570 €; lote 4, 13.000 / 15.730 €. Los importes de la ficha son los totales. Valor estimado: 45.700 € (PCAP p. 5-6). El Anexo I.1 de desglose de costes está en blanco (PCAP p. 54). Coinciden con ANUNCIO p. 8-10.",
+    "Se puede presentar oferta a todos los lotes, sin límite de adjudicación; no se admite oferta integradora (PCAP p. 11). Las ofertas que superen el presupuesto por lote (sin IVA) serán rechazadas (PCAP p. 6).",
+    "Órgano: PCAP p. 10 distingue entre el poder adjudicador (PARLAMENTO VASCO) y el órgano de contratación (MESA DEL PARLAMENTO VASCO). El Atom une ambos nombres: «Parlamento Vasco-Mesa del Parlamento Vasco». No consta delegación.",
+    "El PPT se publicó como «Agiri teknikoa.pdf», pero su texto está en castellano, salvo el rótulo bilingüe de la portada.",
+    "Se miraron las imágenes de PCAP p. 1, 5, 6 y 12 y PPT p. 1-3. La fórmula (PCAP p. 12) es texto y coincide con la imagen. El aviso de imágenes grandes de leer_pdf.py corresponde a PPT p. 1: en la portada solo se ven el logotipo y texto.",
+    "Los anexos están dentro del PCAP (p. 52-88), por lo que se citan como PCAP. El anuncio en PDF (ANUNCIO.pdf, ficha oficial de la plataforma, 12 páginas) se añadió después y se cita en los datos básicos, los importes y el cierre; ANUNCIO_ATOM se mantiene como respaldo. PCAP p. 19 y ANUNCIO p. 7 enumeran la memoria justificativa, que no está en la carpeta y no es necesaria para los campos de la ficha. PCAP p. 19 menciona también el informe de insuficiencia de medios y resoluciones, que tampoco está en la carpeta.",
+    "No se permite subcontratar (PCAP p. 9), aunque el modelo general de certificación pide datos de subcontratistas (PCAP p. 43).",
+    "Total de puntos: lo declara PPT p. 5 («valoración sobre 100 puntos», 25 % técnicos y 75 % económicos), lo que coincide con los 25 y 75 puntos de PCAP p. 12.",
+    "ANUNCIO.pdf confirma y no contradice la ficha: presupuesto sin IVA 45.700 y con IVA 55.297 (p. 1 y 7); valor estimado 45.700 (p. 7); plazo de 1 año y prórrogas «No» (p. 4, coincide con PCAP p. 6); garantía definitiva del 5 % del precio final ofertado, IVA excluido (p. 7; coincide con PCAP p. 6, cláusula 8.2; no hay campo de garantía en la ficha); criterios de 75 y 25 puntos (p. 5, coinciden con el baremo); facturación electrónica admitida y pago electrónico «No» (p. 7). El anuncio solo indica un año de duración y no resuelve la contradicción de fechas de cuanto_pagan.duracion.",
+    "Títulos: PCAP p. 1 y 5 y PPT p. 1 llevan títulos distintos del oficial de ANUNCIO p. 1, que es el que se usa en el campo titulo según la regla del extractor.",
+    "CPV: ANUNCIO p. 3-4 y los lotes de ANUNCIO p. 8-10 confirman 50323000-5, 50324000-2 y 72267100-0. ANUNCIO_ATOM y listado.json solo recogen 50323000. El campo cpv no tiene campo de cita en el formato, por lo que no se cita."
+  ]
+}

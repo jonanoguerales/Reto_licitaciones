@@ -1,0 +1,318 @@
+{
+  "expediente": "2026/CO_SSUM/0046",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "Anuncio de licitación en PDF de la Plataforma de contratación de Euskadi; el PCAP remite al anuncio para la fecha y la hora de cierre",
+        "necesario_para": [
+          "organo_contratacion",
+          "enlace",
+          "fecha_publicacion",
+          "cierre.fecha_hora"
+        ]
+      },
+      {
+        "documento": "Acuerdo de aprobación del expediente y, si existe, resolución de delegación de competencias",
+        "necesario_para": [
+          "organo_contratacion"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "Anexo III de la Instrucción para la contratación socialmente responsable y sostenible del Ayuntamiento de Vitoria-Gasteiz",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): El valor coincide literalmente con el Atom, pero ningún PDF nombra como órgano de contratación a la Concejala Delegada. Los pliegos solo identifican el Ayuntamiento y el departamento. Además, en los datos de la factura electrónica, el PCAP indica «Órgano de contratación (Órgano Gestor): Dirección General de Tecnologías de la Información», un nombre distinto, aunque en el contexto de la facturación. No se ha recibido el acuerdo de aprobación ni ninguna delegación.",
+      "extractor: Las fuentes nombran órganos distintos. Solo el Atom indica el valor guardado (Concejala Delegada). El PCAP (p. 7) pone «Órgano de contratación (Órgano Gestor): Dirección General de Tecnologías de la Información LA0007218», pero dentro de los datos de la factura electrónica. Los pliegos identifican al Ayuntamiento y al departamento de Modernización de la Administración (PCAP p. 1 y 5; PPT p. 1), sin nombrar a la Concejala Delegada. «Delegada» apunta a una delegación, pero ningún documento dice quién delega ni con qué resolución."
+    ],
+    "enlace": [
+      "verificador (dudoso): La URL coincide literalmente con el Atom, pero ningún PDF la respalda. El PCAP solo da direcciones generales de la plataforma y no se han detectado hipervínculos en los PDF.",
+      "extractor: Solo lo respalda el Atom; no hay anuncio en PDF."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): El 2026-11-24 coincide con IssueDate del Atom (medio: Perfil del contratante), pero ningún PDF recoge la fecha del anuncio. Las fechas de los pliegos son de firma y no sirven como respaldo.",
+      "extractor: Solo la respalda el Atom (IssueDate, medio «Perfil del contratante»); no hay anuncio en PDF."
+    ],
+    "baremo.criterios[0]": [
+      "verificador (dudoso): El nombre, los 75 puntos y el cálculo coinciden con la imagen de la página 11. Sin embargo, el PCAP define Baja máxima con las ofertas «presentadas» y aplica el mínimo del 10 % según las ofertas «admitidas». Si se excluye la oferta con mayor baja, no queda claro qué conjunto se usa. La copia es exacta; la ambigüedad está en el pliego.",
+      "extractor: La fórmula figura antes de los criterios, sin decir expresamente que se aplica a «Oferta económica». Se le asigna porque se basa en el porcentaje de baja y las mejoras tienen su propia regla (PCAP p. 11). Ver también la duda de baremo.formula_precio."
+    ],
+    "baremo.criterios[1]": [
+      "verificador (dudoso): El texto, los 2 puntos por año completo que supere los 5 años y el máximo de 10 puntos coinciden con el PCAP. Pero el criterio no dice si puntúa la experiencia de la empresa o del personal, en qué materia ni cómo se acredita. El Anexo X solo incluye «Experiencia:». El mínimo de más de 2 años del PPT se refiere a la empresa que dé el soporte, pero el criterio no remite a él. Falta información para aplicarlo, aunque la copia es exacta.",
+      "extractor: No indica en qué debe ser la experiencia, de quién ni cómo se acredita. El anexo X solo tiene un hueco «Experiencia:» (PCAP p. 55). El PPT exige más de 2 años a la empresa que dé el soporte (p. 2), pero los puntos cuentan a partir de 5. Los 10,00 puntos no llevan la palabra «máximo»; se interpretan así porque «Mejoras» tiene un máximo de 25,00 (PCAP p. 11)."
+    ],
+    "baremo.criterios[2]": [
+      "verificador (dudoso): El texto, los 0,5 puntos por consulta y el máximo de 15 puntos coinciden con el PCAP. Pero la carátula puntúa consultas «fuera del soporte oficial» y el Anexo X pide «Consultas extras al soporte base». Los documentos no definen esos términos ni aclaran si son equivalentes. El PPT también menciona la «Consulta al soporte del fabricante». No queda claro qué consultas puntúan, aunque la copia es exacta.",
+      "extractor: No define qué es una consulta «fuera del soporte oficial». El anexo X usa otra expresión, «Consultas extras al soporte base» (PCAP p. 55), y el PPT solo menciona «Consulta al soporte del fabricante» (p. 2). Los 15,00 puntos no llevan la palabra «máximo»; se interpretan así porque «Mejoras» tiene un máximo de 25,00 (PCAP p. 11)."
+    ],
+    "baremo.formula_precio": [
+      "verificador (dudoso): La fórmula, sus definiciones y la regla del 10 % coinciden literalmente y se leen enteras en la imagen de la página 11. Sin embargo, Baja máxima se define con las ofertas «presentadas» y la regla del 10 % usa las «admitidas». No queda claro si cuenta la baja de una oferta excluida. La ambigüedad está en el pliego, no en la copia.",
+      "extractor: No indica sobre qué importe se calcula el porcentaje de baja. «Baja máxima» se refiere a las ofertas «presentadas», pero la regla del 10% se refiere a las «admitidas». «Este parámetro» no se nombra; por el contexto, parece ser «Baja máxima» (PCAP p. 11). La fórmula tampoco se vincula expresamente al criterio de precio."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): Los párrafos copiados coinciden con las páginas 13 y 28, pero el pliego no incluye los parámetros y remite al artículo 85 del «RGLCSP», sigla que no define. La norma que define es el «RGLCAP», al que también remite para el artículo 86.1. Podría ser una errata, pero el texto no lo aclara. Además, la ficha omite el párrafo de la página 28 que ordena excluir la oferta si, tras valorar la justificación y los informes, se estima que no puede cumplirse. La página 28 atribuye el requerimiento a la Mesa, mientras que la 18 exceptúa el procedimiento supersimplificado de la asistencia de una Mesa.",
+      "extractor: El pliego cita el «artículo 85 del RGLCSP» (PCAP p. 13), una sigla que no define: en la p. 14 define «RGLCAP». Se copia tal cual. La apreciación corresponde al «Departamento gestor» en la p. 13, y el requerimiento, a la «Mesa» en la p. 28. Sin embargo, la p. 18 exceptúa el procedimiento supersimplificado de la asistencia de la Mesa."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El valor coincide con EndDate (2026-12-16) y EndTime (14:00:00) del Atom, pero este no declara zona horaria. Ningún PDF recoge la fecha ni la hora. El PCAP remite al anuncio de licitación, del que no se ha recibido una copia en PDF, por lo que no se puede confirmar que sea hora peninsular.",
+      "extractor: Solo la respalda el Atom, que no declara zona horaria (no se ha convertido). El PCAP remite al anuncio para la fecha y la hora (p. 5, 19 y 20), y no hay anuncio en PDF."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "extractor: En la misma página 6, el valor estimado (IVA excluido) desglosa 44.628,09 + 0,00 + 0,00, pero da como total 44.628,08 €. El presupuesto base indica 44.628,09 €, que sumado al IVA da el total, y el Atom también indica 44628.09 en los dos importes. Se conserva 44.628,09. Además, el bloque se titula «Presupuesto base de licitación (IVA incluido)», aunque la línea «Tipo de licitación» no incluye el IVA."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "extractor: La carátula dice «Prórrogas: No.» y 0,00 € de prórrogas (PCAP p. 6), pero la cláusula 5 (p. 15) permite, con condiciones, prorrogar el contrato hasta 9 meses si no se ha formalizado el siguiente. El pliego no aclara si ese «No» excluye también este supuesto. Se recogen los dos textos."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "extractor: No se aclara si el pago anual es al inicio o al final de cada anualidad. El plazo de treinta días solo aparece en la cláusula de intereses de demora (PCAP p. 42-43), no como plazo de pago independiente."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El total del valor estimado es 44.628,08 €, pero sus partidas (44.628,09 + 0,00 + 0,00) suman 44.628,09 €, la cifra que también recoge el Atom como valor estimado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/cac-place-ext:ContractFolderStatus/cac:ProcurementProject/cac:BudgetAmount/cbc:EstimatedOverallContractAmount"
+        }
+      ]
+    },
+    {
+      "descripcion": "La carátula exige una garantía definitiva del 5 % y las cláusulas 10.4 y 10.5 regulan su constitución, pero la cláusula 8.2.f dice que no se requerirá en el procedimiento supersimplificado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 27
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 29
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible contradicción en la fórmula: Baja máxima se define con las ofertas «presentadas», pero la regla del 10 % se refiere a las «admitidas».",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible diferencia en el criterio 2.2: la carátula habla de consultas «fuera del soporte oficial» y el Anexo X, de «Consultas extras al soporte base», sin aclarar si son lo mismo.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 55
+        }
+      ]
+    },
+    {
+      "descripcion": "La anormalidad remite al artículo 85 del «RGLCSP», sigla no definida. El PCAP define el reglamento como «RGLCAP» y usa esa sigla al remitir al artículo 86.1. Podría ser una errata.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 14
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        }
+      ]
+    },
+    {
+      "descripcion": "Posible diferencia sobre el inicio: la carátula y el PPT fijan el 1 de enero de 2027, mientras que la cláusula 5 remite a la fecha indicada en el documento de formalización, que podría ser la misma.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 8.1 exceptúa el procedimiento supersimplificado de la asistencia de una Mesa, y la 8.2.d dice que no habrá acto público de apertura. Sin embargo, las cláusulas 10.3 y 10.4 prevén apertura pública por la Mesa y le atribuyen la propuesta de adjudicación y el requerimiento por anormalidad.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 27
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 28
+        }
+      ]
+    },
+    {
+      "descripcion": "El punto 2 de la carátula y la cláusula 8.2.a eximen de acreditar la solvencia. Sin embargo, las cláusulas 6 y 9 exigen acreditarla de forma general y el Anexo I incluye una declaración y el compromiso de acreditarla. Además, el PPT exige más de 2 años de experiencia y homologación; podría ser una condición técnica y no de solvencia, pero no se aclara.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 19
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 46
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    {
+      "descripcion": "La carátula sitúa el perfil de contratante en la Plataforma de Contratación Pública de Euskadi. La cláusula 7 indica la Plataforma de Contratación del Sector Público y, a la vez, remite a la carátula.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        }
+      ]
+    },
+    {
+      "descripcion": "Para el compromiso sobre las condiciones especiales de ejecución, la cláusula 9.2.1.1.3 remite al Anexo IV del pliego y la 13.2.1, al Anexo III de una Instrucción municipal no recibida.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 20
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 21
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 36
+        }
+      ]
+    },
+    {
+      "descripcion": "La carátula pide incluir el Anexo XI en el sobre 3, aunque la cláusula 8.2.b establece un único sobre. Además, la subcontratación se regula en la cláusula 9.2.3.3, pero el Anexo XI remite a la 9.2.2.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 26
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 56
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula 10.2 sitúa la prioridad y la ponderación de los criterios en el punto 4 de la carátula, pero este trata las variantes; los criterios están en el punto 3. La cláusula 10.2 se refiere a procedimientos con juicio de valor, que aquí no procede.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 10
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 12
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 26
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 27
+        }
+      ]
+    },
+    {
+      "descripcion": "La cláusula sobre igualdad cita la Ley Orgánica 3/2007, de 22 de marzo, y el Anexo VIII, la Ley Orgánica 3/2017, de 22 de marzo, para la misma materia.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 23
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 53
+        }
+      ]
+    },
+    {
+      "descripcion": "El índice describe el Anexo XII como justificación de la disponibilidad de los medios comprometidos, pero el anexo contiene una declaración sobre los requisitos del personal técnico asignado.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 57
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "expediente": "2026-02",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "espd-request.pdf y espd-request.xml (DEUC, listados en documentos.json con destino null; no recibidos)",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "organo_contratacion": [
+      "verificador (dudoso): CUADRO p1 y la ficha dan como organo la Fundación. ANUNCIO p3 indica 'Organo contratación: Director Gerente' y ANUNCIO_ATOM summary dice 'Órgano de Contratación: ...-Director Gerente'. CUADRO p5 (K) atribuye la Presidencia del comité al Director Gerente. Los documentos nombran órganos distintos o una delegación, así que no puede ser correcto.",
+      "extractor: El CUADRO (p. 1) y el PCAP (p. 1) nombran a la Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa. El ANUNCIO (p. 3) indica «Organo contratación: Director Gerente», y el registro ANUNCIO_ATOM (nombre de la parte contratante) usa «Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente». No consta delegación expresa. Se usa el nombre de la Fundación del CUADRO. Revisar."
+    ],
+    "titulo": [
+      "verificador (dudoso): La ficha recoge el título del ANUNCIO p1 (y ATOM title), que dice 'Programa del Espacio de Datos'. CUADRO p1 (A.1), PPT p3 (§2) y PCAP p1 (asunto) dicen 'Programa de Datos Espaciales'. Los documentos se contradicen y la ficha recoge uno de ellos.",
+      "extractor: El título del ANUNCIO (p. 1) dice «Programa del Espacio de Datos». El CUADRO (p. 1, A.1), el PPT (p. 1 y 3) y el PCAP (p. 1 y 4) dicen «Programa de Datos Espaciales». Se usa el título oficial del anuncio."
+    ],
+    "enlace": [
+      "verificador (dudoso): La URL coincide con ANUNCIO_ATOM /entry/link/@href, pero ningún PDF la contiene: ANUNCIO.pdf solo muestra https://www.contratacion.euskadi.eus/KPELicitacion y el perfil general, y no tiene hipervínculos. Solo el registro la respalda, así que no puede ser correcto.",
+      "extractor: Solo lo respalda el registro ANUNCIO_ATOM (/entry/link/@href). El PDF del anuncio solo contiene la dirección genérica https://www.contratacion.euskadi.eus/KPELicitacion (p. 1 y 5), no la del expediente. listado.json procede de los mismos datos, así que no es una comprobación independiente."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): El texto de la ficha reproduce literalmente PPT p.11 (§8), CUADRO p.10-12 (U y Z), PCAP p.18 (13.8) y ANUNCIO p.7 (facturación electrónica «Sí»). Pero los pliegos no son coherentes entre sí sobre el plazo y el momento del pago: PPT §8 fija un «vencimiento máximo de 30 días naturales» sin indicar desde cuándo; CUADRO U fija abonos «a mes vencido, el día 25 o el siguiente día hábil»; PCAP 13.8 fija «treinta días siguientes a la fecha de aprobación» de los documentos de conformidad. La ficha recoge los tres sin señalar la contradicción. Coinciden literalmente: transferencia, facturación mensual, importe de adjudicación más IVA dividido entre doce, texto del concepto, documentos de Seguridad Social y recepción o conformidad en el mes siguiente. La ficha omite condiciones de pago condicionadas (PCAP p.14, suspensión de pago si no se acreditan seguros; PCAP p.19, programa de trabajo, que no aplica porque CUADRO AB dice «Programa de trabajo NO»).",
+      "extractor: Plazo de pago con versiones distintas: el PPT (p. 11, 8) dice «vencimiento máximo de 30 días naturales» sin fecha de inicio del cómputo; el PCAP (p. 18, 13.8) fija 30 días desde la aprobación de los documentos de conformidad; el CUADRO (p. 11, U) indica abonos «a mes vencido, el día 25 o el siguiente día hábil de cada mes». Se recogen las tres versiones."
+    ],
+    "baremo.criterios[1]": [
+      "verificador (dudoso): Experiencia, 15 puntos, con tres subcriterios de máx. 5 (CUADRO p6-7), que coinciden con la ficha. Pero el pliego no dice cómo se otorgan los puntos dentro de cada subcriterio (número de certificados, importe o grado de satisfacción). Además, CUADRO p6 incluye este criterio entre los 'evaluados mediante fórmula matemática' sin fórmula. El cálculo está incompleto en el pliego.",
+      "extractor: El CUADRO (p. 6-7) asigna 15 puntos repartidos en tres certificados de hasta 5 puntos cada uno, pero no indica cómo se puntúa cada certificado ni si hay umbrales. Se copia el texto tal cual."
+    ],
+    "baremo.total_puntos": [
+      "verificador (dudoso): El campo es null. El pliego indica 65 puntos por fórmula más 35 por juicio de valor, es decir, 100 en total (CUADRO p6). La suma de criterios es 100, pero el total no figura en la ficha, así que no puede ser correcto.",
+      "extractor: El documento no declara un total. El CUADRO (p. 6, M) da las cabeceras «hasta un máximo de 65 puntos» (fórmula) y «hasta un máximo de 35 puntos» (juicio de valor), que suman 100, pero no lo indica como total. Valor null."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): Los umbrales para 1, 2, 3 y 4 o más licitadores, la media con exclusión de la oferta más alta y la baja de 25 unidades coinciden literalmente con CUADRO p.8-9 (N). Pero el párrafo de desproporcionadas (CUADRO p.9: plazo de 5 días hábiles, Presidente del Comité) no coincide con PCAP 7.4 (p.9): cuando hay presunción de anormalidad, el PCAP exige requerir la justificación «dándoles plazo suficiente», sin plazo fijo, mientras el CUADRO fija 5 días hábiles para las ofertas «inicialmente consideradas desproporcionadas». Los pliegos no aclaran si se trata del mismo procedimiento ni qué plazo rige, y la ficha recoge solo el del CUADRO sin señalarlo."
+    ],
+    "cpv": [
+      "extractor: Los códigos no coinciden. El CUADRO (p. 1, A.1) y el ANUNCIO (p. 3-4) listan cinco CPV, con 79340000 como principal (ANUNCIO p. 4, «Principal: Sí»). El registro ANUNCIO_ATOM y listado.json solo tienen 79340000. Se incluyen los cinco."
+    ],
+    "cuanto_pagan.importe_sin_iva": [
+      "extractor: El importe 42.000 € es el presupuesto base sin IVA (CUADRO p. 1, B.1; ANUNCIO p. 1 y 7), no el valor estimado. El CUADRO (p. 1, B.1) fija el valor estimado total en 84.000,00 € (42.000 más 42.000 de prórroga), mientras que el ANUNCIO (p. 7) indica «Valor estimado: 42.000». El registro ANUNCIO_ATOM (EstimatedOverallContractAmount) indica 42000."
+    ],
+    "cuanto_pagan.prorrogas": [
+      "extractor: El CUADRO (p. 9, R) dice «Posibilidad de 1 año», el PPT (p. 11, 7) «con posibilidad de prorrogarse por una anualidad» y el ANUNCIO (p. 4) «Prórrogas: Sí. Número de prórrogas: 1». El PCAP (p. 15, 13.2.3) solo dice que el plazo «sólo será prorrogable cuando concurran las circunstancias y requisitos exigidos por la legislación vigente», sin aclarar quién decide ni si hace falta aceptación de la contratista. El importe de la prórroga (42.000 € sin IVA) consta en el CUADRO (p. 1) y el ANUNCIO (p. 7)."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "El título difiere: 'Programa del Espacio de Datos' (ANUNCIO y ATOM) frente a 'Programa de Datos Espaciales' (CUADRO, PPT, PCAP).",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Órgano: CUADRO nombra a la Fundación, mientras que ANUNCIO y ATOM dan el 'Director Gerente' como órgano de contratación.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/summary"
+        }
+      ]
+    },
+    {
+      "descripcion": "Valor estimado: CUADRO B.1 da 84.000 € (incluye prórroga), mientras que ANUNCIO p7 da 'Valor estimado: 42.000'. ANUNCIO_ATOM también indica 42000.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 7
+        }
+      ]
+    },
+    {
+      "descripcion": "Plazo de pago: PPT p11 '30 días naturales' sin fecha de inicio, PCAP p18 (13.8) '30 días siguientes a la aprobación de la conformidad', CUADRO p10 'mes vencido, día 25'.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        },
+        {
+          "doc": "CUADRO",
+          "pagina": 10
+        }
+      ]
+    },
+    {
+      "descripcion": "Criterio de experiencia (15 puntos) clasificado en CUADRO p6 como 'evaluado mediante fórmula matemática', pero sin regla de cálculo por certificado.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 6
+        }
+      ]
+    },
+    {
+      "descripcion": "Prórroga: CUADRO p9 y PPT p11 la establecen sin condiciones, mientras que PCAP p15 (13.2.3) la condiciona a 'las circunstancias y requisitos exigidos por la legislación vigente'.",
+      "citas": [
+        {
+          "doc": "CUADRO",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 11
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 15
+        }
+      ]
+    },
+    {
+      "descripcion": "Lugar de presentación: ANUNCIO p5 da dos direcciones, la de licitación KPE y una 'Dirección Web' de mobilitylab.eus.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "La URL del expediente aparece en documentos.json como URL del ANUNCIO, pero ningún PDF la contiene.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/link/@href"
+        }
+      ]
+    }
+  ]
+}

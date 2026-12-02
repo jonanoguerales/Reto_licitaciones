@@ -1,0 +1,249 @@
+{
+  "expediente": "914787/26",
+  "organo_contratacion": "Àrea Metropolitana de Barcelona",
+  "titulo": "contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48000000"
+  ],
+  "citas_basicas": {
+    "organo_contratacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/organ/nom"
+    },
+    "titulo": [
+      {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesBasiquesPublicacio/denominacio/ca"
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      }
+    ],
+    "enlace": null,
+    "fecha_publicacion": {
+      "doc": "ANUNCIO_JSON",
+      "campo": "/dataPublicacioReal"
+    }
+  },
+  "que_piden": {
+    "valor": "Suministro de suscripciones de licencias de dos programas: BIMcollab Zoom Pro (2 licencias concurrentes o flotantes) y BIMcollab Nexus Premium Plan (50 usuarios). Son una renovación de las suscripciones de las que dispone el AMB, que utiliza la metodología BIM en sus actuaciones de índole arquitectónica. Zoom maneja ficheros BCF, un estándar para comunicar incidencias de modelos BIM; la versión Pro permite detectar colisiones y conectarse a Nexus. El contratista debe hacer las operaciones necesarias de instalación y puesta en funcionamiento, con el coste incluido en el precio.",
+    "cita": [
+      {
+        "doc": "PPT",
+        "pagina": 1
+      },
+      {
+        "doc": "PPT",
+        "pagina": 2
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 1
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 15
+      }
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 32793.0,
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "importe_con_iva": {
+      "valor": 39679.53,
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 6
+      }
+    },
+    "duracion": {
+      "valor": "La durada del contracte serà de tres anys, de conformitat amb el que estableix l’art 29 de la LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    "prorrogas": {
+      "valor": "El contracte no preveu cap pròrroga.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        }
+      ]
+    },
+    "forma_pago": {
+      "valor": "23.1. El pagament del preu del contracte s’efectua mitjançant la presentació de la factura o factures, prèviament conformades pel responsable del treball i per la direcció de serveis corresponent, en les quals el contractista ha d’incloure les dades o els requisits que conté l’article 6 del Reial decret 1619/2012, del 30 de novembre, pel qual s’aprova el Reglament pel qual es regulen les obligacions de facturació i es modifica el Reglament de l’impost sobre el valor afegit. El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les tres anualitats contractades. La presentació d’aquestes factures queda supeditada a l’autorització per part del responsable del contracte designat per l’AMB. Aquesta autorització es produirà un cop s’hagi verificat que s’ha realitzat el subministrament de les llicències objecte d’aquesta licitació. 23.2. El contractista ha de presentar la factura al registre de l’AMB en un termini màxim de dos dies naturals des del lliurament del subministrament. A la factura s’ha d’indicar el servei de l’AMB responsable del contracte, el número de l’expedient i el número de document comptable. Les factures s’han d’emetre obligatòriament de manera electrònica. Es poden emetre les 24 hores del dia, qualsevol dia de l’any, entrant a l’apartat Tràmits de la web de l’AMB http://www.amb.cat/factura-electronica, o bé entrant directament a la bústia electrònica de l’AMB a través de l’enllaç https://efact.eacat.cat/bustia/?emisorld=173. 23.3. El contractista ha de presentar-la juntament amb el document «Certificacions tributàries de contractistes i subcontractistes» (model 01C de l’Agència Tributària), que exigeix l’article 43.1.f) de la Llei 58/2003, del 17 de desembre, general tributària. En cas que no es presenti aquest document, l’ordenació de pagament queda en suspens fins a la seva aportació efectiva, de conformitat amb el que disposa l’article 22.1.a) de la Llei 9/2015, de l’1 d’octubre, del procediment administratiu comú de les administracions públiques. 23.4. L’AMB ha d’abonar l’import de la factura en els terminis, en les condicions i amb els efectes que preveu l’article 216 de la LCSP en relació amb la disposició transitòria sisena d’aquesta llei. 23.5. La presentació de la factura o del certificat que preveu l’apartat 23.2 anterior fora dels terminis que preveu la present clàusula interromp el còmput del termini màxim de pagament que preveu l’article 216.4 de la LCSP.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 17
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 18
+        }
+      ]
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab especificats al 2n punt d’aquest document",
+        "puntos": 100,
+        "como_se_calcula": "Fins a 100 punts. Per determinar les valoracions econòmiques (Pot) de la proposta d’aquest concepte, s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i condicionats: Pot = ((Pr − Of) / (Pr|− Oe)) * 100. Pr = preu de referència de l’expedient. Oe = preu de l’oferta més econòmica. Of = preu de l’oferta analitzada. Oferta amb l’import total mínim: 100 punts. Oferta amb l’import total coincident amb l’import de referència de l’expedient: 0 punts. Oferta que excedeixi l’import de referència de l’expedient: exclosa. L’import total no podrà superar en cap cas el pressupost base de licitació",
+        "cita": [
+          {
+            "doc": "PCAP",
+            "pagina": 7
+          },
+          {
+            "doc": "PCAP",
+            "pagina": 8
+          }
+        ]
+      }
+    ],
+    "formula_precio": {
+      "valor": "Pot = ((Pr − Of) / (Pr|− Oe)) * 100. Pr = preu de referència de l’expedient. Oe = preu de l’oferta més econòmica. Of = preu de l’oferta analitzada.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "D’acord amb el que estableix l’article 149 de la LCSP, es considerarà i es calcularà les possibles ofertes anormalment baixes d’acord amb els paràmetres establerts a l’art. 85 del RGLCAP.",
+      "cita": {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    },
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "cita": [
+      {
+        "doc": "PCAP",
+        "pagina": 7
+      },
+      {
+        "doc": "PCAP",
+        "pagina": 8
+      }
+    ]
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": "2026-12-09T14:00",
+      "cita": {
+        "doc": "ANUNCIO_JSON",
+        "campo": "/publicacio/dadesPublicacio/dataTerminiPresentacioOSolicitud"
+      }
+    },
+    "lugar_presentacion": {
+      "valor": "11.3. Les propostes s’han de presentar en la forma, el termini i el lloc indicats a l’anunci de la licitació. 11.6. Els licitadors han de presentar-se electrònicament a través de l’eina integrada en la Plataforma de Serveis de Contractació Pública (https://contractaciopublica.cat/ca/perfils-contractant/detall/28027859?categoria=0), la qual incorpora, entre les funcionalitats disponibles, la presentació telemàtica d’ofertes i, un cop dins l’anunci de licitació, es pot accedir a una guia explicativa. Les propostes s’han de presentar en la forma, el termini i al lloc indicats a l’anunci de licitació mitjançant un únic arxiu digital.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    }
+  },
+  "documentacion": {
+    "completa": true,
+    "faltan": []
+  },
+  "dudas_extractor": [
+    {
+      "campo": "organo_contratacion",
+      "motivo": "Solo lo respalda el registro (/organ/nom), que identifica a la entidad. El PCAP habla de «l’òrgan de contractació» sin decir qué órgano concreto de la AMB es ni si actúa por delegación; la resolución de aprobación (914787-26 resolució.pdf) no está descargada."
+    },
+    {
+      "campo": "titulo",
+      "motivo": "No hay anuncio en PDF. Se usa el título del registro (/publicacio/dadesBasiquesPublicacio/denominacio/ca, con «contracte» en minúscula), cuyo texto coincide con la cláusula 1.1 (PCAP p. 1). El listado usa la mayúscula inicial de /publicacio/dadesBasiquesPublicacio/descripcio/ca. Otras versiones: portada del PCAP (p. 1), «CONTRACTE DE SUBMINISTRAMENT PER LA SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB»; PPT (p. 1), «SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB»."
+    },
+    {
+      "campo": "enlace",
+      "motivo": "Ningún documento contiene la URL completa. El registro solo contiene sus identificadores (/idExpedient y /publicacio/dadesPublicacioLot/0/publicacioExpedientId). La URL procede de listado.json."
+    },
+    {
+      "campo": "fecha_publicacion",
+      "motivo": "Solo la respalda el registro: /dataPublicacioReal = 2026-11-24T11:04:05.358Z (12:04 peninsular). No hay anuncio en PDF."
+    },
+    {
+      "campo": "que_piden",
+      "motivo": "El PPT (p. 1) indica «Exp.914778/2026», pero el PCAP (pp. 1 y 24) y el registro indican 914787/26. El objeto, las cantidades y la duración del PPT coinciden con el PCAP (pp. 1, 6 y 7) y el registro lo publica como «914787-26 plec tècnic.pdf»; puede ser una errata, pero ningún documento lo aclara. Además, el PPT (p. 2) dice que «a l’actualitat» el mantenimiento asociado es válido hasta octubre de 2024, fecha ya pasada, y la tabla de precios del PCAP (p. 6) dice «BIMcollab ZOOM», sin «Pro»."
+    },
+    {
+      "campo": "cuanto_pagan.importe_sin_iva",
+      "motivo": "Las cláusulas 5.1 y 5.4 (PCAP pp. 5 y 6) fijan 32.793,00 euros como presupuesto total, pero la 11.2 (p. 8) llama «preu unitari màxim de licitació» al importe de la 5.1. El registro indica preuUnitari = false. Además, la tabla del valor estimado (p. 6, imagen) dice «Cost: 32.79300 €», sin la coma decimal."
+    },
+    {
+      "campo": "cuanto_pagan.forma_pago",
+      "motivo": "El calendario es ambiguo: hay una factura por cada una de las tres anualidades (23.1) y hay que presentarla en un máximo de dos días naturales desde la entrega (23.2), pero antes se necesita la autorización del responsable (23.1). No se indica cuándo se factura cada anualidad. El plazo de pago solo remite al art. 216 de la LCSP, sin días, y cita una «disposició transitòria sisena». La 23.5 (p. 18) atribuye el certificado a la 23.2, pero figura en la 23.3 (p. 17)."
+    },
+    {
+      "campo": "baremo.criterios[0]",
+      "motivo": "El criterio remite a las suscripciones «especificats al 2n punt d’aquest document», pero la cláusula 2 del PCAP es «Normativa del contracte» (p. 1) y el objeto está en el apartado 3 del PPT (p. 2). Es una remisión errónea que no se ha corregido. También le afectan las dudas de la fórmula."
+    },
+    {
+      "campo": "baremo.formula_precio",
+      "motivo": "La fórmula es una imagen (PCAP p. 8). Se lee entera, pero el denominador tiene una barra vertical entre «Pr» y «−» que parece un cursor capturado; se copia tal cual porque el pliego no la aclara. Además, no define el «preu/import de referència de l’expedient» ni dice si equivale al presupuesto base. Si la oferta más económica coincide con Pr, el denominador es 0 y las condiciones dan a la vez 100 y 0 puntos."
+    },
+    {
+      "campo": "baremo.total_puntos",
+      "motivo": "Ningún documento declara un total. El PCAP (pp. 7 y 8) solo asigna «Fins a 100 punts» al único criterio."
+    },
+    {
+      "campo": "cierre.fecha_hora",
+      "motivo": "Solo la respalda el registro: 2026-12-09T13:00:00.000Z, convertida una vez a las 14:00 peninsulares (horario de invierno). Coincide con listado.json (14:00, sin zona), pero no es una comprobación independiente. El PCAP (pp. 8 y 9) remite al anuncio y no hay anuncio en PDF."
+    },
+    {
+      "campo": "cierre.lugar_presentacion",
+      "motivo": "El PCAP (pp. 8 y 9) identifica la herramienta de la plataforma, pero también remite al lugar indicado en el anuncio, que no está en PDF. El registro indica oferta «Telemàtica» y deja vacío /publicacio/dadesPublicacio/adrecaElectronicaPresentacioOfertes."
+    }
+  ],
+  "notas": [
+    "La fórmula de precio se ha transcrito de la imagen (PCAP p. 8). El texto extraído no la contiene. Los paréntesis exteriores solo representan la fracción en una línea; la barra vertical del denominador aparece en el original.",
+    "Las tablas del valor estimado y de los precios (PCAP p. 6) son imágenes y se han revisado. Precios por año y para 3 años, sin IVA: Nexus Premium Plan / 50 usuarios, 8.371,00 € y 25.113,00 €; ZOOM / 2 licencias concurrentes, 2.560,00 € y 7.680,00 €; total, 10.931,00 € y 32.793,00 €.",
+    "El valor estimado es de 32.793,00 euros, IVA excluido (PCAP p. 6), igual que el presupuesto base sin IVA. El registro coincide en los importes y no hay lotes.",
+    "Consignación con IVA: 13.226,51 euros en cada uno de los años 2027, 2028 y 2029 (PCAP p. 6). La adjudicación está sujeta a la aprobación definitiva del presupuesto de 2027 y a la existencia de crédito (PCAP p. 7; véase también la cláusula 13.bis, pp. 13 y 14).",
+    "Duración: el PCAP (p. 7) dice «tres anys», el PPT (p. 2) «36 mesos» y el registro 3 años; son equivalentes. No consta una fecha de inicio.",
+    "Prórrogas: la tabla del PCAP (p. 6) indica 0,00 € y el registro, prorroguesPrevistes = false (/publicacio/dadesPublicacioLot/0/prorroguesPrevistes). La «pròrroga» de la cláusula 24.5 (PCAP p. 18) es una ampliación por retrasos no imputables al contratista, no una prórroga de la duración del contrato.",
+    "Ofertas anormales: la cláusula 2.6 (PCAP p. 3) menciona el requerimiento de justificación, sin fijar umbrales. No se añade el contenido del art. 85 del RGLCAP.",
+    "Solvencia técnica: el licitador debe ser distribuidor autorizado de BimCollab, con un certificado emitido por KUBUS B.V. (PCAP p. 5).",
+    "El registro no detalla los criterios de adjudicación (/publicacio/dadesPublicacioLot/0/criterisAdjudicacio es una lista vacía).",
+    "La cláusula 1.2 del PCAP (p. 1) remite a la memoria justificativa y al informe de necesidades. El informe y la resolución figuran en documentos.json, pero no están descargados. No son imprescindibles para ningún campo: la duda sobre el órgano queda registrada. El anexo con el modelo de declaración está en el propio PCAP (pp. 24 a 27).",
+    "En el enlace de facturación (PCAP p. 17), el texto del PDF dice «emisorld», con ele minúscula. En la imagen no se distingue de una i mayúscula; se conserva el texto del PDF."
+  ]
+}

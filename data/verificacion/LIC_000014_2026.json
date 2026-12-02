@@ -1,0 +1,423 @@
+{
+  "expediente": "LIC_000014/2026",
+  "errores_deterministas": [],
+  "campos": {
+    "expediente": {
+      "veredicto": "correcto",
+      "motivo": "LIC_000014/2026 consta en el anuncio (p. 1) y en la portada del PCAP; el ATOM lo repite en ContractFolderID.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "cac-place-ext:ContractFolderStatus/cbc:ContractFolderID"
+        }
+      ]
+    },
+    "organo_contratacion": {
+      "veredicto": "dudoso",
+      "motivo": "Los documentos nombran órganos distintos. El anuncio (p. 2) indica 'Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.', el ATOM usa el mismo nombre como órgano, pero el PCAP (p. 2) identifica la entidad como 'Servei d'Informàtica Local de Menorca, S.A. (SILME, S.A.)' con órgano de contratación 'Consellera Delegada de SILME, S.A.' (delegación). La ficha recoge el nombre del anuncio sin resolver la discrepancia.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    },
+    "titulo": {
+      "veredicto": "correcto",
+      "motivo": "El título 'Subministrament d´equipament informàtic i llicència d´Autocad LT.' coincide literalmente con el anuncio (p. 1); el PCAP (portada) usa el mismo objeto con mayúsculas.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 1
+        }
+      ]
+    },
+    "enlace": {
+      "veredicto": "correcto",
+      "motivo": "La URL de detalle de la licitación es idéntica en el anuncio (p. 1) y en el ATOM (link href), y lleva a esta licitación (idEvl).",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/link/@href"
+        }
+      ]
+    },
+    "fecha_publicacion": {
+      "veredicto": "correcto",
+      "motivo": "El anuncio indica publicación en la PLACSP el 24-11-2026 a las 15:13. El ATOM tiene updated 2026-11-24 y IssueDate 2026-11-24. Coincide con la fecha de la ficha.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "updated"
+        }
+      ]
+    },
+    "cpv": {
+      "veredicto": "dudoso",
+      "motivo": "La ficha recoge 9 códigos CPV, que coinciden con el anuncio (p. 1 y 3) y con el ATOM. El PCAP (apartado 1.2, p. 2) añade el CPV 30237270-2 'Maletins per a ordinadors portàtils', que no aparece en el anuncio ni en el ATOM. Los documentos se contradicen y la ficha recoge solo una de las versiones.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "que_piden": {
+      "veredicto": "correcto",
+      "motivo": "Comprobado lote a lote contra PCAP, PPT y ANUNCIO. Lote 1: 8 ordenadores portátiles de gama alta (PPT p.2 y p.6; PCAP p.4 tabla de unidades, confirmada en imagen). Lote 2: 2 ordenadores de sobremesa de gama media en formato torre o SFF (PPT p.6 y p.8; PCAP p.4). Lote 3: 1 monitor de clase 24 pulgadas (PPT p.8; PCAP p.4). Lote 4: 1 licencia de AutoCAD LT por 3 años (PPT p.8, «sería per 3 anys», con unidad 1 en PPT p.9 y PCAP p.4); la entrega exclusivamente digital consta en PCAP p.7 («exclusivament per mitjans digitals», sin soporte físico). Lote 5: 1 puntero inalámbrico para presentaciones (PPT p.9; PCAP p.4). Lote 6: 5 mochilas para portátiles (PPT p.10; PCAP p.4). Lote 7: 1 punto de acceso Wi-Fi interior compatible con la red H3C existente (PPT p.10: «subministrament d'un (1) punt d'accés Wi-Fi interior», compatible con H3C; unidad 1 y precio en PCAP p.5). Plazo: entrega máxima de 14 días naturales desde la formalización o aceptación, literal en ANUNCIO p.1 («Termini màxim: 14 dies naturals des de la formalització o acceptació del contracte») y en PCAP p.5 (apartado 4), que no está en las citas de la ficha pero sí respalda el dato. Las citas de la ficha cubren todos los lotes y el plazo. El texto no añade nada que no conste: sólo resume el objeto, el número de lotes (7, PCAP p.2 y ANUNCIO p.1) y la entrega digital del lote 4. Omisión menor, no añadido: el PCAP p.2 describe el objeto del lote 4 como suministro, actualización, mantenimiento y soporte de la licencia, y el resumen sólo menciona la licencia por 3 años. No hay contradicción entre documentos sobre los lotes, unidades, plazo ni entrega. Las citas sostienen el valor en conjunto.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PPT",
+          "pagina": 2
+        },
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        },
+        {
+          "doc": "PPT",
+          "pagina": 9
+        },
+        {
+          "doc": "PPT",
+          "pagina": 10
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.importe_sin_iva": {
+      "veredicto": "correcto",
+      "motivo": "15.185,56 € sin IVA consta en el PCAP 3.1 y 3.2, en el anuncio (p. 1) y en el ATOM (TaxExclusiveAmount). Cuadra con los lotes: 11.570,24 + 1.630,00 + 124,00 + 1.500,00 + 41,32 + 100,00 + 220,00 = 15.185,56.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 4
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "cac:BudgetAmount/cbc:TaxExclusiveAmount"
+        }
+      ]
+    },
+    "cuanto_pagan.importe_con_iva": {
+      "veredicto": "correcto",
+      "motivo": "18.374,53 € con IVA consta en el PCAP 3.1 (p. 3), en el anuncio (p. 1) y en el ATOM (TotalAmount). Cuadra con los lotes con IVA: 13.999,99 + 1.972,30 + 150,04 + 1.815,00 + 50,00 + 121,00 + 266,20 = 18.374,53, y el IVA total de 3.188,97 coincide con la suma de los IVA por lote al 21 %.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 3
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "cac:BudgetAmount/cbc:TotalAmount"
+        }
+      ]
+    },
+    "cuanto_pagan.duracion": {
+      "veredicto": "dudoso",
+      "motivo": "El plazo de ejecución de 14 días naturales desde formalización o aceptación coincide con el PCAP 4.1 (p. 5), el anuncio (p. 1) y el ATOM (DurationMeasure 14). Pero la ficha mezcla eso con 'L'adquisició de la llicència de AutoCAD LT sería per 3 anys' (PPT p. 8), que es un plazo de licencia del producto, redactado en condicional, no la vigencia del contrato. El PCAP 3 remite la vigencia del contrato al apartado 4.1 y 4.2 (14 días; sin prórroga). La duración del contrato no queda clara en la ficha.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PPT",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    "cuanto_pagan.prorrogas": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP 4.2 (p. 5) dice 'Es preveu la possibilitat de pròrroga: SÍ ☐ NOX'. En la imagen de la página se ve la casilla SÍ vacía y la X en NO, es decir, sin prórroga. La ficha recoge el texto literal del apartado. El anuncio no menciona prórrogas.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    "cuanto_pagan.forma_pago": {
+      "veredicto": "dudoso",
+      "motivo": "El plazo de 30 días naturales desde la entrega de cada lote, la presentación por FACE (DIR3 I00002380) y la comunicación por correo coinciden con el PCAP apartado 21 (p. 8). Sin embargo, la ficha omite dos condiciones del mismo apartado: el abono se produce 'amb els tràmits i els terminis comptables previs establerts en les disposicions legals vigents' y el contenido y asunto del correo 'podrà ser definit per SILME, S.A.'. El anuncio (p. 3) cita solo la factura electrónica y el pago electrónico 'Sí', que la ficha no recoge, y no contiene el plazo de 30 días que la ficha le atribuye como cita. Hay condiciones de pago omitidas, así que no puede darse como correcto.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        }
+      ]
+    },
+    "baremo.criterios[0]": {
+      "veredicto": "correcto",
+      "motivo": "Un único criterio, 'Preu', con 100 puntos (PCAP 9, p. 5; anuncio con Ponderación 100 en cada lote). El cálculo 'Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa)', sin IVA, coincide con el PCAP (p. 6) y con la imagen de esa página. La cita del PCAP (p. 5-6) respalda el criterio.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.total_puntos": {
+      "veredicto": "dudoso",
+      "motivo": "El campo es null en la ficha, así que no puede darse por correcto. Los documentos indican Ponderación 100 para el criterio de cada lote, lo que implica 100 puntos totales, pero ningún documento declara un total global y la ficha no lo recoge.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "baremo.formula_precio": {
+      "veredicto": "correcto",
+      "motivo": "La fórmula 'Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa)' y la aclaración de excluir el IVA coinciden con el PCAP 9 (p. 6). Lo he comprobado en la imagen de la página 6.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    },
+    "baremo.anormalidad": {
+      "veredicto": "correcto",
+      "motivo": "El PCAP apartado 12 (p. 7) remite al artículo 85 del RD 1098/2001 y al procedimiento del artículo 149 de la LCSP, y el apartado 11.3 (p. 16) fija el plazo de CINCO (5) días hábiles para justificar la oferta. El texto de la ficha es literal. Los parámetros numéricos están en el reglamento citado por el pliego, no en el pliego.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    "baremo.cita": {
+      "veredicto": "correcto",
+      "motivo": "Las citas del baremo respaldan el criterio y su cálculo: PCAP 5, 6, 7 y 16, y las páginas 4 a 9 del anuncio, que indican el criterio Preu con Ponderación 100 en cada lote.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 7
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    "cierre.fecha_hora": {
+      "veredicto": "correcto",
+      "motivo": "9 de diciembre de 2026 a las 23:59:00 consta en el anuncio (p. 2, 'Hasta el 09/12/2026 a las 23:59', horario peninsular) y en el ATOM (EndDate 2026-12-09, EndTime 23:59:00). La fecha no cae en fin de semana. El anuncio (p. 1-10) no contiene notas de rectificación.",
+      "cita": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "cac:TenderSubmissionDeadlinePeriod/cbc:EndDate"
+        },
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "cac:TenderSubmissionDeadlinePeriod/cbc:EndTime"
+        }
+      ]
+    },
+    "cierre.lugar_presentacion": {
+      "veredicto": "correcto",
+      "motivo": "La presentación es electrónica, a través de la PLACSP, en un único sobre (PCAP 9 y 10.1-10.4), con el plazo del anuncio. Coincide con la ficha.",
+      "cita": [
+        {
+          "doc": "PCAP",
+          "pagina": 13
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Nombre de la entidad y del órgano de contratación: el anuncio (y el ATOM) dicen 'Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.' y 'Servicios Informáticos Local de Menorca, S.A.'; el PCAP dice 'Servei d'Informàtica Local de Menorca, S.A. (SILME, S.A.)' con órgano de contratación 'Consellera Delegada de SILME, S.A.'.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 9
+        }
+      ]
+    },
+    {
+      "descripcion": "CPV: el PCAP (apartado 1.2) incluye 30237270-2 'Maletins per a ordinadors portàtils', que no figura en el anuncio ni en el ATOM.",
+      "citas": [
+        {
+          "doc": "PCAP",
+          "pagina": 2
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Lote 2: el PPT lo describe como sobremesa (torre o SFF, sin formatos portátiles), mientras que el anuncio asigna al lote 2 el CPV 30213100 'Ordenadores portátiles' además de 30213300 'Ordenadores de mesa'.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 6
+        },
+        {
+          "doc": "ANUNCIO",
+          "pagina": 4
+        }
+      ]
+    },
+    {
+      "descripcion": "Lote 4: el PPT indica una licencia de 3 años en condicional ('sería per 3 anys'), mientras que el PCAP fija el plazo de ejecución y de vigencia del contrato en 14 días naturales (4.1) y sin prórroga.",
+      "citas": [
+        {
+          "doc": "PPT",
+          "pagina": 8
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 5
+        }
+      ]
+    },
+    {
+      "descripcion": "Forma de pago: el anuncio (p. 3) indica pago electrónico 'Sí', que no figura en la ficha, y el PCAP (apartado 21) condiciona el abono a 'tràmits i terminis comptables' de la legislación, que tampoco figura.",
+      "citas": [
+        {
+          "doc": "ANUNCIO",
+          "pagina": 3
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 8
+        }
+      ]
+    }
+  ],
+  "documentos_que_faltan": [
+    {
+      "documento": "LIC_000014_2026.xml",
+      "necesario_para": []
+    },
+    {
+      "documento": "ANNEXOS EDITABLES.docx",
+      "necesario_para": []
+    }
+  ],
+  "global": "dudoso",
+  "verificacion_parcial": "El primer verificador marcó que_piden como incorrecto. Se corrigió una vez y otro verificador comprobó solo ese campo. Los demás campos no cambiaron."
+}

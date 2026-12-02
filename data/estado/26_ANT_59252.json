@@ -1,0 +1,123 @@
+{
+  "expediente": "26/ANT/59252",
+  "estado": "revisar a mano",
+  "global_verificador": "dudoso",
+  "documentacion_incompleta": [],
+  "faltan_segun_verificador": {
+    "necesarios": [
+      {
+        "documento": "ANUNCIO (PDF de la licitación)",
+        "necesario_para": [
+          "fecha_publicacion",
+          "enlace",
+          "cierre.fecha_hora"
+        ]
+      },
+      {
+        "documento": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+        "necesario_para": [
+          "cuanto_pagan.importe_con_iva"
+        ]
+      }
+    ],
+    "otros_o_sin_clasificar": [
+      {
+        "documento": "05 Modelos PCAP.docx",
+        "necesario_para": []
+      }
+    ]
+  },
+  "campos_a_revisar": {
+    "enlace": [
+      "verificador (dudoso): Solo la ATOM contiene el enlace de detalle de licitación (deeplink detalle_licitacion con idEvl). Los PDF solo enlazan al perfil general (ANEXOS p1, ítem 18, y los hipervínculos de PCAP, que apuntan a la raíz de contrataciondelestado.es). El anuncio PDF no se ha recibido, así que no puede confirmarse.",
+      "extractor: Solo consta en ANUNCIO_ATOM (link href); falta el anuncio en PDF para confirmarlo."
+    ],
+    "fecha_publicacion": [
+      "verificador (dudoso): El 2026-11-24 solo consta en la ATOM (/entry/updated y la IssueDate de DOC_CN). Ningún PDF recibido indica la fecha de publicación y el anuncio PDF no está. Los registros no bastan para correcto.",
+      "extractor: Solo consta en ANUNCIO_ATOM (updated 2026-11-24T10:29:50.010+01:00 e IssueDate DOC_CN). Coincide con listado.json, pero no es comprobación independiente."
+    ],
+    "cuanto_pagan.importe_con_iva": [
+      "verificador (dudoso): El valor 25.528,58 € coincide con el ítem 06.c del Anexo I, pero el ítem 08.b del mismo anexo fija la anualidad 2027 en 25.129,83 € (IVA no deducible del 9 %, 4.031,83 €; RC 25.130,00 €), cifras que no concuerdan con el IVA de 4.430,58 € (21 %) del ítem 06.b. Además, el documento '0 Autorizacion Admon Reajuste Anualidades.pdf' figura en documentos.json pero no se ha recibido, y puede explicar la diferencia.",
+      "extractor: ANEXOS p1 (apartado 08) indica para 2027: 21.098,00 + 4.031,83 de IVA no deducible 9% = 25.129,83 (RC 25.130,00), distinto del total de 25.528,58 del apartado 06 (IVA 4.430,58). Se usa el apartado 06 sin recalcular. El documento «0 Autorizacion Admon Reajuste Anualidades.pdf» aparece en documentos.json y no se ha descargado."
+    ],
+    "cuanto_pagan.duracion": [
+      "verificador (dudoso): El texto coincide con el ítem 12 del Anexo I (entrega o formalización el 11/11/2026 y duración hasta el 10/11/2027). Pero la ATOM declara PlannedPeriod DurationMeasure = 10 MON (10 meses), que contradice el periodo de un año de los documentos, y no se puede resolver sin el anuncio PDF.",
+      "extractor: ANEXOS p1 fija el periodo hasta el 10/11/2027 (unos 12 meses desde el 11/11/2026), mientras ANUNCIO_ATOM declara un PlannedPeriod de 10 meses. Se copia el pliego."
+    ],
+    "cuanto_pagan.forma_pago": [
+      "verificador (dudoso): La ficha reproduce el ítem 16 del Anexo I ('Facturación anual anticipada a partir del 1 de enero de 2027') y las reglas de facturación del Anexo I. Sin embargo, el PCAP p16 dice que el pago se hace de una sola vez o parcialmente, previa comprobación de cantidades y calidades y recepción de conformidad, conforme al art. 198 LCSP. Eso contradice el pago anticipado y es una condición omitida en la ficha. El PCAP p14 exige además un acta de recepción en el mes siguiente a la entrega. El plazo de pago no consta en los documentos (el PCAP remite al art. 198 LCSP sin fijarlo).",
+      "extractor: No consta el plazo de pago en días. PCAP p16 remite al art. 198 LCSP sin fijar plazo."
+    ],
+    "baremo.anormalidad": [
+      "verificador (dudoso): El texto coincide con el Anexo III ('en principio' y remisión al artículo 85 del RD 1098/2001). Pero ese artículo no está entre los documentos recibidos, y el pliego no define supuestos ni umbrales propios. El PCAP p10 solo menciona las ofertas 'desproporcionadas o anormales' sin definirlas. La información de la anormalidad falta en los pliegos, así que no puede ser correcto.",
+      "extractor: Remisiones distintas: ANEXOS p5 remite al art. 85 del RD 1098/2001; PCAP p20 menciona ofertas anormalmente bajas según el art. 149 LCSP. Se copia la de ANEXOS p5 y no se resuelve la discrepancia."
+    ],
+    "baremo.cita": [
+      "verificador (dudoso): El Anexo III (p5) respalda el criterio. Pero el PCAP p20 trata de prerrogativas y recursos y no contiene criterios de adjudicación, así que no respalda la cita. El PCAP p10 solo trata de la clasificación y de las ofertas anormales."
+    ],
+    "cierre.fecha_hora": [
+      "verificador (dudoso): El 2026-12-10 18:00:00 solo consta en la ATOM (TenderSubmissionDeadlinePeriod EndDate y EndTime). Ningún PDF recibido indica fecha ni hora de cierre, y el anuncio PDF no está. La ATOM no declara zona horaria. Los registros no bastan para correcto.",
+      "extractor: Solo ANUNCIO_ATOM (EndDate 2026-12-10, EndTime 18:00:00). Falta el anuncio en PDF y ningún pliego fija la fecha de cierre. El registro no declara zona horaria: no se ha convertido."
+    ],
+    "titulo": [
+      "extractor: Solo consta en ANUNCIO_ATOM; falta el anuncio en PDF. La portada del PPT (p. 1) usa otro encabezado: «Contratación del suministro de la licencia Signals Chemdraw University Edition Medium (151 a 300 usuarios), con cobertura de mantenimiento y soporte de un año»."
+    ],
+    "baremo.formula_precio": [
+      "extractor: Los documentos no definen «oferta más baja» ni «oferta licitador», ni contienen umbrales según el número de ofertas, exclusiones al calcular medias ni plazos para justificar ofertas anormales. No se completan."
+    ]
+  },
+  "contradicciones": [
+    {
+      "descripcion": "Anexo I, ítem 06 (IVA 4.430,58 € = 21 %, total 25.528,58 €) frente al ítem 08 (anualidad 2027: IVA no deducible 9 % de 4.031,83 €, total 25.129,83 €, RC 25.130,00 €).",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Forma de pago: el Anexo I, ítem 16, fija 'Facturación anual anticipada a partir del 1 de enero de 2027', mientras que el PCAP p16 establece el pago de una sola vez o parcialmente, previa recepción de conformidad.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 16
+        }
+      ]
+    },
+    {
+      "descripcion": "Duración: la ATOM declara 10 meses (MON 10), mientras que el Anexo I, ítem 12 (entrega 11/11/2026 y duración hasta 10/11/2027), y el PPT (la licencia actual cubre 12 meses) indican un periodo de un año.",
+      "citas": [
+        {
+          "doc": "ANUNCIO_ATOM",
+          "campo": "/entry/ContractFolderStatus/ProcurementProject/PlannedPeriod/DurationMeasure"
+        },
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PPT",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "descripcion": "Tipo de procedimiento: el Anexo I, ítem 02, indica 'abierto simplificado con valor estimado inferior a 60.000 €', mientras que el PCAP p6 dice que el contrato se adjudica por el procedimiento abierto.",
+      "citas": [
+        {
+          "doc": "ANEXOS",
+          "pagina": 1
+        },
+        {
+          "doc": "PCAP",
+          "pagina": 6
+        }
+      ]
+    }
+  ]
+}

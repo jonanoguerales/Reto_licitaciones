@@ -1,0 +1,120 @@
+{
+  "expediente": "310/26",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+  "fecha_publicacion": "2026-11-24",
+  "cpv": [
+    "48218000"
+  ],
+  "que_piden": {
+    "valor": "Suministro (renovación, actualización y derechos de uso) de licencias DocuWare para mantener la plataforma de gestión documental ya implantada en modo on-premise, sin pasar a cloud o SaaS. Incluye actualizaciones, soporte y mantenimiento de las integraciones existentes en lo necesario para conservar la compatibilidad. Como prestación accesoria, una bolsa estimada de 50 horas de consultoría técnica para actuaciones puntuales de actualización, adaptación o migración de la plataforma; no es un mantenimiento ordinario y continuado.",
+    "cita": {
+      "doc": "PPT",
+      "pagina": 1
+    }
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {
+      "valor": 23170.0,
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 4
+      }
+    },
+    "importe_con_iva": {
+      "valor": 28035.7,
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 4
+      }
+    },
+    "duracion": {
+      "valor": "El plazo de duración será de 36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 5
+      }
+    },
+    "prorrogas": {
+      "valor": "Ampliación de plazo: no procede",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 5
+      }
+    },
+    "forma_pago": {
+      "valor": "Periodicidad: una única factura por cada año de licencia, así como las horas técnicas que en su caso sean utilizadas, deberán de quedar justificadas. El pago se realizará mediante factura que contendrá el suministro realizado. Se presentará obligatoriamente, haciendo uso de la Plataforma FACe, habilitada por el Ministerio de Hacienda y Administraciones Públicas del Gobierno de España o a través de Sede Electrónica del Ayuntamiento.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 14
+      }
+    }
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "PRECIO",
+        "puntos": 75,
+        "como_se_calcula": "P = 75 * (PL-Pov) / (PL-Pob) Donde: P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja."
+      },
+      {
+        "criterio": "EXPERIENCIA DE AÑOS EN DOCUWARE",
+        "puntos": 25,
+        "como_se_calcula": "Se valorará con un máximo de 25 puntos la experiencia específica acreditada del licitador en la implantación, mantenimiento, soporte, actualización e integración de soluciones DocuWare, especialmente en entornos on premise. La puntuación se asignará del siguiente modo: • Más de 5 años de Partner acreditada: 2 puntos • Más de 10 años de Partner acreditada: 5 puntos • Más de 15 años de Partner acreditada: 8 puntos • Más de 20 años de Partner acreditada: 10 puntos Experiencia en entornos on premise y de complejidad equivalente • Experiencia acreditada en 1 o 2 entornos on premise de complejidad equivalente: 2 puntos • Experiencia acreditada en 3 o 4 entornos on premise de complejidad equivalente: 4 puntos • Experiencia acreditada en 6 o 7 entornos on premise de complejidad equivalente: 8 puntos • Experiencia acreditada en 8 o más entornos on premise de complejidad equivalente: 10 puntos Disponibilidad de personal técnico certificado • 1 técnico certificado: 1 punto • 2 técnicos certificados: 3 puntos • 3 técnicos certificados: 4 puntos • 4 o más técnicos certificados: 5 puntos"
+      }
+    ],
+    "total_puntos": {
+      "valor": null,
+      "cita": null
+    },
+    "formula_precio": {
+      "valor": "P = 75 * (PL-Pov) / (PL-Pob) Donde: P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 8
+      }
+    },
+    "anormalidad": {
+      "valor": "Se considerará que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas. Se seguirá el procedimiento establecido en el artículo 149 LCSP.",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 11
+      }
+    },
+    "cita": {
+      "doc": "CUADRO",
+      "pagina": 8
+    }
+  },
+  "cierre": {
+    "fecha_hora": {
+      "valor": null,
+      "cita": null
+    },
+    "lugar_presentacion": {
+      "valor": "En formato electrónico: Plataforma de Contratación del Sector Público",
+      "cita": {
+        "doc": "CUADRO",
+        "pagina": 7
+      }
+    }
+  },
+  "notas": [
+    "cierre.fecha_hora: null. Los PDF no dan la fecha, solo el plazo: «10 días hábiles desde publicación. El plazo finaliza a las 23:59 horas.» (CUADRO p. 6). No se ha calculado. Valor no citable de data/listado.json: 2026-12-10 23:59:00, fuente feed 643 (PLACSP), zona no declarada en la fuente; por eso no se afirma ahí la hora peninsular. Falta el anuncio de licitación.",
+    "baremo.total_puntos: null. Los documentos no declaran un total; los dos criterios figuran como «hasta 75 puntos» (CUADRO p. 8) y «hasta 25 puntos» (CUADRO p. 9).",
+    "cuanto_pagan.duracion: DUDOSO. Coinciden los 36 meses, pero no el inicio. CUADRO p. 5 y 13: desde la aceptación de la resolución de adjudicación. PPT p. 1: «Periodo de ejecución: 1 de enero de 2027-31 de diciembre de 2029». PCAP p. 20 (cláusula 25): los trabajos comienzan el día siguiente a la firma del Acta de inicio o, si no la hay, a la formalización; CUADRO p. 17 también menciona un Acta de Inicio. Se recoge el texto del CUADRO porque PCAP p. 3 remite a él para la duración. PCAP p. 2 establece: «En caso de discrepancia entre lo establecido en el presente Pliego y en el de prescripciones técnicas prevalecerá lo establecido en este Pliego excepto lo relativo a cuestiones técnicas». No dice si «este Pliego» incluye el CUADRO (PCAP p. 1 los nombra por separado), así que no se aplica para resolver la discrepancia.",
+    "cuanto_pagan.prorrogas: DUDOSO. El CUADRO dice «Ampliación de plazo: no procede» (p. 5) y no usa la palabra «prórroga». PCAP p. 4 solo admite la prórroga ordinaria si el CUADRO la prevé, y no se ha encontrado esa previsión. Además, PCAP p. 4 contempla una prórroga excepcional de hasta nueve meses si no se ha formalizado el nuevo contrato y hay razones de interés público (artículo 29.4 in fine LCSP).",
+    "cuanto_pagan.forma_pago: DUDOSO solo en el canal de facturación. CUADRO p. 14: FACe o Sede Electrónica, sin umbral. PCAP p. 21: FACe obligatoria si se superan 5.000 €; en otro caso, puede presentarse en el Registro General. PCAP p. 21 remite al CUADRO para «la perioricidad de la facturación y otras consideraciones», sin nombrar el canal. Abono dentro de los treinta días siguientes a la fecha de expedición o a los documentos que acrediten la realización (PCAP p. 22).",
+    "cuanto_pagan.importe_sin_iva / importe_con_iva: presupuesto de licitación (CUADRO p. 4). El valor estimado también es 23.170 € (CUADRO p. 4). Desglose sin IVA, igual en CUADRO p. 4 y PPT p. 5: licencias 2027, 5.600,00 €; 2028, 5.720,00 €; 2029, 5.850,00 €; bolsa de 50 horas, 6.000,00 €. El CUADRO los llama «precios estimados». En CUADRO p. 4 el texto extraído separa la primera cifra («5 .600,00»); es un defecto de extracción y no afecta a los totales.",
+    "baremo.formula_precio: la fórmula es texto, no imagen. En CUADRO p. 8, «ov» y «ob» son subíndices que la extracción por defecto pasa a otra línea. Se extrajo esa página con y_tolerance=6 y se comprobó en la página renderizada: P = 75 * (PL-Pov) / (PL-Pob), con «ov» y «ob» en subíndice. No se ha reconstruido. Las definiciones siguen en CUADRO p. 9 (Pob).",
+    "baremo.criterios: PRECIO está en CUADRO p. 8-9 y EXPERIENCIA en p. 9-10. Los apartados de experiencia (años de partner, entornos on premise y personal certificado) se incluyen en como_se_calcula y no se suman aparte. DUDOSO: en los entornos on premise no hay puntuación para 5 (pasa de «3 o 4» a «6 o 7», CUADRO p. 9; comprobado en la página renderizada). No se ha completado. CUADRO p. 8: los criterios no cuantificables por fórmulas «no se establecen».",
+    "organo_contratacion: se conserva el valor de listado.json. El CUADRO dice: «Concejal de Economía, Contratación, Compras y Fondos Europeos por Delegación de la Junta de Gobierno Local de fecha 20 de junio de 2023» (p. 3). Servicio promotor: Servicio de Informática y Comunicaciones (CUADRO p. 1).",
+    "titulo y cpv: coinciden con el CUADRO. El título solo cambia en mayúsculas y punto final (p. 1); el CPV figura como 48218000-9, con dígito de control (p. 2).",
+    "que_piden: alcance de la bolsa de horas. PPT p. 1: «destinada exclusivamente a actuaciones puntuales de actualización, adaptación o migración técnica de la plataforma»; CUADRO p. 1 y PPT p. 5 (punto 15) recogen las mismas tres finalidades. PPT p. 5 (punto 16) añade «mejora» y PPT p. 6 da una lista abierta («entre otras actuaciones»), con adaptación de configuraciones y «Soporte técnico puntual relacionado con integraciones existentes con aplicaciones corporativas». DUDOSO si «mejora» queda incluida. El PPT no menciona expresamente el desarrollo de software ni nuevas integraciones entre los usos de la bolsa. El mantenimiento de las integraciones existentes necesario para la compatibilidad va con las licencias (PPT p. 4). La migración no puede ser a cloud o SaaS (PPT p. 1).",
+    "Requisitos del adjudicatario: PPT p. 4 exige ISO/IEC 27001 e ISO 9001 (o equivalentes) y ser partner oficial de DocuWare (Gold o equivalente), con acreditación documental. CUADRO p. 3 no exige acreditar la solvencia (artículo 159.6 b) LCSP), pero CUADRO p. 8 pide documentación de los bienes ofertados «con especial referencia» al punto 13 del PPT. No queda claro qué acreditación debe ir en el sobre.",
+    "Otras diferencias entre CUADRO y PCAP (no afectan a los campos de la ficha). Plazo para la documentación previa a la adjudicación: 5 días hábiles (CUADRO p. 12) frente a 10 (PCAP p. 14). Garantía definitiva: no procede (CUADRO p. 12) frente a 5 % (PCAP p. 17). El sobre único (CUADRO p. 8) y la prohibición de subcontratar (CUADRO p. 16) concretan lo que PCAP p. 8 y 24 remiten al CUADRO.",
+    "Remisiones a documentos que no están entre los cuatro PDF: anuncio de licitación; «presupuesto de referencia aportado» (PPT p. 5); y modelos o anexos de UTE (PCAP p. 9), discapacidad (p. 15), declaración de solvencia (p. 16) y medios de garantía (p. 17). ANEXOS solo contiene el I (enlace al DEUC, p. 1) y el II (proposición económica, p. 2). El lugar de entrega queda sin concretar: el CUADRO remite al PCAP y al PPT (p. 14), el PCAP remite al CUADRO (p. 21) y el PPT no lo indica.",
+    "Extracción: los cuatro PDF tienen texto y no se usó OCR. El sello vertical de CUADRO, PCAP y PPT se excluyó filtrando los caracteres no verticales (upright=False); ANEXOS no lo tiene. Se buscaron restos del sello en los textos guardados y no se encontraron. Las citas usan la posición en el PDF."
+  ]
+}
