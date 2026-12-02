@@ -5,7 +5,7 @@ Las rutas de mi ordenador se han acortado a `~` para no incluir datos personales
 Las capturas de pantalla se indican entre corchetes. Se omiten los avisos automáticos de la
 aplicación (fin de tareas en segundo plano), que no escribí yo.
 
-El primer mensaje adjuntaba el plan, que está al final de este archivo. Sus secciones 1 a 7
+El primer mensaje adjuntaba el plan, que va a continuación. Sus secciones 1 a 7
 son el plan original; la sección 8 se añadió durante el trabajo, a petición mía, para
 registrar los cambios. Los agentes (extractor y verificador) recibieron además
 instrucciones redactadas por Claude a partir del plan (`.claude/agents/`, `.claude/skills/`
@@ -13,156 +13,9 @@ y `data/INSTRUCCIONES_EXTRACTOR.md`), que no se incluyen aquí.
 
 ---
 
-## 1. 2026-11-28 19:55 (UTC)
+# 1. Plan adjunto en el primer mensaje
 
-> @"~/Downloads/plan_licitaciones_code.md"
-> ejecuta este plan que te voy a pasar
-
-## 2. 2026-11-28 20:02 (UTC)
-
-> Descargo los ZIP
-
-## 3. 2026-11-28 20:06 (UTC)
-
-> Sí, en Descargas
-
-## 4. 2026-11-28 20:32 (UTC)
-
-> Sí, con las 3
-
-## 5. 2026-11-28 20:42 (UTC)
-
-> Sí, en Descargas
-
-## 6. 2026-11-28 20:51 (UTC)
-
-> si aplica los ajustes que mencionas y repites las pruebas, para las descargas estas usando Playwright o que estas usando? 
-> añade lo nuevo que has añadido en el plan que te pase original y añadelo en el proyecto si no esta
-
-## 7. 2026-11-28 21:08 (UTC)
-
-> y no serai mejor volver a comprobar todas las licitaciones que puedan haber de ese dia en todas las comunidades? como uns segunda vuelta de verificación? con las mejoras de skill y demas?
-
-## 8. 2026-11-28 21:23 (UTC)
-
-[Adjunté 1 captura(s) de pantalla]
-
-> es que no entiendo pero asi con esas limitaciones como la de madrid nno podremos saber si hay licitaciones publicadas del 24 de noviembre de 2026 en España , necesito que contemples siempre lo que hay en la imagen que es lo que me han pedido . si no podemos hacerlo como lo estamos haciendo ahora busca otra forma de hacerlo ya que el zip no da resultado y hay bloqueos, investiga como lo hacen en otras applicaciones, usa bibliotecas de scrapping , ns investiga
-
-## 9. 2026-11-29 00:03 (UTC)
-
-> Inténtalo de nuevo
-
-## 10. 2026-11-29 00:17 (UTC)
-
-> incluye lo que se pide en el enuncuiado
-
-## 11. 2026-11-29 00:29 (UTC)
-
-> Sí, empieza
-
-## 12. 2026-11-29 10:49 (UTC)
-
-> Inténtalo de nuevo
-
-## 13. 2026-11-29 11:16 (UTC)
-
-> añade a los agentes que usen el modelo haiku
-> 
-> [texto pegado:]
-> model: claude-haiku-5-5
-> </pasted_content id="f67a">
-
-## 14. 2026-11-29 11:26 (UTC)
-
-[Adjunté 1 captura(s) de pantalla]
-
-> me dijistes que me descargara los pdf y si entro en la ficha aparecen estos documentos tambien que no son los que me dices de descargar estos no harian falta? no hay informacion importante en ellos?
-
-## 15. 2026-11-29 11:42 (UTC)
-
-> ya tengo todos los documentos descargados y sus anuncios de licitaciones
-
-## 16. 2026-12-01 00:02 (UTC)
-
-> continua
-
-## 17. 2026-12-01 00:27 (UTC)
-
-> no me queda claro lo que falta, y las copias de texto de toad y eivissa que es?
-
-## 18. 2026-12-01 00:29 (UTC)
-
-[Adjunté 1 captura(s) de pantalla]
-
-> estos?
-
-## 19. 2026-12-01 00:31 (UTC)
-
-> si borra las copias
-
-## 20. 2026-12-01 00:33 (UTC)
-
-[Adjunté 1 captura(s) de pantalla]
-
-> el anuncio no esta, ya he descargado lo demas
-
-## 21. 2026-12-01 00:48 (UTC)
-
-> Sí, prepáralo
-
-## 22. 2026-12-01 00:53 (UTC)
-
-> ns si esto que hemos creado esta bien ya que en el enlace del
-
-## 23. 2026-12-01 00:53 (UTC)
-
-> [Request interrupted by user]
-
-## 24. 2026-12-01 00:56 (UTC)
-
-[Adjunté 2 captura(s) de pantalla]
-
-> ns si esto que hemos creado esta bien ya que en el enlace de la prueba hay preguntas como lo de los bloqueos de robot.txt y como lo resolveria, y pregunta de como dejaria funcionando esto
-
-## 25. 2026-12-01 07:44 (UTC)
-
-[Adjunté 2 captura(s) de pantalla]
-
-> No podríamos hacer algo de lo que he buscado para no tener bloqueos y poder automatizar todo por sí solo? Ya que es lo que se pide en el enunciado y es lo que se quiere? Investiga métodos o librerías de scrapping para poder resolver estos temas.
-> Te añado cosas que he encontrado
-
-## 26. 2026-12-01 07:53 (UTC)
-
-> Si automatízalo, haz una prueba con uno primero a ver si funciona
-
-## 27. 2026-12-01 07:59 (UTC)
-
-> No entiendo que estás haciendo, para que sigues buscando en el zip o lo que ya tengo descargado? Lo que quiero es que se pueda automatizar solo se descarguen las cosas solo sin tener que descargarlo yo manual, mencionas algo de que no está instalado en el Mac instálalo
-
-## 28. 2026-12-01 13:13 (UTC)
-
-> (Ejecuté en la terminal: `claude auth login`)
-
-## 29. 2026-12-01 13:19 (UTC)
-
-> Sí, corrígelos
-
-## 30. 2026-12-01 13:36 (UTC)
-
-[Adjunté 4 captura(s) de pantalla]
-
-> vale entonces con todo esto que hemos creado y recogido ya tenemos suficiente para completar la prueba tecnica o aun no?
-
-## 31. 2026-12-01 13:40 (UTC)
-
-> termina de contrastar estos Madrid, Galicia y Andalucía y ya crea todo lo que falta para tenerlo todo listo, y creame un guion para uqe ir contando en el video explicativo
-
----
-
-# Anexo: plan adjunto en el primer mensaje
-
-# Plan: licitaciones del 24/11/2026 (reto técnico Impulsax)
+## Plan: licitaciones del 24/11/2026 (reto técnico Impulsax)
 
 Pega este documento como primer mensaje en Claude Code. Léelo entero antes de actuar y empieza por la Fase 0.
 
@@ -581,3 +434,228 @@ El resultado se comparará con la lista real de ese día. El tiempo orientativo 
 - **Madrid:** ya estaba contrastada (8 de 8, apartado 8.9).
 - **Galicia:** el ZIP tiene 8 del 24/11; solo AMTEGA cumple el filtro. El `robots.txt` de `contratosdegalicia.gal` solo permite la portada y páginas informativas: **comprobación manual pendiente** (su RSS de 15 días aún incluye el 24/11 hasta el 09/12).
 - **La Rioja:** el ZIP tiene 2 del 24/11, ambas de más de 70.000 € y sin relación con la informática. `larioja.org/contratacion-publica` responde 403 a los scripts: **comprobación manual pendiente**. No se intentó evitar el bloqueo.
+
+
+---
+
+# 2. Mensajes que escribí
+
+## 1. 2026-11-28 19:55 (UTC)
+
+> @"~/Downloads/plan_licitaciones_code.md"
+> ejecuta este plan que te voy a pasar
+
+## 2. 2026-11-28 20:02 (UTC)
+
+> Descargo los ZIP
+
+## 3. 2026-11-28 20:06 (UTC)
+
+> Sí, en Descargas
+
+## 4. 2026-11-28 20:32 (UTC)
+
+> Sí, con las 3
+
+## 5. 2026-11-28 20:42 (UTC)
+
+> Sí, en Descargas
+
+## 6. 2026-11-28 20:51 (UTC)
+
+> si aplica los ajustes que mencionas y repites las pruebas, para las descargas estas usando Playwright o que estas usando? 
+> añade lo nuevo que has añadido en el plan que te pase original y añadelo en el proyecto si no esta
+
+## 7. 2026-11-28 21:08 (UTC)
+
+> y no serai mejor volver a comprobar todas las licitaciones que puedan haber de ese dia en todas las comunidades? como uns segunda vuelta de verificación? con las mejoras de skill y demas?
+
+## 8. 2026-11-28 21:23 (UTC)
+
+[Adjunté 1 captura(s) de pantalla]
+
+> es que no entiendo pero asi con esas limitaciones como la de madrid nno podremos saber si hay licitaciones publicadas del 24 de noviembre de 2026 en España , necesito que contemples siempre lo que hay en la imagen que es lo que me han pedido . si no podemos hacerlo como lo estamos haciendo ahora busca otra forma de hacerlo ya que el zip no da resultado y hay bloqueos, investiga como lo hacen en otras applicaciones, usa bibliotecas de scrapping , ns investiga
+
+## 9. 2026-11-29 00:03 (UTC)
+
+> Inténtalo de nuevo
+
+## 10. 2026-11-29 00:17 (UTC)
+
+> incluye lo que se pide en el enuncuiado
+
+## 11. 2026-11-29 00:29 (UTC)
+
+> Sí, empieza
+
+## 12. 2026-11-29 10:49 (UTC)
+
+> Inténtalo de nuevo
+
+## 13. 2026-11-29 11:16 (UTC)
+
+> añade a los agentes que usen el modelo haiku
+> 
+> [texto pegado:]
+> model: claude-haiku-5-5
+> </pasted_content id="f67a">
+
+## 14. 2026-11-29 11:26 (UTC)
+
+[Adjunté 1 captura(s) de pantalla]
+
+> me dijistes que me descargara los pdf y si entro en la ficha aparecen estos documentos tambien que no son los que me dices de descargar estos no harian falta? no hay informacion importante en ellos?
+
+## 15. 2026-11-29 11:42 (UTC)
+
+> ya tengo todos los documentos descargados y sus anuncios de licitaciones
+
+## 16. 2026-12-01 00:02 (UTC)
+
+> continua
+
+## 17. 2026-12-01 00:27 (UTC)
+
+> no me queda claro lo que falta, y las copias de texto de toad y eivissa que es?
+
+## 18. 2026-12-01 00:29 (UTC)
+
+[Adjunté 1 captura(s) de pantalla]
+
+> estos?
+
+## 19. 2026-12-01 00:31 (UTC)
+
+> si borra las copias
+
+## 20. 2026-12-01 00:33 (UTC)
+
+[Adjunté 1 captura(s) de pantalla]
+
+> el anuncio no esta, ya he descargado lo demas
+
+## 21. 2026-12-01 00:48 (UTC)
+
+> Sí, prepáralo
+
+## 22. 2026-12-01 00:53 (UTC)
+
+> ns si esto que hemos creado esta bien ya que en el enlace del
+
+## 23. 2026-12-01 00:53 (UTC)
+
+> [Request interrupted by user]
+
+## 24. 2026-12-01 00:56 (UTC)
+
+[Adjunté 2 captura(s) de pantalla]
+
+> ns si esto que hemos creado esta bien ya que en el enlace de la prueba hay preguntas como lo de los bloqueos de robot.txt y como lo resolveria, y pregunta de como dejaria funcionando esto
+
+## 25. 2026-12-01 07:44 (UTC)
+
+[Adjunté 2 captura(s) de pantalla]
+
+> No podríamos hacer algo de lo que he buscado para no tener bloqueos y poder automatizar todo por sí solo? Ya que es lo que se pide en el enunciado y es lo que se quiere? Investiga métodos o librerías de scrapping para poder resolver estos temas.
+> Te añado cosas que he encontrado
+
+## 26. 2026-12-01 07:53 (UTC)
+
+> Si automatízalo, haz una prueba con uno primero a ver si funciona
+
+## 27. 2026-12-01 07:59 (UTC)
+
+> No entiendo que estás haciendo, para que sigues buscando en el zip o lo que ya tengo descargado? Lo que quiero es que se pueda automatizar solo se descarguen las cosas solo sin tener que descargarlo yo manual, mencionas algo de que no está instalado en el Mac instálalo
+
+## 28. 2026-12-01 13:13 (UTC)
+
+> (Ejecuté en la terminal: `claude auth login`)
+
+## 29. 2026-12-01 13:19 (UTC)
+
+> Sí, corrígelos
+
+## 30. 2026-12-01 13:36 (UTC)
+
+[Adjunté 4 captura(s) de pantalla]
+
+> vale entonces con todo esto que hemos creado y recogido ya tenemos suficiente para completar la prueba tecnica o aun no?
+
+## 31. 2026-12-01 13:40 (UTC)
+
+> termina de contrastar estos Madrid, Galicia y Andalucía y ya crea todo lo que falta para tenerlo todo listo, y creame un guion para uqe ir contando en el video explicativo
+
+## 32. 2026-12-02 19:30 (UTC)
+
+> el guion no me gusta la parte 2 podriamos decir como lo he creado he usado distintos agentes y que hacen cada uno por encima. 
+> 
+> aqui Además, dejé un prototipo que hace todo solo con una fuente que sí lo permite, Euskadi. Descarga el listado del día, filtra, baja los pliegos respetando el robots.txt y pide a Claude que extraiga y verifique la ficha, con permisos mínimos. Lo probé con una licitación de Vitoria: en unos cuatro minutos dio el mismo importe, cierre, fórmula y baremo que la ficha verificada. Para dejarlo funcionando cada día bastaría con una tarea programada y un conector por cada fuente que lo permita. 
+> solo funciona con euskadi? y las demas no funcionan porque asi tendria resulto lo que me piden no?
+
+## 33. 2026-12-02 19:33 (UTC)
+
+> No, así vale
+
+## 34. 2026-12-02 19:34 (UTC)
+
+> no subo todo esto a mi github para que lo puedan ver tambien? o se lo enseño desde el codigo con cursor
+
+## 35. 2026-12-02 19:35 (UTC)
+
+> si prepara el proyecto y mete en el gitignore lo que no se subira y dilo en el readme que se a quitado esos archivos por peso y demas para que lo tengan en cuenta
+
+## 36. 2026-12-02 19:40 (UTC)
+
+> esto que esta en el readme esta bien explicarlo ahi? o sigue haciendo falta?
+> 
+> [texto pegado:]
+> Qué revisar a mano primero
+> 
+> * `006_26001719`: valor estimado >= 70.000 (278,178.24 EUR); con IVA llega a 70.000 (70,124.10 EUR, según la fuente)
+> * `2026-02`: valor estimado >= 70.000 (84,000.00 EUR con la prórroga, según el cuadro, p. 1; la ficha oficial indica 42,000.00 EUR)
+> * `2026-065`: PBL cercano al límite (60,450.00 EUR); con IVA llega a 70.000 (73,144.50 EUR, según la fuente)
+> * `2026CONTRA000112`: El objeto y el PPT piden AEC Collection, pero otras partes del PCAP y el anuncio hablan de AutoCAD
+> * `26/ANT/59252`: Falta el anuncio en PDF: el cierre, la fecha y el enlace solo constan en el registro oficial
+> * `PcPG/2026/829652`: Incluye IA: generación asistida de informes «mediante inteligencia artificial» (PCAP p. 2); El registro oficial da 29.040 € como importe sin IVA, pero los pliegos dicen que es con IVA. La ficha usa 24.000 € sin IVA (PCAP p. 2); El PCAP en castellano lleva la marca «TRADUCIDO»; no se ha comparado con la versión en gallego; El PCAP da la hora de cierre (14:00), pero el día solo consta en el registro oficial; Los documentos usan la referencia interna AMT-2027-0009
+> * `067-26`: dudosa por materia o fecha
+> * `2026000129/SERV/HAC`: dudosa por materia o fecha; La fórmula del precio es literal (PCAP p. 8), pero parece invertida: con sus definiciones, menos baja daría más puntos; El PCAP p. 4 da dos importes con IVA: 30.942 € en el texto y 30.492 € en la tabla. La ficha usa el segundo, igual que el anuncio; Solo el lote 2 es mantenimiento de software de control horario; el lote 1 es de firma electrónica biométrica
+> * `26/ANT/54046`: dudosa por materia o fecha; Rectificación: el anuncio del 24/11 cambia el cierre del 27/11 al 10/12/2026 (ANUNCIO p. 5). Hay un DOC_CN anterior, del 13/11
+> * `55027/2026`: dudosa por materia o fecha; Rectificación: el anuncio del 24/11 cambia el cierre del 20/11 al 26/11/2026 (ANUNCIO p. 5). Hay un DOC_CN anterior, del 09/11. El plazo ya ha terminado
+> * `962/2026`: dudosa por materia o fecha
+> * `CONTR/2026/0000000550`: dudosa por materia o fecha
+> * `LIC_000014/2026`: dudosa por materia o fecha; Solo el lote 4 es software: una licencia de AutoCAD LT, 1.500 € sin IVA. El resto son equipos y accesorios
+> * `0098-26`: Documentación incompleta; dudosa por materia o fecha; Procedimiento restringido, basado en un sistema dinámico de adquisición (ANUNCIO p. 1). La fuente no tiene anuncio de licitación: ANUNCIO.pdf es el Documento de Pliegos. La ficha está verificada con los documentos disponibles, pero faltan los del sistema dinámico
+> 
+> Cómo repetirlo
+> 
+> ```
+> python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+> ```
+> 
+> `.venv/bin/python -I scripts/recolectar.py      # listado y descartes`
+> `.venv/bin/python -I scripts/consolidar.py      # Excel y README`
+> `.venv/bin/python -m pytest -q tests`
+> Los datos descargados (`data/raw/`) no están en el repositorio: antes de ejecutar `recolectar.py` hay que obtener los dos ZIP de PLACSP, los datos de Cataluña (`scripts/descargar_catalunya.py 2026-11-24`) y el XLSX de Open Data Euskadi. Las fichas y los veredictos los generan los agentes definidos en `.claude/`.
+> [fin del texto pegado]
+
+## 37. 2026-12-02 19:40 (UTC)
+
+> si mejoralo
+
+## 38. 2026-12-02 19:42 (UTC)
+
+> (Ejecuté en la terminal: `git add .`)
+
+## 39. 2026-12-02 19:49 (UTC)
+
+> donde esta en mi equipo este proyecto? no lo veo
+
+## 40. 2026-12-02 19:50 (UTC)
+
+> si muevela
+
+## 41. 2026-12-02 20:29 (UTC)
+
+[Adjunté 1 captura(s) de pantalla]
+
+> la conversacion con la ia que me ha creado con los prompts añade el plan al principio, y crees que con lo que sale ahi sera bueno para para mi? ya que esto pone en sus preguntas frecuentes encima sale que he tardado diferentes dias en hacerlo en distintas horas
